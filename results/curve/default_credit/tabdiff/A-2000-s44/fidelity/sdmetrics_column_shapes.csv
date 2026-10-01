@@ -1,0 +1,25 @@
+Table,Column,Metric,Score
+default_credit,LIMIT_BAL,KSComplement,0.9833744855967078
+default_credit,SEX,TVComplement,0.9884362139917695
+default_credit,EDUCATION,TVComplement,0.9842798353909465
+default_credit,MARRIAGE,TVComplement,0.9869135802469136
+default_credit,AGE,KSComplement,0.9958847736625515
+default_credit,PAY_0,TVComplement,0.9853909465020576
+default_credit,PAY_2,TVComplement,0.9890534979423868
+default_credit,PAY_3,TVComplement,0.9860493827160494
+default_credit,PAY_4,TVComplement,0.982798353909465
+default_credit,PAY_5,TVComplement,0.9809876543209877
+default_credit,PAY_6,TVComplement,0.9863374485596708
+default_credit,BILL_AMT1,KSComplement,0.9834156378600822
+default_credit,BILL_AMT2,KSComplement,0.9790946502057613
+default_credit,BILL_AMT3,KSComplement,0.9775308641975309
+default_credit,BILL_AMT4,KSComplement,0.981687242798354
+default_credit,BILL_AMT5,KSComplement,0.977283950617284
+default_credit,BILL_AMT6,KSComplement,0.977037037037037
+default_credit,PAY_AMT1,KSComplement,0.9830864197530864
+default_credit,PAY_AMT2,KSComplement,0.9885185185185186
+default_credit,PAY_AMT3,KSComplement,0.9863374485596708
+default_credit,PAY_AMT4,KSComplement,0.9895473251028806
+default_credit,PAY_AMT5,KSComplement,0.9866666666666667
+default_credit,PAY_AMT6,KSComplement,0.9851851851851852
+default_credit,default payment next month,TVComplement,0.9780658436213991

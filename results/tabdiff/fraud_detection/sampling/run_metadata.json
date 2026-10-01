@@ -1,0 +1,409 @@
+{
+  "dataname": "fraud_detection",
+  "exp_name": "fraud_detection_baseline",
+  "requested_rows": 1167007,
+  "actual_tabdiff_train_rows": 1050306,
+  "actual_train_reference_csv": "/home/youngseok3/Dxcel/TabDiff/data/fraud_detection/train.csv",
+  "output_path": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabdiff_final_1167007.csv",
+  "output_dir": "/home/youngseok3/Dxcel/results/tabdiff/fraud_detection/sampling",
+  "expected_columns": [
+    "amt",
+    "lat",
+    "long",
+    "city_pop",
+    "merch_lat",
+    "merch_long",
+    "age",
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "merchant",
+    "category",
+    "gender",
+    "city",
+    "state",
+    "job",
+    "is_fraud"
+  ],
+  "numerical_columns": [
+    "amt",
+    "lat",
+    "long",
+    "city_pop",
+    "merch_lat",
+    "merch_long",
+    "age"
+  ],
+  "categorical_columns": [
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "merchant",
+    "category",
+    "gender",
+    "city",
+    "state",
+    "job"
+  ],
+  "target": "is_fraud",
+  "sampling_batch_size": 10000,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+  "official_source_modified": false,
+  "privacy_holdout_loaded": false,
+  "external_real_test_loaded": false,
+  "tabdiff_internal_test_loaded": false,
+  "fidelity_evaluation_run": false,
+  "utility_evaluation_run": false,
+  "privacy_evaluation_run": false,
+  "checkpoint": {
+    "checkpoint_used": "/home/youngseok3/Dxcel/TabDiff/tabdiff/ckpt/fraud_detection/fraud_detection_baseline/model_8000.pt",
+    "checkpoint_role": "final non-EMA model_8000.pt",
+    "ema_checkpoint": "/home/youngseok3/Dxcel/TabDiff/tabdiff/ckpt/fraud_detection/fraud_detection_baseline/ema_model_8000.pt",
+    "ema_load_attempted": false,
+    "ema_load_compatible_with_official_trainer_loader": false,
+    "ema_issue": "official Trainer expects top-level denoise_fn/num_schedule/cat_schedule; ema_model_8000.pt is a direct EMA state_dict without denoise_fn",
+    "model_checkpoint_top_level_keys": [
+      "cat_schedule",
+      "denoise_fn",
+      "num_schedule"
+    ]
+  },
+  "runtime": {
+    "sampling_runtime_seconds": 864.3810748551041,
+    "csv_write_runtime_seconds": 4.653033624403179,
+    "total_wrapper_runtime_seconds": 876.1836016206071,
+    "gpu_peak_memory_allocated_mib": 2399.1826171875,
+    "gpu_peak_memory_reserved_mib": 2922.0
+  },
+  "validation": {
+    "shape": [
+      1167007,
+      17
+    ],
+    "columns": [
+      "amt",
+      "lat",
+      "long",
+      "city_pop",
+      "merch_lat",
+      "merch_long",
+      "age",
+      "transaction_hour",
+      "transaction_weekday",
+      "transaction_month",
+      "merchant",
+      "category",
+      "gender",
+      "city",
+      "state",
+      "job",
+      "is_fraud"
+    ],
+    "dtypes": {
+      "amt": "float64",
+      "lat": "float64",
+      "long": "float64",
+      "city_pop": "float64",
+      "merch_lat": "float64",
+      "merch_long": "float64",
+      "age": "float64",
+      "transaction_hour": "int64",
+      "transaction_weekday": "int64",
+      "transaction_month": "int64",
+      "merchant": "object",
+      "category": "object",
+      "gender": "object",
+      "city": "object",
+      "state": "object",
+      "job": "object",
+      "is_fraud": "int64"
+    },
+    "nan_total": 0,
+    "inf_total": 0,
+    "target_unique_values": [
+      0,
+      1
+    ],
+    "invalid_target_count": 0,
+    "invalid_numerical_value_count": 0,
+    "invalid_categorical_value_count": 0,
+    "synthetic_exact_duplicate_rows_after_first": 0,
+    "synthetic_rows_exactly_matching_actual_train": 0,
+    "output_file_size_bytes": 167051207,
+    "target_distribution": [
+      {
+        "dataset": "TabDiff Actual Train",
+        "rows": 1050306,
+        "normal_count": 1044207,
+        "fraud_count": 6099,
+        "fraud_proportion": 0.0058068791380797595
+      },
+      {
+        "dataset": "Final Synthetic",
+        "rows": 1167007,
+        "normal_count": 1155374,
+        "fraud_count": 11633,
+        "fraud_proportion": 0.009968234980595661
+      }
+    ],
+    "numerical_validity": [
+      {
+        "column": "amt",
+        "min": 1.0000036,
+        "max": 26452.658,
+        "mean": 76.35568905115775,
+        "nan_count": 0,
+        "inf_count": 0,
+        "physical_invalid_count": 0,
+        "physical_rule": "none"
+      },
+      {
+        "column": "lat",
+        "min": 20.0271,
+        "max": 66.65758,
+        "mean": 38.49027972545923,
+        "nan_count": 0,
+        "inf_count": 0,
+        "physical_invalid_count": 0,
+        "physical_rule": "lat outside [-90, 90]"
+      },
+      {
+        "column": "long",
+        "min": -165.6723,
+        "max": -67.9503,
+        "mean": -90.0351184249135,
+        "nan_count": 0,
+        "inf_count": 0,
+        "physical_invalid_count": 0,
+        "physical_rule": "long outside [-180, 180]"
+      },
+      {
+        "column": "city_pop",
+        "min": 23.0,
+        "max": 2906700.0,
+        "mean": 77039.6100760087,
+        "nan_count": 0,
+        "inf_count": 0,
+        "physical_invalid_count": 0,
+        "physical_rule": "city_pop < 0"
+      },
+      {
+        "column": "merch_lat",
+        "min": 19.028534,
+        "max": 67.1688,
+        "mean": 38.48858224049384,
+        "nan_count": 0,
+        "inf_count": 0,
+        "physical_invalid_count": 0,
+        "physical_rule": "merch_lat outside [-90, 90]"
+      },
+      {
+        "column": "merch_long",
+        "min": -166.667,
+        "max": -66.95229,
+        "mean": -90.03323220373997,
+        "nan_count": 0,
+        "inf_count": 0,
+        "physical_invalid_count": 0,
+        "physical_rule": "merch_long outside [-180, 180]"
+      },
+      {
+        "column": "age",
+        "min": 13.0,
+        "max": 95.0,
+        "mean": 45.35357861407601,
+        "nan_count": 0,
+        "inf_count": 0,
+        "physical_invalid_count": 0,
+        "physical_rule": "age < 0"
+      }
+    ],
+    "categorical_validity": [
+      {
+        "column": "transaction_hour",
+        "actual_train_unique_count": 24,
+        "synthetic_unique_count": 24,
+        "unseen_category_count": 0,
+        "unseen_categories": "[]"
+      },
+      {
+        "column": "transaction_weekday",
+        "actual_train_unique_count": 7,
+        "synthetic_unique_count": 7,
+        "unseen_category_count": 0,
+        "unseen_categories": "[]"
+      },
+      {
+        "column": "transaction_month",
+        "actual_train_unique_count": 12,
+        "synthetic_unique_count": 12,
+        "unseen_category_count": 0,
+        "unseen_categories": "[]"
+      },
+      {
+        "column": "merchant",
+        "actual_train_unique_count": 693,
+        "synthetic_unique_count": 693,
+        "unseen_category_count": 0,
+        "unseen_categories": "[]"
+      },
+      {
+        "column": "category",
+        "actual_train_unique_count": 14,
+        "synthetic_unique_count": 14,
+        "unseen_category_count": 0,
+        "unseen_categories": "[]"
+      },
+      {
+        "column": "gender",
+        "actual_train_unique_count": 2,
+        "synthetic_unique_count": 2,
+        "unseen_category_count": 0,
+        "unseen_categories": "[]"
+      },
+      {
+        "column": "city",
+        "actual_train_unique_count": 894,
+        "synthetic_unique_count": 894,
+        "unseen_category_count": 0,
+        "unseen_categories": "[]"
+      },
+      {
+        "column": "state",
+        "actual_train_unique_count": 51,
+        "synthetic_unique_count": 51,
+        "unseen_category_count": 0,
+        "unseen_categories": "[]"
+      },
+      {
+        "column": "job",
+        "actual_train_unique_count": 494,
+        "synthetic_unique_count": 494,
+        "unseen_category_count": 0,
+        "unseen_categories": "[]"
+      }
+    ],
+    "schema_summary": [
+      {
+        "column_index": 0,
+        "column": "amt",
+        "role": "numerical",
+        "synthetic_dtype": "float64",
+        "actual_train_dtype": "float64"
+      },
+      {
+        "column_index": 1,
+        "column": "lat",
+        "role": "numerical",
+        "synthetic_dtype": "float64",
+        "actual_train_dtype": "float64"
+      },
+      {
+        "column_index": 2,
+        "column": "long",
+        "role": "numerical",
+        "synthetic_dtype": "float64",
+        "actual_train_dtype": "float64"
+      },
+      {
+        "column_index": 3,
+        "column": "city_pop",
+        "role": "numerical",
+        "synthetic_dtype": "float64",
+        "actual_train_dtype": "float64"
+      },
+      {
+        "column_index": 4,
+        "column": "merch_lat",
+        "role": "numerical",
+        "synthetic_dtype": "float64",
+        "actual_train_dtype": "float64"
+      },
+      {
+        "column_index": 5,
+        "column": "merch_long",
+        "role": "numerical",
+        "synthetic_dtype": "float64",
+        "actual_train_dtype": "float64"
+      },
+      {
+        "column_index": 6,
+        "column": "age",
+        "role": "numerical",
+        "synthetic_dtype": "float64",
+        "actual_train_dtype": "float64"
+      },
+      {
+        "column_index": 7,
+        "column": "transaction_hour",
+        "role": "categorical",
+        "synthetic_dtype": "int64",
+        "actual_train_dtype": "int64"
+      },
+      {
+        "column_index": 8,
+        "column": "transaction_weekday",
+        "role": "categorical",
+        "synthetic_dtype": "int64",
+        "actual_train_dtype": "int64"
+      },
+      {
+        "column_index": 9,
+        "column": "transaction_month",
+        "role": "categorical",
+        "synthetic_dtype": "int64",
+        "actual_train_dtype": "int64"
+      },
+      {
+        "column_index": 10,
+        "column": "merchant",
+        "role": "categorical",
+        "synthetic_dtype": "object",
+        "actual_train_dtype": "object"
+      },
+      {
+        "column_index": 11,
+        "column": "category",
+        "role": "categorical",
+        "synthetic_dtype": "object",
+        "actual_train_dtype": "object"
+      },
+      {
+        "column_index": 12,
+        "column": "gender",
+        "role": "categorical",
+        "synthetic_dtype": "object",
+        "actual_train_dtype": "object"
+      },
+      {
+        "column_index": 13,
+        "column": "city",
+        "role": "categorical",
+        "synthetic_dtype": "object",
+        "actual_train_dtype": "object"
+      },
+      {
+        "column_index": 14,
+        "column": "state",
+        "role": "categorical",
+        "synthetic_dtype": "object",
+        "actual_train_dtype": "object"
+      },
+      {
+        "column_index": 15,
+        "column": "job",
+        "role": "categorical",
+        "synthetic_dtype": "object",
+        "actual_train_dtype": "object"
+      },
+      {
+        "column_index": 16,
+        "column": "is_fraud",
+        "role": "target",
+        "synthetic_dtype": "int64",
+        "actual_train_dtype": "int64"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+table,column_name,metric,score,percentage
+fraud_detection,amt,KSComplement,0.9890215334195276,98.90215334195275
+fraud_detection,city_pop,KSComplement,0.9795702802595008,97.95702802595008
+fraud_detection,age,KSComplement,0.9784045257902021,97.84045257902021
+fraud_detection,city,TVComplement,0.9595835166350573,95.95835166350572
+fraud_detection,job,TVComplement,0.9800268226802163,98.00268226802163
+fraud_detection,is_fraud,TVComplement,0.9958386441574841,99.58386441574841

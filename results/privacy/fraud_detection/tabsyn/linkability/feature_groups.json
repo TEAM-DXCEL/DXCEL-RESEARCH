@@ -1,0 +1,25 @@
+{
+  "group_a": [
+    "amt",
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "merchant",
+    "category"
+  ],
+  "group_b": [
+    "age",
+    "gender",
+    "city",
+    "state",
+    "job",
+    "lat",
+    "long",
+    "city_pop"
+  ],
+  "excluded": [
+    "merch_lat",
+    "merch_long",
+    "is_fraud"
+  ]
+}

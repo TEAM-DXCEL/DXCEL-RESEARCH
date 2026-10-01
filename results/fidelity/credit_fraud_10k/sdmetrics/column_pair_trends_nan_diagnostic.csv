@@ -1,0 +1,2 @@
+default_real_correlation_threshold,default_real_association_threshold,pair_count,score_nan_count,meets_threshold_false_count,error_count,max_abs_real_correlation,max_real_association,cause
+0.5,0.3,36,36,36,0,0.018520492613980918,0.2176424565835332,Default thresholds exclude all pairs because every real numerical correlation is below 0.5 and every real categorical association is below 0.3; the official report preserves those pair scores as NaN.

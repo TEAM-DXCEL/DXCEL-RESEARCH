@@ -1,0 +1,8 @@
+{
+  "stage": "finished",
+  "status": "failed",
+  "physical_gpu": 2,
+  "elapsed_seconds": 9352.225421823561,
+  "error": "tabdiff sampling_and_official_internal_diagnostics exited 1; see /home/youngseok3/Dxcel/logs/tabdiff_default_full.log",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/youngseok3/Dxcel/scripts/run_tabdiff_parallel_default.py\", line 59, in main\n    suite.tabdiff()\n  File \"/home/youngseok3/Dxcel/scripts/run_default_generator_suite.py\", line 178, in tabdiff\n    run_stage(\"tabdiff\", \"sampling_and_official_internal_diagnostics\",\n  File \"/home/youngseok3/Dxcel/scripts/run_default_generator_suite.py\", line 54, in run_stage\n    raise RuntimeError(f\"{model} {name} exited {code}; see {log}\")\nRuntimeError: tabdiff sampling_and_official_internal_diagnostics exited 1; see /home/youngseok3/Dxcel/logs/tabdiff_default_full.log\n"
+}

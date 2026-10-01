@@ -1,0 +1,3 @@
+report_mode,overall_quality_score,overall_quality_percentage,column_shapes_score,column_shapes_percentage,column_pair_trends_score,column_pair_trends_percentage,note
+default,0.9914398148148147,99.14398148148148,0.9914398148148147,99.14398148148148,,,Primary official report. Default thresholds are preserved; Column Pair Trends NaN is not replaced.
+threshold=0 diagnostic,0.9826151013425741,98.2615101342574,0.9914398148148147,99.14398148148148,0.9737903878703335,97.37903878703335,Supplementary official report used only to rank all pairs after default threshold exclusion; not the primary report.

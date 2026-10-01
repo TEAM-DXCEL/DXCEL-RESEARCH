@@ -1,0 +1,68 @@
+{
+  "evaluator": "anonymeter.evaluators.InferenceEvaluator",
+  "anonymeter_version": "1.1.0",
+  "api_signatures": {
+    "constructor": "(ori: pandas.core.frame.DataFrame, syn: pandas.core.frame.DataFrame, aux_cols: list[str], secret: str, regression: bool = False, n_attacks: int = 500, control: Optional[pandas.core.frame.DataFrame] = None, inference_model: Optional[anonymeter.evaluators.inference_predictor.InferencePredictor] = None)",
+    "evaluate": "(self, n_jobs: int = -2) -> 'InferenceEvaluator'",
+    "results": "(self, confidence_level: float = 0.95) -> anonymeter.stats.confidence.EvaluationResults",
+    "risk": "(self, confidence_level: float = 0.95, baseline: bool = False) -> anonymeter.stats.confidence.PrivacyRisk",
+    "default_predictor": "(data: pandas.core.frame.DataFrame, columns: list[str], target_col: str, n_jobs: int)"
+  },
+  "result": {
+    "secret": "is_fraud",
+    "regression": false,
+    "requested_n_attacks": 500,
+    "n_jobs": -2,
+    "seed": 42,
+    "confidence_level": 0.95,
+    "n_attacks_ori": 500,
+    "n_attacks_baseline": 500,
+    "n_attacks_control": 500,
+    "n_success_main": 497,
+    "n_success_baseline": 40,
+    "n_success_control": 494,
+    "main_attack_success_rate": {
+      "value": 0.9902335758119932,
+      "error": 0.00772382791604657,
+      "ci_lower": 0.9825097478959467,
+      "ci_upper": 0.9979574037280398
+    },
+    "control_attack_success_rate": {
+      "value": 0.9842793218547625,
+      "error": 0.010209682971209794,
+      "ci_lower": 0.9740696388835527,
+      "ci_upper": 0.9944890048259724
+    },
+    "baseline_attack_success_rate": {
+      "value": 0.08320222299385194,
+      "error": 0.023904093583999354,
+      "ci_lower": 0.05929812940985259,
+      "ci_upper": 0.10710631657785129
+    },
+    "privacy_risk": {
+      "value": 0.3787529966723811,
+      "ci_lower": 0.0,
+      "ci_upper": 1.0
+    },
+    "baseline_risk": {
+      "value": 0.08320222299385194,
+      "ci_lower": 0.05929812940985259,
+      "ci_upper": 0.10710631657785129
+    }
+  },
+  "baseline_definition": {
+    "implementation": "InferenceEvaluator._run_attack(..., naive=True)",
+    "behavior": "syn.sample(n_attacks)[secret]",
+    "interpretation": "random guesses sampled from the synthetic secret marginal; not an explicit majority-class predictor"
+  },
+  "main_attack_definition": {
+    "implementation": "KNNInferencePredictor(data=syn, columns=aux_cols, target_col=secret)",
+    "behavior": "one nearest synthetic record in the mixed-type auxiliary feature space, then return its secret"
+  },
+  "raw_count_definition": {
+    "main": "results.n_success",
+    "control": "results.n_control",
+    "baseline": "results.n_baseline",
+    "note": "API rates and raw counts are recorded separately because confidence-corrected rates need not equal raw_count / n_attacks."
+  }
+}

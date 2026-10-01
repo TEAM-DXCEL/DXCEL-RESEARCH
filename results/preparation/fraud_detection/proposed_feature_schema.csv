@@ -1,0 +1,19 @@
+feature,role,source_or_derivation,tabdiff_type,train_cardinality,recommendation,reason
+amt,numerical,amt,numerical,,유지 권장,candidate numerical feature; no recommendation to remove at this preparation stage.
+lat,numerical,lat,numerical,,유지 권장,candidate numerical feature; no recommendation to remove at this preparation stage.
+long,numerical,long,numerical,,유지 권장,candidate numerical feature; no recommendation to remove at this preparation stage.
+city_pop,numerical,city_pop,numerical,,유지 권장,candidate numerical feature; no recommendation to remove at this preparation stage.
+merch_lat,numerical,merch_lat,numerical,,유지 권장,candidate numerical feature; no recommendation to remove at this preparation stage.
+merch_long,numerical,merch_long,numerical,,유지 권장,candidate numerical feature; no recommendation to remove at this preparation stage.
+age,numerical,derived from trans_date_trans_time and dob at transaction time,numerical,,유지 권장,candidate numerical feature; no recommendation to remove at this preparation stage.
+transaction_hour,categorical,transaction_hour,categorical,24,유지 권장,bounded or moderate vocabulary and directly interpretable as a candidate categorical feature.
+transaction_weekday,categorical,transaction_weekday,categorical,7,유지 권장,bounded or moderate vocabulary and directly interpretable as a candidate categorical feature.
+transaction_month,categorical,transaction_month,categorical,12,유지 권장,bounded or moderate vocabulary and directly interpretable as a candidate categorical feature.
+merchant,categorical,merchant,categorical,693,유지 가능하지만 주의 필요,merchant vocabulary is high-cardinality and contains a fraud_ name prefix; do not derive the target from the prefix.
+category,categorical,category,categorical,14,유지 권장,bounded or moderate vocabulary and directly interpretable as a candidate categorical feature.
+gender,categorical,gender,categorical,2,유지 권장,bounded or moderate vocabulary and directly interpretable as a candidate categorical feature.
+city,categorical,city,categorical,894,유지 가능하지만 주의 필요,location quasi-identifier with high vocabulary; monitor sparse categories and privacy attack behavior.
+state,categorical,state,categorical,51,유지 권장,bounded or moderate vocabulary and directly interpretable as a candidate categorical feature.
+zip,categorical,zip,categorical,970,제외 권장,high-cardinality location quasi-identifier and partly redundant with city/state; retain in raw data and decide in the next schema review.
+job,categorical,job,categorical,494,유지 가능하지만 주의 필요,large categorical vocabulary; inspect rare-category behavior and category mapping burden.
+is_fraud,target,is_fraud,categorical target,2,유지 권장,fixed binary target; never use as an input feature.

@@ -1,0 +1,13 @@
+Dimension,Analysis,Metric,Result,Interpretation
+Privacy,DCR Overfitting,Protection Score,0.906200,Training-vs-holdout proximity indicator; not a formal differential privacy guarantee.
+Privacy,DCR Overfitting,Closer to Training / Holdout,54.6900% / 45.3100%,Synthetic rows classified by the official DCR breakdown.
+Privacy,DCR Baseline,Protection Score,0.279296,Synthetic-vs-random record-level closeness indicator; not a formal privacy guarantee.
+Privacy,DCR Baseline,Synthetic / Random Median DCR,0.063231 / 0.226479,Lower synthetic median DCR indicates greater closeness to Real Training than the random baseline in this metric.
+Privacy,Singling-Out,Univariate Risk,"0.000000 [0.000000, 0.005412]",No raw successful main attack was observed; Anonymeter warning limits interpretation.
+Privacy,Singling-Out,Multivariate Risk (3 columns),"0.225071 [0.186042, 0.264099]",Feature-combination record distinguishability proxy.
+Privacy,Singling-Out,Multivariate Main / Control / Baseline,0.239998 / 0.019262 / 0.007782,Main exceeded control and baseline in the completed 3-column attack.
+Privacy,Linkability,Risk,"0.000000 [0.000000, 0.005412]",Two disjoint feature-subset record-linkage proxy; main/control raw success were both 0/500.
+Privacy,Linkability,Main / Control / Baseline,0.003812 / 0.003812 / 0.005797,Main and control corrected rates were equal; baseline was slightly higher.
+Privacy,Inference,Secret,is_fraud,"The secret is the fraud classification target, not a direct personal identifier."
+Privacy,Inference,Main / Control / Baseline,0.990234 / 0.984279 / 0.083202,Success rates are strongly affected by the approximately 1.5% fraud prevalence; official baseline is not majority-class accuracy.
+Privacy,Inference,Risk (95% CI),"0.378753 [0.000000, 1.000000]",Main-control difference was small and the risk interval was very wide; not clear evidence of training-specific leakage.

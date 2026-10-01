@@ -1,0 +1,17 @@
+rank_by_absolute_difference,target,feature,association_definition,real_association,synthetic_association,absolute_difference,association_type
+1,is_fraud,city,Cramer's V,0.2809305351151329,0.0881742636288343,0.1927562714862986,categorical
+2,is_fraud,job,Cramer's V,0.17175195147285263,0.05045134706507706,0.12130060440777557,categorical
+3,is_fraud,amt,Pearson correlation with binary target (point-biserial equivalent),0.2222963515391689,0.13267044217611404,0.08962590936305487,numerical
+4,is_fraud,state,Cramer's V,0.0413203652355888,0.023213822826923476,0.018106542408665327,categorical
+5,is_fraud,transaction_hour,Cramer's V,0.1188644978910107,0.10273481238218053,0.016129685508830163,categorical
+6,is_fraud,age,Pearson correlation with binary target (point-biserial equivalent),0.012066674028478707,0.026593581400082184,0.014526907371603478,numerical
+7,is_fraud,lat,Pearson correlation with binary target (point-biserial equivalent),0.001735722702542164,-0.00639331735263738,0.008129040055179544,numerical
+8,is_fraud,merch_lat,Pearson correlation with binary target (point-biserial equivalent),0.001588215500767581,-0.006400210499830663,0.007988426000598244,numerical
+9,is_fraud,category,Cramer's V,0.07056186356538129,0.07817100088352043,0.007609137318139142,categorical
+10,is_fraud,merchant,Cramer's V,0.07400177270470606,0.08109845267152617,0.007096679966820105,categorical
+11,is_fraud,transaction_month,Cramer's V,0.01914807642506931,0.01525271799663439,0.0038953584284349193,categorical
+12,is_fraud,city_pop,Pearson correlation with binary target (point-biserial equivalent),0.0026537386210510206,0.0007712077679237488,0.0018825308531272718,numerical
+13,is_fraud,gender,Cramer's V,0.007557368887858366,0.0057453614237204815,0.0018120074641378844,categorical
+14,is_fraud,transaction_weekday,Cramer's V,0.011783676176194887,0.011420235910194592,0.0003634402660002943,categorical
+15,is_fraud,long,Pearson correlation with binary target (point-biserial equivalent),0.002158152404179567,0.0019763290017882056,0.00018182340239136134,numerical
+16,is_fraud,merch_long,Pearson correlation with binary target (point-biserial equivalent),0.0021616810573676804,0.002195373775055494,3.369271768781379e-05,numerical

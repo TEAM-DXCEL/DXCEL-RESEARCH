@@ -1,0 +1,47 @@
+{
+  "metric": "DCRBaselineProtection",
+  "api": "sdmetrics.single_table.DCRBaselineProtection.compute_breakdown",
+  "table_name": "fraud_detection",
+  "sdmetrics_version": "0.31.1",
+  "compute_breakdown_signature": "(real_data, synthetic_data, metadata, table_name, num_rows_subsample=None, num_iterations=1)",
+  "num_rows_subsample": 1000,
+  "num_iterations": 20,
+  "seed": 42,
+  "official_average_result": {
+    "score": 0.5848620682284802,
+    "median_DCR_to_real_data": {
+      "synthetic_data": 0.29759130607497875,
+      "random_data_baseline": 0.5092483481129326
+    },
+    "synthetic_to_random_dcr_ratio_from_average_medians": 0.5843736306219375
+  },
+  "stability_summary": {
+    "score": {
+      "mean": 0.5872541546623791,
+      "std": 0.01021847194204485,
+      "min": 0.5653778809895316,
+      "max": 0.5996561970017074
+    },
+    "synthetic_data_median": {
+      "mean": 0.29753533348471695,
+      "std": 0.0007696640917317033,
+      "min": 0.29659953602942785,
+      "max": 0.2994215334611945
+    },
+    "random_data_median": {
+      "mean": 0.5068065190772438,
+      "std": 0.009251590752956007,
+      "min": 0.49652411304333655,
+      "max": 0.5270027720263324
+    },
+    "synthetic_to_random_dcr_ratio": {
+      "mean": 0.5872541546623791,
+      "std": 0.01021847194204485,
+      "min": 0.5653778809895316,
+      "max": 0.5996561970017074
+    }
+  },
+  "official_api_returns_iteration_values": false,
+  "ratio_note": "The official score averages min(per-iteration synthetic median / random median, 1). The reported raw ratio is the uncapped ratio of the official average medians and can differ from the official score.",
+  "iteration_note": "Stability values come from separate official API calls with num_iterations=1."
+}

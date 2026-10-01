@@ -1,0 +1,92 @@
+{
+  "sdmetrics_version": "0.31.1",
+  "quality_report_class": "sdmetrics.reports.quality_report.QualityReport",
+  "generate_signature": "(self, real_data, synthetic_data, metadata, verbose=True)",
+  "real_path": "/home/youngseok3/Dxcel/TabDiff/data/credit_fraud_10k/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/credit_fraud_10k/tabdiff_final_8000.csv",
+  "real_rows": 7200,
+  "synthetic_rows": 8000,
+  "metadata": {
+    "tables": {
+      "credit_fraud_10k": {
+        "columns": {
+          "amount": {
+            "sdtype": "numerical"
+          },
+          "device_trust_score": {
+            "sdtype": "numerical"
+          },
+          "velocity_last_24h": {
+            "sdtype": "numerical"
+          },
+          "cardholder_age": {
+            "sdtype": "numerical"
+          },
+          "transaction_hour": {
+            "sdtype": "categorical"
+          },
+          "merchant_category": {
+            "sdtype": "categorical"
+          },
+          "foreign_transaction": {
+            "sdtype": "categorical"
+          },
+          "location_mismatch": {
+            "sdtype": "categorical"
+          },
+          "is_fraud": {
+            "sdtype": "categorical"
+          }
+        }
+      }
+    }
+  },
+  "default_thresholds": {
+    "real_correlation_threshold": 0.5,
+    "real_association_threshold": 0.3
+  },
+  "threshold0_diagnostic": {
+    "real_correlation_threshold": 0.0,
+    "real_association_threshold": 0.0
+  },
+  "external_privacy_holdout_loaded": false,
+  "external_real_test_loaded": false,
+  "c2st_evaluated": false,
+  "tstr_evaluated": false,
+  "xgboost_evaluated": false,
+  "dcr_evaluated": false,
+  "anonymeter_evaluated": false,
+  "privacy_evaluated": false,
+  "additional_tabdiff_training": false,
+  "hyperparameter_tuning": false,
+  "visualizations": [
+    {
+      "report_mode": "default",
+      "property": "Column Shapes",
+      "status": "saved",
+      "path": "/home/youngseok3/Dxcel/results/fidelity/credit_fraud_10k/sdmetrics/plots/default_column_shapes.html",
+      "error": ""
+    },
+    {
+      "report_mode": "default",
+      "property": "Column Pair Trends",
+      "status": "saved",
+      "path": "/home/youngseok3/Dxcel/results/fidelity/credit_fraud_10k/sdmetrics/plots/default_column_pair_trends.html",
+      "error": ""
+    },
+    {
+      "report_mode": "threshold0",
+      "property": "Column Shapes",
+      "status": "saved",
+      "path": "/home/youngseok3/Dxcel/results/fidelity/credit_fraud_10k/sdmetrics/plots/threshold0_column_shapes.html",
+      "error": ""
+    },
+    {
+      "report_mode": "threshold0",
+      "property": "Column Pair Trends",
+      "status": "saved",
+      "path": "/home/youngseok3/Dxcel/results/fidelity/credit_fraud_10k/sdmetrics/plots/threshold0_column_pair_trends.html",
+      "error": ""
+    }
+  ]
+}

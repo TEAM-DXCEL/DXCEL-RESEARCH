@@ -1,0 +1,144 @@
+{
+  "trtr": {
+    "experiment": "TRTR",
+    "train_rows": 24300,
+    "test_rows": 3000,
+    "train_class_0": 18925,
+    "train_class_1": 5375,
+    "test_class_0": 2336,
+    "test_class_1": 664,
+    "pr_auc": 0.5617795579961337,
+    "roc_auc": 0.7862390271703252,
+    "f1": 0.4721115537848606,
+    "precision": 0.6970588235294117,
+    "recall": 0.3569277108433735,
+    "balanced_accuracy": 0.6564176225449745,
+    "accuracy": 0.8233333333333334,
+    "confusion_matrix": [
+      [
+        2233,
+        103
+      ],
+      [
+        427,
+        237
+      ]
+    ],
+    "fit_seconds": 1.271229556761682
+  },
+  "tstr": {
+    "experiment": "TSTR",
+    "train_rows": 24300,
+    "test_rows": 3000,
+    "train_class_0": 18930,
+    "train_class_1": 5370,
+    "test_class_0": 2336,
+    "test_class_1": 664,
+    "pr_auc": 0.5473788527329625,
+    "roc_auc": 0.7644500304299389,
+    "f1": 0.4624624624624625,
+    "precision": 0.6895522388059702,
+    "recall": 0.34789156626506024,
+    "balanced_accuracy": 0.6516855091599274,
+    "accuracy": 0.821,
+    "confusion_matrix": [
+      [
+        2232,
+        104
+      ],
+      [
+        433,
+        231
+      ]
+    ],
+    "fit_seconds": 0.6290006898343563
+  },
+  "comparison": [
+    {
+      "metric": "pr_auc",
+      "trtr": 0.5617795579961337,
+      "tstr": 0.5473788527329625,
+      "tstr_minus_trtr": -0.014400705263171165,
+      "retention_percent": 97.43659144264016
+    },
+    {
+      "metric": "roc_auc",
+      "trtr": 0.7862390271703252,
+      "tstr": 0.7644500304299389,
+      "tstr_minus_trtr": -0.021788996740386368,
+      "retention_percent": 97.22870577681638
+    },
+    {
+      "metric": "f1",
+      "trtr": 0.4721115537848606,
+      "tstr": 0.4624624624624625,
+      "tstr_minus_trtr": -0.009649091322398107,
+      "retention_percent": 97.9561840321334
+    },
+    {
+      "metric": "precision",
+      "trtr": 0.6970588235294117,
+      "tstr": 0.6895522388059702,
+      "tstr_minus_trtr": -0.007506584723441567,
+      "retention_percent": 98.92310598904214
+    },
+    {
+      "metric": "recall",
+      "trtr": 0.3569277108433735,
+      "tstr": 0.34789156626506024,
+      "tstr_minus_trtr": -0.009036144578313254,
+      "retention_percent": 97.46835443037973
+    },
+    {
+      "metric": "balanced_accuracy",
+      "trtr": 0.6564176225449745,
+      "tstr": 0.6516855091599274,
+      "tstr_minus_trtr": -0.0047321133850470876,
+      "retention_percent": 99.27910019132327
+    },
+    {
+      "metric": "accuracy",
+      "trtr": 0.8233333333333334,
+      "tstr": 0.821,
+      "tstr_minus_trtr": -0.0023333333333334094,
+      "retention_percent": 99.71659919028339
+    }
+  ],
+  "threshold": 0.5,
+  "settings": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 1,
+    "eval_metric": "logloss",
+    "objective": "binary:logistic",
+    "scale_pos_weight": 1.0
+  },
+  "preprocessing": "numerical passthrough; categorical OneHotEncoder(handle_unknown='ignore'); fit on each training set only",
+  "test_usage": "final evaluation only; no hyperparameter or threshold tuning",
+  "input_files": {
+    "real_train": "/home/youngseok3/Dxcel/data/processed/default_credit/train.csv",
+    "synthetic_train": "/home/youngseok3/Dxcel/data/synthetic/default_credit/tabpc_main_best_24300.csv",
+    "real_test": "/home/youngseok3/Dxcel/data/processed/default_credit/test.csv"
+  },
+  "sha256": {
+    "real_train": "fa228b52856016ea7723905875617153cbd14e91df222ca113565bbfba12eb6f",
+    "synthetic_train": "48f937ff656cea49e6d177447f5057dd934d5bd96d07042bf919a26082b13756",
+    "real_test": "1dcc5f95883e2282ac23eef4cfa4b3e148db6f1e80a14387b3541c6051c95315"
+  },
+  "versions": {
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "source_code": "/home/youngseok3/Dxcel/scripts/evaluate_tabpc_default_utility.py",
+  "excluded_inputs": [
+    "Validation",
+    "Privacy Holdout"
+  ],
+  "utility_only": true
+}

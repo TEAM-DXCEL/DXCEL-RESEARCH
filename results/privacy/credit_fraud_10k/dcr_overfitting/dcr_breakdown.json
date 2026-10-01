@@ -1,0 +1,36 @@
+{
+  "metric": "DCROverfittingProtection",
+  "api": "sdmetrics.single_table.DCROverfittingProtection.compute_breakdown",
+  "table_name": "credit_fraud_10k",
+  "num_rows_subsample": 1000,
+  "num_iterations": 20,
+  "seed": 42,
+  "official_average_result": {
+    "score": 0.9062000000000001,
+    "synthetic_data_percentages": {
+      "closer_to_training": 0.5469,
+      "closer_to_holdout": 0.45310000000000006
+    }
+  },
+  "single_iteration_sanity_summary": {
+    "score": {
+      "mean": 0.8878999999999999,
+      "std": 0.0420599822308944,
+      "min": 0.806,
+      "max": 0.956
+    },
+    "closer_to_training": {
+      "mean": 0.5560499999999999,
+      "std": 0.021029991115447202,
+      "min": 0.522,
+      "max": 0.597
+    },
+    "closer_to_holdout": {
+      "mean": 0.44394999999999996,
+      "std": 0.0210299911154472,
+      "min": 0.403,
+      "max": 0.478
+    }
+  },
+  "note": "The official multi-iteration API returns averages only. The iteration CSV contains a separate 20-call stability diagnostic, not values extracted from inside a single official multi-iteration call."
+}

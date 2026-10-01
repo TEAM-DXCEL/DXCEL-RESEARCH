@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.00" y="28.00" text-anchor="middle" font-size="18" font-family="sans-serif" font-weight="bold">is_fraud: Real vs Synthetic category proportions</text>
+<line x1="85" y1="420" x2="815" y2="420" stroke="#333"/>
+<line x1="85" y1="70" x2="85" y2="420" stroke="#333"/>
+<line x1="85" y1="420.00" x2="815" y2="420.00" stroke="#e5e7eb"/>
+<text x="77.00" y="424.00" text-anchor="end" font-size="11" font-family="sans-serif">0</text>
+<line x1="85" y1="350.00" x2="815" y2="350.00" stroke="#e5e7eb"/>
+<text x="77.00" y="354.00" text-anchor="end" font-size="11" font-family="sans-serif">0.237</text>
+<line x1="85" y1="280.00" x2="815" y2="280.00" stroke="#e5e7eb"/>
+<text x="77.00" y="284.00" text-anchor="end" font-size="11" font-family="sans-serif">0.473</text>
+<line x1="85" y1="210.00" x2="815" y2="210.00" stroke="#e5e7eb"/>
+<text x="77.00" y="214.00" text-anchor="end" font-size="11" font-family="sans-serif">0.71</text>
+<line x1="85" y1="140.00" x2="815" y2="140.00" stroke="#e5e7eb"/>
+<text x="77.00" y="144.00" text-anchor="end" font-size="11" font-family="sans-serif">0.946</text>
+<line x1="85" y1="70.00" x2="815" y2="70.00" stroke="#e5e7eb"/>
+<text x="77.00" y="74.00" text-anchor="end" font-size="11" font-family="sans-serif">1.18</text>
+<rect x="179.90" y="128.59" width="80.30" height="291.41" fill="#2563eb" fill-opacity="0.75"/>
+<rect x="274.80" y="128.33" width="80.30" height="291.67" fill="#dc2626" fill-opacity="0.75"/>
+<text x="267.50" y="442.00" text-anchor="end" font-size="10" font-family="sans-serif" transform="rotate(-45 267.50 442.00)">0</text>
+<rect x="544.90" y="415.56" width="80.30" height="4.44" fill="#2563eb" fill-opacity="0.75"/>
+<rect x="639.80" y="415.82" width="80.30" height="4.18" fill="#dc2626" fill-opacity="0.75"/>
+<text x="632.50" y="442.00" text-anchor="end" font-size="10" font-family="sans-serif" transform="rotate(-45 632.50 442.00)">1</text>
+<text x="809.00" y="88.00" text-anchor="end" font-size="12" font-family="sans-serif" fill="#2563eb">Real</text>
+<text x="809.00" y="106.00" text-anchor="end" font-size="12" font-family="sans-serif" fill="#dc2626">Synthetic</text>
+<text x="450.00" y="505.00" text-anchor="middle" font-size="12" font-family="sans-serif">category</text>
+</svg>

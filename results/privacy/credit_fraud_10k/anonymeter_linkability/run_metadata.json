@@ -1,0 +1,123 @@
+{
+  "experiment": "credit_fraud_10k_anonymeter_linkability",
+  "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:42:31) [GCC 14.4.0]",
+  "packages": {
+    "anonymeter": "1.1.0",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3"
+  },
+  "paths": {
+    "ori_training": "TabDiff/data/credit_fraud_10k/train.csv",
+    "synthetic": "data/synthetic/credit_fraud_10k/tabdiff_final_8000.csv",
+    "control_privacy_holdout": "data/processed/credit_card_fraud_10k/privacy_holdout.csv",
+    "external_real_test_used": false
+  },
+  "rows": {
+    "ori_training": 7200,
+    "synthetic": 8000,
+    "control_privacy_holdout": 1000
+  },
+  "schema_validation": {
+    "column_order_match": true,
+    "logical_metadata_type_match": true,
+    "exact_pandas_dtype_match": false,
+    "dtype_by_dataset": {
+      "ori_training": {
+        "amount": "float64",
+        "transaction_hour": "int64",
+        "merchant_category": "object",
+        "foreign_transaction": "int64",
+        "location_mismatch": "int64",
+        "device_trust_score": "float64",
+        "velocity_last_24h": "float64",
+        "cardholder_age": "float64",
+        "is_fraud": "int64"
+      },
+      "synthetic": {
+        "amount": "float64",
+        "transaction_hour": "int64",
+        "merchant_category": "object",
+        "foreign_transaction": "int64",
+        "location_mismatch": "int64",
+        "device_trust_score": "float64",
+        "velocity_last_24h": "float64",
+        "cardholder_age": "float64",
+        "is_fraud": "int64"
+      },
+      "control_privacy_holdout": {
+        "amount": "float64",
+        "transaction_hour": "int64",
+        "merchant_category": "object",
+        "foreign_transaction": "int64",
+        "location_mismatch": "int64",
+        "device_trust_score": "int64",
+        "velocity_last_24h": "int64",
+        "cardholder_age": "int64",
+        "is_fraud": "int64"
+      }
+    },
+    "direct_identifier_columns_present": []
+  },
+  "feature_types": {
+    "numerical": [
+      "amount",
+      "device_trust_score",
+      "velocity_last_24h",
+      "cardholder_age"
+    ],
+    "categorical": [
+      "transaction_hour",
+      "merchant_category",
+      "foreign_transaction",
+      "location_mismatch",
+      "is_fraud"
+    ],
+    "is_fraud_used_as_auxiliary": false
+  },
+  "auxiliary_groups": {
+    "group_a": [
+      "amount",
+      "transaction_hour",
+      "merchant_category",
+      "foreign_transaction"
+    ],
+    "group_b": [
+      "device_trust_score",
+      "velocity_last_24h",
+      "cardholder_age",
+      "location_mismatch"
+    ],
+    "overlap": [],
+    "is_fraud_excluded": true
+  },
+  "configuration": {
+    "n_attacks": 500,
+    "n_neighbors": 1,
+    "n_jobs": -2,
+    "seed_requested": 42,
+    "confidence_level": 0.95
+  },
+  "seed_note": {
+    "global_python_and_numpy_seed_set": true,
+    "public_evaluator_seed_argument": false,
+    "random_baseline_uses_unseeded_default_rng": true,
+    "official_source_modified": false
+  },
+  "limitations": [
+    "No name, address, card number, or person identifier is present.",
+    "This is record-level linkage in the current feature space, not direct person-level linkage.",
+    "Linkability is a privacy-risk proxy, not a formal differential privacy guarantee.",
+    "External Real Test was not read or used."
+  ],
+  "not_run": [
+    "Inference",
+    "Membership Inference Attack",
+    "additional DCR",
+    "additional Singling-Out",
+    "utility re-evaluation",
+    "TabDiff retraining",
+    "additional synthetic generation",
+    "auxiliary-column tuning",
+    "n_neighbors tuning"
+  ]
+}

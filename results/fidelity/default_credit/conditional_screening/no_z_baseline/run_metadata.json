@@ -1,0 +1,16 @@
+{
+  "purpose": "Post-hoc reference for EXP-004: excess D of P(X | class) with no Z conditioning",
+  "real_path": "/home/youngseok3/Dxcel/data/processed/default_credit/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/default_credit/tabpc_main_best_24300.csv",
+  "columns": [
+    "LIMIT_BAL",
+    "PAY_AMT1",
+    "BILL_AMT1",
+    "AGE"
+  ],
+  "n_permutations": 10000,
+  "permutation_chunk": 1000,
+  "seed": 42,
+  "seed_derivation": "SeedSequence(seed).spawn per (X, group), then per chunk",
+  "created_utc": "2026-09-26T14:12:01+00:00"
+}

@@ -1,0 +1,3 @@
+model,target,synthetic_rows,exact_match_rows,exact_match_rate
+A-best-s43,0,19420,18,0.0009268795056642636
+A-best-s43,1,4880,9,0.0018442622950819673

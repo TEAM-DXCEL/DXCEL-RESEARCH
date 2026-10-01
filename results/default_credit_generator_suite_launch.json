@@ -1,0 +1,16 @@
+{
+  "pid": 514279,
+  "command": [
+    "/home/youngseok3/.conda/envs/tabsyn/bin/python",
+    "-u",
+    "/home/youngseok3/Dxcel/scripts/run_default_generator_suite.py"
+  ],
+  "log": "/home/youngseok3/Dxcel/logs/default_credit_generator_suite.log",
+  "started_at_utc": "2026-09-27T05:51:03.285656+00:00",
+  "gpu_physical": 1,
+  "sequence": [
+    "tabsyn",
+    "tabdiff"
+  ],
+  "tabtreeformer": "blocked_before_full_training; official code issue"
+}

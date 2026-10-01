@@ -1,0 +1,92 @@
+{
+  "status": "completed",
+  "evaluator": "anonymeter.evaluators.InferenceEvaluator",
+  "anonymeter_version": "1.1.0",
+  "api_signatures": {
+    "constructor": "(ori: pandas.core.frame.DataFrame, syn: pandas.core.frame.DataFrame, aux_cols: list[str], secret: str, regression: bool = False, n_attacks: int = 500, control: Optional[pandas.core.frame.DataFrame] = None, inference_model: Optional[anonymeter.evaluators.inference_predictor.InferencePredictor] = None)",
+    "evaluate": "(self, n_jobs: int = -2) -> 'InferenceEvaluator'",
+    "results": "(self, confidence_level: float = 0.95) -> anonymeter.stats.confidence.EvaluationResults",
+    "risk": "(self, confidence_level: float = 0.95, baseline: bool = False) -> anonymeter.stats.confidence.PrivacyRisk",
+    "default_predictor": "(data: pandas.core.frame.DataFrame, columns: list[str], target_col: str, n_jobs: int)"
+  },
+  "baseline_definition": {
+    "implementation": "anonymeter.evaluators.inference_evaluator._run_attack(..., naive=True)",
+    "behavior": "syn.sample(n_attacks)[secret]",
+    "meaning": "random guesses sampled from the synthetic secret marginal",
+    "not_majority_predictor": "The official baseline is not an explicit always-is_fraud=0 majority classifier."
+  },
+  "main_attack_definition": {
+    "implementation": "official default KNNInferencePredictor(data=syn, columns=aux_cols, target_col=secret)",
+    "secret": "is_fraud",
+    "auxiliary_columns": [
+      "amt",
+      "lat",
+      "long",
+      "city_pop",
+      "merch_lat",
+      "merch_long",
+      "age",
+      "transaction_hour",
+      "transaction_weekday",
+      "transaction_month",
+      "merchant",
+      "category",
+      "gender",
+      "city",
+      "state",
+      "job"
+    ]
+  },
+  "raw_count_definition": {
+    "main": "results.n_success",
+    "control": "results.n_control",
+    "baseline": "results.n_baseline",
+    "note": "API confidence-corrected rates and raw counts are recorded separately."
+  },
+  "result": {
+    "status": "completed",
+    "secret": "is_fraud",
+    "regression": false,
+    "requested_n_attacks": 500,
+    "n_jobs": -2,
+    "seed": 42,
+    "confidence_level": 0.95,
+    "n_attacks_ori": 500,
+    "n_attacks_baseline": 500,
+    "n_attacks_control": 500,
+    "n_success_main": 494,
+    "n_success_baseline": 0,
+    "n_success_control": 494,
+    "main_attack_success_rate": {
+      "value": 0.9842793218547625,
+      "error": 0.010209682971209794,
+      "ci_lower": 0.9740696388835527,
+      "ci_upper": 0.9944890048259724
+    },
+    "control_attack_success_rate": {
+      "value": 0.9842793218547625,
+      "error": 0.010209682971209794,
+      "ci_lower": 0.9740696388835527,
+      "ci_upper": 0.9944890048259724
+    },
+    "baseline_attack_success_rate": {
+      "value": 0.0038121702307761206,
+      "error": 0.00381217023077612,
+      "ci_lower": 4.336808689942018e-19,
+      "ci_upper": 0.007624340461552241
+    },
+    "privacy_risk": {
+      "value": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.9184509721540655
+    },
+    "baseline_risk": {
+      "value": 0.0038121702307761206,
+      "ci_lower": 4.336808689942018e-19,
+      "ci_upper": 0.007624340461552241
+    },
+    "main_minus_control_corrected_rate": 0.0,
+    "main_minus_control_raw_success": 0
+  },
+  "error": null
+}

@@ -1,0 +1,101 @@
+{
+  "created_at_utc": "2026-09-21T05:04:10.321745+00:00",
+  "script": "/home/youngseok3/Dxcel/scripts/create_fraud_detection_splits.py",
+  "command": "scripts/create_fraud_detection_splits.py",
+  "python_version": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+  "source_file_paths": {
+    "fraudTrain": "data/kaggle/extracted/fraud-detection/fraudTrain.csv",
+    "fraudTest": "data/kaggle/extracted/fraud-detection/fraudTest.csv"
+  },
+  "source_sha256": {
+    "fraudTrain.csv": "fd7139200dbfcbed0b6742bbe05a4f1abce532c4fef20918228a651647a3e75d",
+    "fraudTest.csv": "12d553ab19440c752d2531ee1af44bb64f12cc3d3839f1649f19e81c230545f0"
+  },
+  "source_row_counts": {
+    "fraudTrain": 1296675,
+    "fraudTest": 555719
+  },
+  "source_train_raw_index_mismatch_count": 0,
+  "random_state": 42,
+  "test_size": 0.1,
+  "stratify_column": "is_fraud",
+  "split_method": "sklearn.model_selection.StratifiedShuffleSplit(n_splits=1)",
+  "datetime_parsing_rule": {
+    "transaction_time": "%Y-%m-%d %H:%M:%S",
+    "dob": "%Y-%m-%d"
+  },
+  "weekday_encoding_convention": "pandas datetime weekday: Monday=0, Sunday=6",
+  "age_calculation_rule": "transaction year - birth year, subtract 1 when birthday has not occurred on transaction date",
+  "excluded_columns": [
+    "Unnamed: 0",
+    "cc_num",
+    "first",
+    "last",
+    "street",
+    "trans_num",
+    "unix_time",
+    "trans_date_trans_time",
+    "dob",
+    "zip"
+  ],
+  "final_column_order": [
+    "amt",
+    "lat",
+    "long",
+    "city_pop",
+    "merch_lat",
+    "merch_long",
+    "age",
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "merchant",
+    "category",
+    "gender",
+    "city",
+    "state",
+    "job",
+    "is_fraud"
+  ],
+  "numerical_columns": [
+    "amt",
+    "lat",
+    "long",
+    "city_pop",
+    "merch_lat",
+    "merch_long",
+    "age"
+  ],
+  "categorical_columns": [
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "merchant",
+    "category",
+    "gender",
+    "city",
+    "state",
+    "job"
+  ],
+  "target_column": "is_fraud",
+  "output_file_paths": {
+    "real_train": "data/processed/fraud_detection/real_train.csv",
+    "privacy_holdout": "data/processed/fraud_detection/privacy_holdout.csv",
+    "real_test": "data/processed/fraud_detection/real_test.csv"
+  },
+  "audit_output_dir": "results/preparation/fraud_detection/split",
+  "privacy_boundary": {
+    "real_train": "Used for future model training only; this file contains 90% of fraudTrain.csv.",
+    "privacy_holdout": "Held out from model training and reserved for future privacy evaluation controls.",
+    "real_test": "Full fraudTest.csv; reserved for final external utility evaluation only."
+  },
+  "not_performed": [
+    "XGBoost training",
+    "TRTR/TSTR",
+    "TabDiff process_dataset.py",
+    "TabDiff training or synthetic generation",
+    "Fidelity, SDMetrics, C2ST, DCR, Anonymeter",
+    "oversampling, SMOTE, class weighting, hyperparameter tuning"
+  ]
+}

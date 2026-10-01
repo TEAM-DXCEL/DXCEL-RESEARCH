@@ -1,0 +1,168 @@
+{
+  "analysis": "fraud_detection Anonymeter Singling-Out",
+  "started_at_utc": "2026-09-23T05:30:01.872445+00:00",
+  "finished_at_utc": "2026-09-23T05:42:04.389208+00:00",
+  "total_runtime_seconds": 722.5167654119432,
+  "per_mode_runtime_seconds": {
+    "univariate": 716.8000182425603,
+    "multivariate": 2.8301342893391848
+  },
+  "peak_rss_gib_observed": 24.794166564941406,
+  "environment": {
+    "conda_environment": "anonymeter",
+    "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:42:31) [GCC 14.4.0]",
+    "anonymeter_version": "1.1.0",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.11.4"
+  },
+  "inputs": {
+    "ori_path": "TabDiff/data/fraud_detection/train.csv",
+    "syn_path": "data/synthetic/fraud_detection/tabdiff_final_1167007.csv",
+    "control_path": "data/processed/fraud_detection/privacy_holdout.csv",
+    "external_real_test_used": false,
+    "ori_summary": {
+      "rows": 1050306,
+      "normal_count": 1044207,
+      "fraud_count": 6099,
+      "fraud_ratio": 0.0058068791380797595
+    },
+    "syn_summary": {
+      "rows": 1167007,
+      "normal_count": 1155374,
+      "fraud_count": 11633,
+      "fraud_ratio": 0.009968234980595661
+    },
+    "control_summary": {
+      "rows": 129668,
+      "normal_count": 128917,
+      "fraud_count": 751,
+      "fraud_ratio": 0.005791714224018262
+    },
+    "schema_validation": {
+      "column_order_match": true,
+      "logical_metadata_type_match": true,
+      "exact_pandas_dtype_match": false,
+      "dtype_by_dataset": {
+        "ori": {
+          "amt": "float64",
+          "lat": "float64",
+          "long": "float64",
+          "city_pop": "float64",
+          "merch_lat": "float64",
+          "merch_long": "float64",
+          "age": "float64",
+          "transaction_hour": "int64",
+          "transaction_weekday": "int64",
+          "transaction_month": "int64",
+          "merchant": "object",
+          "category": "object",
+          "gender": "object",
+          "city": "object",
+          "state": "object",
+          "job": "object",
+          "is_fraud": "int64"
+        },
+        "syn": {
+          "amt": "float64",
+          "lat": "float64",
+          "long": "float64",
+          "city_pop": "float64",
+          "merch_lat": "float64",
+          "merch_long": "float64",
+          "age": "float64",
+          "transaction_hour": "int64",
+          "transaction_weekday": "int64",
+          "transaction_month": "int64",
+          "merchant": "object",
+          "category": "object",
+          "gender": "object",
+          "city": "object",
+          "state": "object",
+          "job": "object",
+          "is_fraud": "int64"
+        },
+        "control": {
+          "amt": "float64",
+          "lat": "float64",
+          "long": "float64",
+          "city_pop": "int64",
+          "merch_lat": "float64",
+          "merch_long": "float64",
+          "age": "int64",
+          "transaction_hour": "int64",
+          "transaction_weekday": "int64",
+          "transaction_month": "int64",
+          "merchant": "object",
+          "category": "object",
+          "gender": "object",
+          "city": "object",
+          "state": "object",
+          "job": "object",
+          "is_fraud": "int64"
+        }
+      },
+      "direct_identifier_columns_present": []
+    }
+  },
+  "configuration": {
+    "n_attacks": 10,
+    "multivariate_n_cols": 3,
+    "univariate_mode": "evaluator.evaluate(mode='univariate')",
+    "multivariate_mode": "evaluator.evaluate(mode='multivariate')",
+    "seed": 42,
+    "max_attempts": 10000000,
+    "confidence_level": 0.95,
+    "evaluator_constructor_n_cols": 3
+  },
+  "feature_types": {
+    "numerical": [
+      "amt",
+      "lat",
+      "long",
+      "city_pop",
+      "merch_lat",
+      "merch_long",
+      "age"
+    ],
+    "categorical": [
+      "transaction_hour",
+      "transaction_weekday",
+      "transaction_month",
+      "merchant",
+      "category",
+      "gender",
+      "city",
+      "state",
+      "job",
+      "is_fraud"
+    ]
+  },
+  "protocol_reuse": {
+    "source_script": "scripts/evaluate_anonymeter_singling_out_10k.py",
+    "same_anonymeter_environment": true,
+    "same_attack_count_and_seed": true,
+    "same_n_cols": true
+  },
+  "raw_count_note": "Control rate/count is corrected by Anonymeter for control/original size difference. The pre-correction control raw success count is not exposed by the public results object in version 1.1.0.",
+  "limitations": [
+    "Direct identifiers such as name, address, and card number are absent.",
+    "Each row is a transaction; this is not a person-level re-identification estimate.",
+    "High-cardinality city/job/merchant were not ablated or tuned in this stage.",
+    "Anonymeter risk is not a formal differential privacy guarantee.",
+    "DCR and Singling-Out are distinct indicators and are not combined."
+  ],
+  "not_run": [
+    "Linkability",
+    "Inference",
+    "Membership Inference Attack",
+    "additional DCR",
+    "fraud-only Singling-Out",
+    "n_cols sweep",
+    "city/job/merchant ablation",
+    "External Real Test",
+    "additional synthetic generation",
+    "aggregate privacy score"
+  ]
+}

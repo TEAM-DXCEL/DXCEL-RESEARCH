@@ -1,0 +1,8 @@
+target,feature,association_definition,real_association,synthetic_association,absolute_difference
+is_fraud,amt,Pearson correlation with binary target (point-biserial equivalent),0.2222963515391689,0.13267044217611404,0.08962590936305487
+is_fraud,lat,Pearson correlation with binary target (point-biserial equivalent),0.001735722702542164,-0.00639331735263738,0.008129040055179544
+is_fraud,long,Pearson correlation with binary target (point-biserial equivalent),0.002158152404179567,0.0019763290017882056,0.00018182340239136134
+is_fraud,city_pop,Pearson correlation with binary target (point-biserial equivalent),0.0026537386210510206,0.0007712077679237488,0.0018825308531272718
+is_fraud,merch_lat,Pearson correlation with binary target (point-biserial equivalent),0.001588215500767581,-0.006400210499830663,0.007988426000598244
+is_fraud,merch_long,Pearson correlation with binary target (point-biserial equivalent),0.0021616810573676804,0.002195373775055494,3.369271768781379e-05
+is_fraud,age,Pearson correlation with binary target (point-biserial equivalent),0.012066674028478707,0.026593581400082184,0.014526907371603478

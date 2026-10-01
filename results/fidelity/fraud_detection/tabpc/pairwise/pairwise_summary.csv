@@ -1,0 +1,17 @@
+section,metric,value
+pearson,mean_absolute_difference,0.00772967249849935
+pearson,median_absolute_difference,0.0029233266905941413
+pearson,maximum_absolute_difference,0.047711161618782395
+pearson,maximum_difference_pair,city_pop <-> age
+spearman,mean_absolute_difference,0.009777489635247914
+spearman,median_absolute_difference,0.00217769805694658
+spearman,maximum_absolute_difference,0.07799330609196208
+spearman,maximum_difference_pair,city_pop <-> age
+cramers_v_feature_only,mean_absolute_difference,0.05606107202954586
+cramers_v_feature_only,median_absolute_difference,0.003711429123315446
+cramers_v_feature_only,maximum_absolute_difference,0.5869673005647815
+cramers_v_feature_only,maximum_difference_pair,city <-> job
+target_numerical,largest_absolute_difference,0.008012668824416999
+target_numerical,largest_difference_feature,age
+target_categorical,largest_absolute_difference,0.12880744289174373
+target_categorical,largest_difference_feature,city

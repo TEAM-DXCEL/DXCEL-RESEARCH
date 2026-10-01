@@ -1,0 +1,24 @@
+Dimension,Analysis,Metric,Result,Interpretation
+Fidelity,Marginal,Mean Numerical KS Complement,0.989372,Four numerical columns averaged from the saved marginal metrics.
+Fidelity,Marginal,Minimum Numerical KS Complement,0.986111 (cardholder_age),Lowest numerical marginal similarity in the saved results.
+Fidelity,Marginal,Mean Categorical JSD (5 columns including is_fraud),0.000190,Categorical marginal divergence averaged over the saved categorical metrics.
+Fidelity,Marginal,Maximum Categorical JSD,0.000916 (transaction_hour),Largest categorical marginal divergence in the saved results.
+Fidelity,Marginal,Fraud Proportion Real → Synthetic,1.5000% → 1.4125%; absolute difference 0.0875%,Population-level target prevalence comparison; not a conditional result.
+Fidelity,Pairwise,Pearson Mean Absolute Difference,0.011256,Average absolute difference across numerical Pearson pairs.
+Fidelity,Pairwise,Spearman Mean Absolute Difference,0.009347,Average absolute difference across numerical Spearman pairs.
+Fidelity,Pairwise,Cramér's V Mean Absolute Difference,0.009714,Average absolute difference across categorical association pairs.
+Fidelity,Pairwise,Largest Pearson Pair Difference,0.019908 (velocity_last_24h <-> cardholder_age),Largest saved numerical Pearson difference.
+Fidelity,Pairwise,Largest Spearman Pair Difference,0.019331 (amount <-> velocity_last_24h),Largest saved numerical Spearman difference.
+Fidelity,Pairwise,Largest Fraud-Feature Association Difference,0.031820 (location_mismatch ↔ is_fraud),Largest saved categorical association difference involving is_fraud.
+Fidelity,Conditional / Fraud,Mean Numerical KS Complement,0.891921,Average within is_fraud=1; the fraud subgroup contains 108 real and 113 synthetic rows.
+Fidelity,Conditional / Fraud,Worst Numerical Feature,amount: 0.852507,Lowest fraud-subgroup numerical KS Complement.
+Fidelity,Conditional / Fraud,Maximum Categorical JSD,transaction_hour: 0.059987,Largest fraud-subgroup categorical divergence.
+Fidelity,Conditional / Fraud,location_mismatch Proportion Difference,0.067191,Saved fraud-subgroup maximum category proportion difference.
+Fidelity,Conditional / Fraud,foreign_transaction Proportion Difference,0.031383,Saved fraud-subgroup maximum category proportion difference.
+Fidelity,Conditional / Normal,Mean Numerical KS Complement,0.989753,"Average within is_fraud=0; the normal subgroup contains 7,092 real and 7,887 synthetic rows."
+Fidelity,Conditional / Normal,Maximum Categorical JSD,transaction_hour: 0.000932,Largest normal-subgroup categorical divergence.
+Fidelity,Global / SDMetrics,Overall Quality,0.991440,Primary global report; its default pair-trend component is NaN.
+Fidelity,Global / SDMetrics,Column Shapes,0.991440,Population-level column-shape score.
+Fidelity,Global / SDMetrics,Default Column Pair Trends,NaN,"No pair met the default threshold, so no pair-trend score was available; it was not replaced with zero."
+Fidelity,Global / SDMetrics,Threshold=0 Diagnostic Column Pair Trends,0.973790,Supplementary diagnostic including all pairs; not the primary report score.
+Fidelity,Global / C2ST,ROC-AUC Mean (95% CI),"0.560831 [0.544794, 0.576867]",Classifier-based Real/Synthetic distinguishability; permutation ROC-AUC was 0.497997.

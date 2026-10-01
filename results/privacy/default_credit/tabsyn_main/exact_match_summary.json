@@ -1,0 +1,21 @@
+{
+  "component": "Exact Match",
+  "real_reference": "/home/youngseok3/Dxcel/data/processed/default_credit/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/default_credit/tabsyn_main_24300.csv",
+  "real_train_rows": 24300,
+  "synthetic_rows": 24300,
+  "synthetic_duplicate_excess_rows": 3,
+  "synthetic_rows_in_duplicate_groups": 6,
+  "synthetic_duplicate_excess_rate": 0.0001234567901234568,
+  "synthetic_rows_exactly_matching_real_train": 19,
+  "unique_exact_matching_patterns": 18,
+  "exact_match_rate": 0.0007818930041152264,
+  "exact_match_percent": 0.07818930041152264,
+  "status": "complete",
+  "interpretation_limit": "Exact Match alone cannot establish or rule out memorization; DCR/MIA require an unexposed non-member reference.",
+  "unread_inputs": [
+    "Validation",
+    "External Real Test",
+    "Privacy Holdout"
+  ]
+}

@@ -1,0 +1,15 @@
+item,value
+numerical_columns,"[""amt"", ""lat"", ""long"", ""city_pop"", ""merch_lat"", ""merch_long"", ""age""]"
+categorical_columns,"[""transaction_hour"", ""transaction_weekday"", ""transaction_month"", ""merchant"", ""category"", ""gender"", ""city"", ""state"", ""job""]"
+target_excluded_from_features,true
+numerical_transform,"""passthrough; no scaling or imputation"""
+categorical_transform,"""OneHotEncoder(handle_unknown=ignore, sparse_output=True)"""
+preprocessing_fit_dataset,"""real_train only"""
+test_operation,"""transform only"""
+encoded_train_shape,"[1167007, 2198]"
+encoded_test_shape,"[555719, 2198]"
+encoded_feature_count,2198
+encoded_train_sparse,true
+encoded_test_sparse,true
+unseen_test_category_counts,"{""transaction_hour"": 0, ""transaction_weekday"": 0, ""transaction_month"": 0, ""merchant"": 0, ""category"": 0, ""gender"": 0, ""city"": 12, ""state"": 0, ""job"": 3}"
+preprocessing_seconds,1.3311466528102756

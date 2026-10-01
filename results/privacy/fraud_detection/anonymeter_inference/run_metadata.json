@@ -1,0 +1,218 @@
+{
+  "experiment": "fraud_detection_anonymeter_inference_is_fraud",
+  "status": "completed",
+  "started_at_utc": "2026-09-23T07:19:45.692956+00:00",
+  "environment": {
+    "conda_environment": "anonymeter_compat",
+    "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:42:31) [GCC 14.4.0]",
+    "anonymeter": "1.1.0",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.7.2"
+  },
+  "paths": {
+    "ori_training": "TabDiff/data/fraud_detection/train.csv",
+    "synthetic": "data/synthetic/fraud_detection/tabdiff_final_1167007.csv",
+    "control_privacy_holdout": "data/processed/fraud_detection/privacy_holdout.csv",
+    "external_real_test_used": false
+  },
+  "protocol": {
+    "evaluator": "anonymeter.evaluators.InferenceEvaluator",
+    "secret": "is_fraud",
+    "auxiliary_columns": [
+      "amt",
+      "lat",
+      "long",
+      "city_pop",
+      "merch_lat",
+      "merch_long",
+      "age",
+      "transaction_hour",
+      "transaction_weekday",
+      "transaction_month",
+      "merchant",
+      "category",
+      "gender",
+      "city",
+      "state",
+      "job"
+    ],
+    "auxiliary_column_count": 16,
+    "regression": false,
+    "n_attacks": 500,
+    "seed_requested": 42,
+    "n_jobs": -2,
+    "confidence_level": 0.95,
+    "predictor": "official default KNNInferencePredictor"
+  },
+  "baseline_definition": {
+    "implementation": "anonymeter.evaluators.inference_evaluator._run_attack(..., naive=True)",
+    "behavior": "syn.sample(n_attacks)[secret]",
+    "meaning": "random guesses sampled from the synthetic secret marginal",
+    "not_majority_predictor": "The official baseline is not an explicit always-is_fraud=0 majority classifier."
+  },
+  "seed_note": {
+    "python_and_numpy_global_seed_set": true,
+    "public_inference_evaluator_seed_argument": false,
+    "official_source_modified": false
+  },
+  "limitations": [
+    "is_fraud is a fraud-classification target, not a direct personal, medical, income, or identity secret.",
+    "Attack success is sensitive to the severe class imbalance and must be interpreted with main/control/baseline together.",
+    "The official Anonymeter baseline is synthetic-secret-marginal random sampling, not the majority-class diagnostic.",
+    "No name, address, card number, or person identifier is present; this is a target-attribute inference proxy.",
+    "Inference risk is not a formal differential privacy guarantee.",
+    "External Real Test was not read or used."
+  ],
+  "not_run": [
+    "other secret attributes",
+    "auxiliary feature sweep",
+    "Singling-Out rerun",
+    "Linkability rerun",
+    "Membership Inference Attack",
+    "External Real Test",
+    "TabDiff retraining",
+    "additional synthetic generation",
+    "attack-parameter tuning"
+  ],
+  "rows": {
+    "ori_training": 1050306,
+    "synthetic": 1167007,
+    "control_privacy_holdout": 129668
+  },
+  "schema_validation": {
+    "column_order_match": true,
+    "logical_metadata_type_match": true,
+    "exact_pandas_dtype_match": false,
+    "dtype_by_dataset": {
+      "ori_training": {
+        "amt": "float64",
+        "lat": "float64",
+        "long": "float64",
+        "city_pop": "float64",
+        "merch_lat": "float64",
+        "merch_long": "float64",
+        "age": "float64",
+        "transaction_hour": "int64",
+        "transaction_weekday": "int64",
+        "transaction_month": "int64",
+        "merchant": "object",
+        "category": "object",
+        "gender": "object",
+        "city": "object",
+        "state": "object",
+        "job": "object",
+        "is_fraud": "int64"
+      },
+      "synthetic": {
+        "amt": "float64",
+        "lat": "float64",
+        "long": "float64",
+        "city_pop": "float64",
+        "merch_lat": "float64",
+        "merch_long": "float64",
+        "age": "float64",
+        "transaction_hour": "int64",
+        "transaction_weekday": "int64",
+        "transaction_month": "int64",
+        "merchant": "object",
+        "category": "object",
+        "gender": "object",
+        "city": "object",
+        "state": "object",
+        "job": "object",
+        "is_fraud": "int64"
+      },
+      "control_privacy_holdout": {
+        "amt": "float64",
+        "lat": "float64",
+        "long": "float64",
+        "city_pop": "int64",
+        "merch_lat": "float64",
+        "merch_long": "float64",
+        "age": "int64",
+        "transaction_hour": "int64",
+        "transaction_weekday": "int64",
+        "transaction_month": "int64",
+        "merchant": "object",
+        "category": "object",
+        "gender": "object",
+        "city": "object",
+        "state": "object",
+        "job": "object",
+        "is_fraud": "int64"
+      }
+    },
+    "logical_numerical_columns": [
+      "amt",
+      "lat",
+      "long",
+      "city_pop",
+      "merch_lat",
+      "merch_long",
+      "age"
+    ],
+    "logical_categorical_columns": [
+      "transaction_hour",
+      "transaction_weekday",
+      "transaction_month",
+      "merchant",
+      "category",
+      "gender",
+      "city",
+      "state",
+      "job"
+    ],
+    "direct_identifier_columns_present": []
+  },
+  "finished_at_utc": "2026-09-23T07:20:00.794677+00:00",
+  "runtime_seconds": 15.101740610785782,
+  "peak_rss_gib": 2.9907760620117188,
+  "result": {
+    "status": "completed",
+    "secret": "is_fraud",
+    "regression": false,
+    "requested_n_attacks": 500,
+    "n_jobs": -2,
+    "seed": 42,
+    "confidence_level": 0.95,
+    "n_attacks_ori": 500,
+    "n_attacks_baseline": 500,
+    "n_attacks_control": 500,
+    "n_success_main": 494,
+    "n_success_baseline": 0,
+    "n_success_control": 494,
+    "main_attack_success_rate": {
+      "value": 0.9842793218547625,
+      "error": 0.010209682971209794,
+      "ci_lower": 0.9740696388835527,
+      "ci_upper": 0.9944890048259724
+    },
+    "control_attack_success_rate": {
+      "value": 0.9842793218547625,
+      "error": 0.010209682971209794,
+      "ci_lower": 0.9740696388835527,
+      "ci_upper": 0.9944890048259724
+    },
+    "baseline_attack_success_rate": {
+      "value": 0.0038121702307761206,
+      "error": 0.00381217023077612,
+      "ci_lower": 4.336808689942018e-19,
+      "ci_upper": 0.007624340461552241
+    },
+    "privacy_risk": {
+      "value": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.9184509721540655
+    },
+    "baseline_risk": {
+      "value": 0.0038121702307761206,
+      "ci_lower": 4.336808689942018e-19,
+      "ci_upper": 0.007624340461552241
+    },
+    "main_minus_control_corrected_rate": 0.0,
+    "main_minus_control_raw_success": 0
+  },
+  "error": null
+}

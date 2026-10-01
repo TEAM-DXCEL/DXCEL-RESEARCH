@@ -1,0 +1,2 @@
+status,n_attacks,n_neighbors,n_success_main,n_success_control,n_success_baseline,main_attack,control_attack,baseline_attack,privacy_risk,risk_ci_lower,risk_ci_upper
+completed,500,1,0,0,0,0.0038121702307761206,0.0038121702307761206,0.0038121702307761206,0.0,0.0,0.005411853750198381

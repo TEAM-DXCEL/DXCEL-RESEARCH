@@ -1,0 +1,5 @@
+report_mode,property,status,path,error
+default,Column Shapes,saved,/home/youngseok3/Dxcel/results/fidelity/credit_fraud_10k/sdmetrics/plots/default_column_shapes.html,
+default,Column Pair Trends,saved,/home/youngseok3/Dxcel/results/fidelity/credit_fraud_10k/sdmetrics/plots/default_column_pair_trends.html,
+threshold0,Column Shapes,saved,/home/youngseok3/Dxcel/results/fidelity/credit_fraud_10k/sdmetrics/plots/threshold0_column_shapes.html,
+threshold0,Column Pair Trends,saved,/home/youngseok3/Dxcel/results/fidelity/credit_fraud_10k/sdmetrics/plots/threshold0_column_pair_trends.html,

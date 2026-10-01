@@ -1,0 +1,4 @@
+rank,table,column_name,metric,score,percentage
+1,credit_fraud_10k,foreign_transaction,TVComplement,0.9998472222222222,99.98472222222222
+2,credit_fraud_10k,is_fraud,TVComplement,0.999125,99.91250000000001
+3,credit_fraud_10k,location_mismatch,TVComplement,0.9978611111111111,99.78611111111111

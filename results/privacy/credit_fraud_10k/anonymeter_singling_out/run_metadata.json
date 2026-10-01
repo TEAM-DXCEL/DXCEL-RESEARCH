@@ -1,0 +1,103 @@
+{
+  "environment": {
+    "conda_environment": "anonymeter",
+    "python": "3.10.21",
+    "anonymeter_version": "1.1.0",
+    "scikit_learn": "1.7.2",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "dependency_check": "pip check passed"
+  },
+  "inputs": {
+    "ori_path": "TabDiff/data/credit_fraud_10k/train.csv",
+    "syn_path": "data/synthetic/credit_fraud_10k/tabdiff_final_8000.csv",
+    "control_path": "data/processed/credit_card_fraud_10k/privacy_holdout.csv",
+    "external_real_test_used": false,
+    "ori_rows": 7200,
+    "syn_rows": 8000,
+    "control_rows": 1000,
+    "schema_validation": {
+      "column_order_match": true,
+      "logical_metadata_type_match": true,
+      "exact_pandas_dtype_match": false,
+      "dtype_by_dataset": {
+        "ori": {
+          "amount": "float64",
+          "transaction_hour": "int64",
+          "merchant_category": "object",
+          "foreign_transaction": "int64",
+          "location_mismatch": "int64",
+          "device_trust_score": "float64",
+          "velocity_last_24h": "float64",
+          "cardholder_age": "float64",
+          "is_fraud": "int64"
+        },
+        "syn": {
+          "amount": "float64",
+          "transaction_hour": "int64",
+          "merchant_category": "object",
+          "foreign_transaction": "int64",
+          "location_mismatch": "int64",
+          "device_trust_score": "float64",
+          "velocity_last_24h": "float64",
+          "cardholder_age": "float64",
+          "is_fraud": "int64"
+        },
+        "control": {
+          "amount": "float64",
+          "transaction_hour": "int64",
+          "merchant_category": "object",
+          "foreign_transaction": "int64",
+          "location_mismatch": "int64",
+          "device_trust_score": "int64",
+          "velocity_last_24h": "int64",
+          "cardholder_age": "int64",
+          "is_fraud": "int64"
+        }
+      },
+      "direct_identifier_columns_present": []
+    }
+  },
+  "configuration": {
+    "n_attacks": 500,
+    "multivariate_n_cols": 3,
+    "univariate_mode": "evaluator.evaluate(mode='univariate')",
+    "multivariate_mode": "evaluator.evaluate(mode='multivariate')",
+    "seed": 42,
+    "max_attempts": 10000000,
+    "confidence_level": 0.95
+  },
+  "feature_types": {
+    "numerical": [
+      "amount",
+      "device_trust_score",
+      "velocity_last_24h",
+      "cardholder_age"
+    ],
+    "categorical": [
+      "transaction_hour",
+      "merchant_category",
+      "foreign_transaction",
+      "location_mismatch",
+      "is_fraud"
+    ]
+  },
+  "limitations": [
+    "No direct identifiers such as name, address, or card number are present.",
+    "Results measure quasi-identifier/feature-combination record distinguishability.",
+    "Anonymeter risk is not a formal differential privacy guarantee.",
+    "DCR and Singling-Out are distinct indicators and are not combined into one score."
+  ],
+  "not_run": [
+    "Linkability",
+    "Inference",
+    "Membership Inference Attack",
+    "additional DCR",
+    "additional utility evaluation",
+    "External Real Test",
+    "additional TabDiff training",
+    "additional synthetic generation",
+    "hyperparameter tuning"
+  ]
+}

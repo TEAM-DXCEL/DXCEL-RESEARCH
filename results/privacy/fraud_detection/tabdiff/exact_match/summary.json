@@ -1,0 +1,7 @@
+{
+  "real_rows": 1050306,
+  "synthetic_rows": 1167007,
+  "synthetic_internal_duplicate_excess": 0,
+  "synthetic_rows_matching_real_train": 0,
+  "numeric_normalization": "float32, same as generator input arrays"
+}

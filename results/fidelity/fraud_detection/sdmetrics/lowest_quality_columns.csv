@@ -1,0 +1,6 @@
+rank,table,column_name,metric,score,percentage
+1,fraud_detection,city,TVComplement,0.9595835166350573,95.95835166350572
+2,fraud_detection,age,KSComplement,0.9784045257902021,97.84045257902021
+3,fraud_detection,city_pop,KSComplement,0.9795702802595008,97.95702802595008
+4,fraud_detection,job,TVComplement,0.9800268226802163,98.00268226802163
+5,fraud_detection,state,TVComplement,0.988449718387379,98.8449718387379

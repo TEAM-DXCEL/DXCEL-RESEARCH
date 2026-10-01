@@ -1,0 +1,19 @@
+reference_dataset,dataset,column,real_train_unique_count,dataset_unique_count,unseen_count,unseen_categories
+real_train,privacy_holdout,transaction_hour,24,24,0,[]
+real_train,privacy_holdout,transaction_weekday,7,7,0,[]
+real_train,privacy_holdout,transaction_month,12,12,0,[]
+real_train,privacy_holdout,merchant,693,693,0,[]
+real_train,privacy_holdout,category,14,14,0,[]
+real_train,privacy_holdout,gender,2,2,0,[]
+real_train,privacy_holdout,city,894,875,0,[]
+real_train,privacy_holdout,state,51,50,0,[]
+real_train,privacy_holdout,job,494,487,0,[]
+real_train,real_test,transaction_hour,24,24,0,[]
+real_train,real_test,transaction_weekday,7,7,0,[]
+real_train,real_test,transaction_month,12,7,0,[]
+real_train,real_test,merchant,693,693,0,[]
+real_train,real_test,category,14,14,0,[]
+real_train,real_test,gender,2,2,0,[]
+real_train,real_test,city,894,849,12,"[""Craig"", ""Grifton"", ""Guthrie"", ""Kirkwood"", ""Kirtland"", ""Lexington"", ""Morrowville"", ""Rice"", ""Seligman"", ""Senatobia"", ""Springville"", ""Wever""]"
+real_train,real_test,state,51,50,0,[]
+real_train,real_test,job,494,478,3,"[""Engineer, water"", ""Operational investment banker"", ""Software engineer""]"

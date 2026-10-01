@@ -1,0 +1,17 @@
+{
+  "comparison": "TabDiff train Real vs final synthetic",
+  "real_path": "/home/youngseok3/Dxcel/TabDiff/data/credit_fraud_10k/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/credit_fraud_10k/tabdiff_final_8000.csv",
+  "real_rows": 7200,
+  "synthetic_rows": 8000,
+  "amount_bins": 10,
+  "binning": "Real Amount quantiles; same fixed edges applied to Synthetic",
+  "top_percentages": [
+    1,
+    5,
+    10,
+    25
+  ],
+  "joint_distribution": "P(Amount bin, is_fraud)",
+  "external_test_or_holdout_loaded": false
+}

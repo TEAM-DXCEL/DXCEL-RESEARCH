@@ -1,0 +1,10 @@
+{
+  "pid": 196054,
+  "gpu_physical": 0,
+  "command": [
+    "/home/youngseok3/.conda/envs/tabpc/bin/python",
+    "-u",
+    "scripts/run_tabpc_fraud_train_only.py"
+  ],
+  "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_train_only_background.log"
+}

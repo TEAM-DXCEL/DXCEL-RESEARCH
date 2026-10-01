@@ -1,0 +1,3 @@
+dataset,rows,normal_count,fraud_count,fraud_proportion
+TabDiff Actual Train,1050306,1044207,6099,0.0058068791380797595
+Final Synthetic,1167007,1155374,11633,0.009968234980595661

@@ -1,0 +1,14 @@
+{
+  "pid": 547847,
+  "command": [
+    "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+    "-u",
+    "/home/youngseok3/Dxcel/scripts/run_tabdiff_parallel_default.py"
+  ],
+  "log": "/home/youngseok3/Dxcel/logs/tabdiff_default_parallel_supervisor.log",
+  "physical_gpu": 2,
+  "logical_gpu": 0,
+  "started_at_utc": "2026-09-27T06:10:25.646044+00:00",
+  "official_source_modified": false,
+  "sequential_supervisor": "TabDiff branch will be skipped because this process owns checkpoint directory"
+}

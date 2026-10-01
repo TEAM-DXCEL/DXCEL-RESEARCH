@@ -1,0 +1,114 @@
+{
+  "model": "tabpc",
+  "completed_at_utc": "2026-09-29T05:59:23.066421+00:00",
+  "state": "complete_with_unavailable_metric",
+  "complete_stages": [
+    "marginal",
+    "pairwise",
+    "conditional",
+    "amount_structure",
+    "wnmis",
+    "sdmetrics",
+    "utility",
+    "exact_match",
+    "dcr_overfitting",
+    "dcr_baseline",
+    "linkability",
+    "inference",
+    "c2st"
+  ],
+  "unavailable_stages": [
+    "singling_out"
+  ],
+  "unavailable_reason": {
+    "singling_out": "Anonymeter/SciPy ValueError: x is not within the trust region, reproduced in two full-setting attempts; no risk estimate is reported."
+  },
+  "stages": {
+    "marginal": {
+      "state": "complete",
+      "attempt": 2,
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabpc/marginal",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_marginal_retry1.log"
+    },
+    "pairwise": {
+      "state": "complete",
+      "attempt": 2,
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabpc/pairwise",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_pairwise_retry1.log"
+    },
+    "conditional": {
+      "state": "complete",
+      "attempt": 2,
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabpc/conditional",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_conditional_retry1.log"
+    },
+    "amount_structure": {
+      "state": "complete",
+      "attempt": 1,
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabpc/amount_structure",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_amount_structure.log"
+    },
+    "wnmis": {
+      "state": "complete",
+      "attempt": 2,
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabpc/wnmis",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_wnmis_retry1.log"
+    },
+    "sdmetrics": {
+      "state": "complete",
+      "attempt": 2,
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabpc/sdmetrics",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_sdmetrics_retry1.log"
+    },
+    "utility": {
+      "state": "complete",
+      "attempt": 1,
+      "output_dir": "/home/youngseok3/Dxcel/results/utility/fraud_detection/tabpc/tstr",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_utility.log"
+    },
+    "exact_match": {
+      "state": "complete",
+      "attempt": 1,
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabpc/exact_match",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_exact_match.log"
+    },
+    "dcr_overfitting": {
+      "state": "complete",
+      "attempt": 1,
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabpc/dcr_overfitting",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_dcr_overfitting.log"
+    },
+    "dcr_baseline": {
+      "state": "complete",
+      "attempt": 1,
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabpc/dcr_baseline",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_dcr_baseline.log"
+    },
+    "linkability": {
+      "state": "complete",
+      "attempt": 1,
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabpc/linkability",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_linkability.log"
+    },
+    "inference": {
+      "state": "complete",
+      "attempt": 1,
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabpc/inference",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_inference.log"
+    },
+    "singling_out": {
+      "state": "unavailable",
+      "attempt": 2,
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabpc/singling_out",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_singling_out_retry1.log"
+    },
+    "c2st": {
+      "state": "complete",
+      "attempt": 1,
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabpc/c2st",
+      "log": "/home/youngseok3/Dxcel/logs/tabpc_fraud_eval_c2st.log"
+    }
+  },
+  "first_attempt_status": "results/tabpc/fraud_detection/evaluation/status.json",
+  "retry_status": "results/tabpc/fraud_detection/evaluation/retry_status.json"
+}

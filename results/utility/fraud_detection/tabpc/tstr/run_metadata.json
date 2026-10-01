@@ -1,0 +1,218 @@
+{
+  "created_at_utc": "2026-09-29T05:31:51.206651+00:00",
+  "started_at_utc": "2026-09-29T05:31:23.878686+00:00",
+  "script": "/home/youngseok3/Dxcel/scripts/train_synthetic_tstr_fraud_detection.py",
+  "command": "/home/youngseok3/Dxcel/scripts/train_synthetic_tstr_fraud_detection.py --synthetic-train-path /home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabpc_main_best_1167007.csv --output-dir /home/youngseok3/Dxcel/results/utility/fraud_detection/tabpc/tstr --save-predictions",
+  "python_version": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+  "package_versions": {
+    "pandas": "2.3.3",
+    "numpy": "1.26.4",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "input_paths": {
+    "synthetic_train": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabpc_main_best_1167007.csv",
+    "external_real_test": "data/processed/fraud_detection/real_test.csv",
+    "privacy_holdout": "not read or used"
+  },
+  "seed": 42,
+  "threshold": 0.5,
+  "trtr_reference_metrics": {
+    "PR-AUC (Average Precision)": 0.801597,
+    "ROC-AUC": 0.99342,
+    "F1": 0.742692,
+    "Precision": 0.853511,
+    "Recall": 0.657343,
+    "Balanced Accuracy": 0.828453,
+    "Accuracy": 0.998242,
+    "true_negative": 553332,
+    "false_positive": 242,
+    "false_negative": 735,
+    "true_positive": 1410
+  },
+  "model_parameters": {
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "device": "cpu",
+    "random_state": 42,
+    "n_jobs": 1,
+    "scale_pos_weight": 1.0
+  },
+  "preprocessing": {
+    "numerical_columns": [
+      "amt",
+      "lat",
+      "long",
+      "city_pop",
+      "merch_lat",
+      "merch_long",
+      "age"
+    ],
+    "categorical_columns": [
+      "transaction_hour",
+      "transaction_weekday",
+      "transaction_month",
+      "merchant",
+      "category",
+      "gender",
+      "city",
+      "state",
+      "job"
+    ],
+    "target_excluded_from_features": true,
+    "numerical_transform": "passthrough; no scaling or imputation",
+    "categorical_transform": "OneHotEncoder(handle_unknown=ignore, sparse_output=True)",
+    "preprocessing_fit_dataset": "synthetic_train only",
+    "test_operation": "external_real_test transform only",
+    "encoded_train_shape": [
+      1167007,
+      2198
+    ],
+    "encoded_test_shape": [
+      555719,
+      2198
+    ],
+    "encoded_feature_count": 2198,
+    "encoded_train_sparse": true,
+    "encoded_test_sparse": true,
+    "unseen_test_category_counts": {
+      "transaction_hour": 0,
+      "transaction_weekday": 0,
+      "transaction_month": 0,
+      "merchant": 0,
+      "category": 0,
+      "gender": 0,
+      "city": 12,
+      "state": 0,
+      "job": 3
+    },
+    "preprocessing_seconds": 1.7204449558630586
+  },
+  "timing_seconds": {
+    "preprocessing": 1.7204449558630586,
+    "model_fit": 17.38622668851167,
+    "evaluation": 2.1341931987553835,
+    "total": 27.327941906638443
+  },
+  "not_performed": [
+    "privacy holdout use",
+    "fraud prevalence correction",
+    "synthetic resampling",
+    "class weighting",
+    "SMOTE/oversampling/undersampling",
+    "hyperparameter tuning",
+    "threshold tuning",
+    "DCR/Anonymeter",
+    "additional fidelity analysis",
+    "additional synthetic generation"
+  ],
+  "synthetic_train_summary": {
+    "rows": 1167007,
+    "normal_count": 1160255,
+    "fraud_count": 6752,
+    "fraud_ratio": 0.005785740788187217
+  },
+  "external_real_test_summary": {
+    "rows": 555719,
+    "normal_count": 553574,
+    "fraud_count": 2145,
+    "fraud_ratio": 0.0038598644278853163
+  },
+  "tstr_metrics": {
+    "PR-AUC (Average Precision)": 0.7473855869250549,
+    "ROC-AUC": 0.99031078259727,
+    "F1": 0.7053854276663146,
+    "Precision": 0.8131466828971394,
+    "Recall": 0.6228438228438229,
+    "Balanced Accuracy": 0.811144622387383,
+    "Accuracy": 0.9979917908151422,
+    "true_negative": 553267,
+    "false_positive": 307,
+    "false_negative": 809,
+    "true_positive": 1336
+  },
+  "comparison": [
+    {
+      "metric": "PR-AUC (Average Precision)",
+      "TRTR": 0.801597,
+      "TSTR": 0.7473855869250549,
+      "difference_TSTR_minus_TRTR": -0.05421141307494515,
+      "retention_TSTR_over_TRTR": 0.9323707385694493
+    },
+    {
+      "metric": "ROC-AUC",
+      "TRTR": 0.99342,
+      "TSTR": 0.99031078259727,
+      "difference_TSTR_minus_TRTR": -0.003109217402729958,
+      "retention_TSTR_over_TRTR": 0.9968701884371868
+    },
+    {
+      "metric": "F1",
+      "TRTR": 0.742692,
+      "TSTR": 0.7053854276663146,
+      "difference_TSTR_minus_TRTR": -0.037306572333685395,
+      "retention_TSTR_over_TRTR": 0.9497684473056323
+    },
+    {
+      "metric": "Precision",
+      "TRTR": 0.853511,
+      "TSTR": 0.8131466828971394,
+      "difference_TSTR_minus_TRTR": -0.04036431710286059,
+      "retention_TSTR_over_TRTR": 0.9527079122555414
+    },
+    {
+      "metric": "Recall",
+      "TRTR": 0.657343,
+      "TSTR": 0.6228438228438229,
+      "difference_TSTR_minus_TRTR": -0.03449917715617712,
+      "retention_TSTR_over_TRTR": 0.9475172365778944
+    },
+    {
+      "metric": "Balanced Accuracy",
+      "TRTR": 0.828453,
+      "TSTR": 0.811144622387383,
+      "difference_TSTR_minus_TRTR": -0.017308377612616943,
+      "retention_TSTR_over_TRTR": 0.9791075925699866
+    },
+    {
+      "metric": "Accuracy",
+      "TRTR": 0.998242,
+      "TSTR": 0.9979917908151422,
+      "difference_TSTR_minus_TRTR": -0.00025020918485774146,
+      "retention_TSTR_over_TRTR": 0.9997493501727459
+    }
+  ],
+  "confusion_matrix_comparison": [
+    {
+      "cell": "TN",
+      "TRTR": 553332,
+      "TSTR": 553267,
+      "difference_TSTR_minus_TRTR": -65
+    },
+    {
+      "cell": "FP",
+      "TRTR": 242,
+      "TSTR": 307,
+      "difference_TSTR_minus_TRTR": 65
+    },
+    {
+      "cell": "FN",
+      "TRTR": 735,
+      "TSTR": 809,
+      "difference_TSTR_minus_TRTR": 74
+    },
+    {
+      "cell": "TP",
+      "TRTR": 1410,
+      "TSTR": 1336,
+      "difference_TSTR_minus_TRTR": -74
+    }
+  ]
+}

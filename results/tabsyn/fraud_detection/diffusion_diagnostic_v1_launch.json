@@ -1,0 +1,10 @@
+{
+  "pid": 195823,
+  "gpu_physical": 1,
+  "command": [
+    "/home/youngseok3/.conda/envs/tabsyn/bin/python",
+    "-u",
+    "scripts/run_tabsyn_diffusion_diagnostic.py"
+  ],
+  "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_diffusion_diagnostic_background.log"
+}

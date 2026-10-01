@@ -1,0 +1,38 @@
+{
+  "models": {
+    "A-4000-s43": "/home/youngseok3/Dxcel/data/synthetic/default_credit/curve/A-4000-s43.csv"
+  },
+  "seed": 42,
+  "attack": "unchanged nearest-synthetic mixed-type DCR MIA (evaluate_tabpc_default_privacy.py)",
+  "control": "External Real Test reused (non-dedicated), exact exposed-value rows excluded",
+  "bootstrap_auc_reps": 1000,
+  "diff_bootstraps": 1000,
+  "dcr_subsample": 600,
+  "dcr_iterations": 20,
+  "pay0_groups": [
+    "-2,-1",
+    "0",
+    "1",
+    ">=2"
+  ],
+  "limit_quantiles": [
+    0.5,
+    0.75,
+    0.9,
+    0.95
+  ],
+  "limit_edges": [
+    140000.0,
+    240000.0,
+    360000.0,
+    430000.0
+  ],
+  "atypicality": "min DCR to another Real Train row (member: 2nd nearest, non-member: nearest), pooled quartiles",
+  "min_control_for_interpretation": 50,
+  "input_sha256": {
+    "train": "fa228b52856016ea7723905875617153cbd14e91df222ca113565bbfba12eb6f",
+    "validation": "41fd2688ac1879b293eff3b6a2b469893828a74acefd2e5baa21b32f6dcec209",
+    "test": "1dcc5f95883e2282ac23eef4cfa4b3e148db6f1e80a14387b3541c6051c95315",
+    "A-4000-s43": "167ed68c7d7eaf5b02b39be8d5e45ba618785d6be6bc433c74eecfd2f77b06d0"
+  }
+}

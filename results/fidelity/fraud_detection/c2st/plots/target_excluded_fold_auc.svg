@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<style>text{font-family:Arial,sans-serif;font-size:13px}.title{font-size:18px;font-weight:600}.axis{stroke:#444;stroke-width:1}.grid{stroke:#dddddd;stroke-width:1}.bar{fill:#4C78A8}.ci{stroke:#F58518;stroke-width:3}.point{fill:#F58518}</style>
+<text x="60" y="28" class="title">Target-excluded C2ST ROC-AUC by fold</text>
+<line x1="75" y1="450.00" x2="865" y2="450.00" class="grid"/>
+<text x="20" y="454.00">0.500</text>
+<line x1="75" y1="352.50" x2="865" y2="352.50" class="grid"/>
+<text x="20" y="356.50">0.531</text>
+<line x1="75" y1="255.00" x2="865" y2="255.00" class="grid"/>
+<text x="20" y="259.00">0.563</text>
+<line x1="75" y1="157.50" x2="865" y2="157.50" class="grid"/>
+<text x="20" y="161.50">0.594</text>
+<line x1="75" y1="60.00" x2="865" y2="60.00" class="grid"/>
+<text x="20" y="64.00">0.625</text>
+<line x1="75" y1="450.00" x2="865" y2="450.00" stroke="#999" stroke-dasharray="5,5"/>
+<rect x="110.55" y="125.43" width="86.90" height="324.57" class="bar"/>
+<text x="149.00" y="475">1</text>
+<text x="132.00" y="117.43">0.6044</text>
+<rect x="268.55" y="135.73" width="86.90" height="314.27" class="bar"/>
+<text x="307.00" y="475">2</text>
+<text x="290.00" y="127.73">0.6011</text>
+<rect x="426.55" y="122.20" width="86.90" height="327.80" class="bar"/>
+<text x="465.00" y="475">3</text>
+<text x="448.00" y="114.20">0.6054</text>
+<rect x="584.55" y="125.74" width="86.90" height="324.26" class="bar"/>
+<text x="623.00" y="475">4</text>
+<text x="606.00" y="117.74">0.6043</text>
+<rect x="742.55" y="136.36" width="86.90" height="313.64" class="bar"/>
+<text x="781.00" y="475">5</text>
+<text x="764.00" y="128.36">0.6009</text>
+<line x1="75" y1="450" x2="865" y2="450" class="axis"/>
+<line x1="75" y1="60" x2="75" y2="450" class="axis"/>
+<text x="75" y="505">Fold</text>
+<text x="740" y="505">Dashed line = AUC 0.5</text>
+</svg>

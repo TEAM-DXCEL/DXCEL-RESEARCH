@@ -1,0 +1,4 @@
+metric,value,definition
+Jensen-Shannon divergence (base 2),0.0007327658427541058,"Squared Jensen-Shannon distance between P(Amount bin, is_fraud)"
+Jensen-Shannon distance (base 2),0.02706964799834135,sqrt(JSD); 0 indicates identical joint distributions
+Total variation distance,0.013805555555555543,"0.5 × L1 distance between P(Amount bin, is_fraud)"

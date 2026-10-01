@@ -1,0 +1,21 @@
+{
+  "component": "Exact Match",
+  "real_reference": "/home/youngseok3/Dxcel/data/processed/default_credit/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/default_credit/curve/A-4000-s42.csv",
+  "real_train_rows": 24300,
+  "synthetic_rows": 24300,
+  "synthetic_duplicate_excess_rows": 8,
+  "synthetic_rows_in_duplicate_groups": 16,
+  "synthetic_duplicate_excess_rate": 0.0003292181069958848,
+  "synthetic_rows_exactly_matching_real_train": 26,
+  "unique_exact_matching_patterns": 24,
+  "exact_match_rate": 0.0010699588477366254,
+  "exact_match_percent": 0.10699588477366255,
+  "status": "complete",
+  "interpretation_limit": "Exact Match alone cannot establish or rule out memorization; DCR/MIA require an unexposed non-member reference.",
+  "unread_inputs": [
+    "Validation",
+    "External Real Test",
+    "Privacy Holdout"
+  ]
+}

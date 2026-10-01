@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="795" viewBox="0 0 830 795">
+<style>text{font-family:Arial,sans-serif;font-size:11px}.title{font-size:16px;font-weight:600}.cell{stroke:#ffffff;stroke-width:1}</style>
+<text x="20" y="28" class="title">Synthetic Cramer&#x27;s V</text>
+<text x="205.00" y="110" text-anchor="middle" transform="rotate(-45 205.00,110)">transaction_ho</text>
+<text x="275.00" y="110" text-anchor="middle" transform="rotate(-45 275.00,110)">transaction_we</text>
+<text x="345.00" y="110" text-anchor="middle" transform="rotate(-45 345.00,110)">transaction_mo</text>
+<text x="415.00" y="110" text-anchor="middle" transform="rotate(-45 415.00,110)">merchant</text>
+<text x="485.00" y="110" text-anchor="middle" transform="rotate(-45 485.00,110)">category</text>
+<text x="555.00" y="110" text-anchor="middle" transform="rotate(-45 555.00,110)">gender</text>
+<text x="625.00" y="110" text-anchor="middle" transform="rotate(-45 625.00,110)">city</text>
+<text x="695.00" y="110" text-anchor="middle" transform="rotate(-45 695.00,110)">state</text>
+<text x="765.00" y="110" text-anchor="middle" transform="rotate(-45 765.00,110)">job</text>
+<text x="162" y="159.00" text-anchor="end">transaction_hour</text>
+<rect x="170" y="120" width="70" height="70" fill="#ff0000" class="cell"/>
+<text x="205.0" y="159.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="240" y="120" width="70" height="70" fill="#fffdfd" class="cell"/>
+<text x="275.0" y="159.0" text-anchor="middle" fill="#222222">0.005</text>
+<rect x="310" y="120" width="70" height="70" fill="#fffdfd" class="cell"/>
+<text x="345.0" y="159.0" text-anchor="middle" fill="#222222">0.005</text>
+<rect x="380" y="120" width="70" height="70" fill="#ffd4d4" class="cell"/>
+<text x="415.0" y="159.0" text-anchor="middle" fill="#222222">0.167</text>
+<rect x="450" y="120" width="70" height="70" fill="#ffc6c6" class="cell"/>
+<text x="485.0" y="159.0" text-anchor="middle" fill="#222222">0.221</text>
+<rect x="520" y="120" width="70" height="70" fill="#fff5f5" class="cell"/>
+<text x="555.0" y="159.0" text-anchor="middle" fill="#222222">0.037</text>
+<rect x="590" y="120" width="70" height="70" fill="#fff2f2" class="cell"/>
+<text x="625.0" y="159.0" text-anchor="middle" fill="#222222">0.050</text>
+<rect x="660" y="120" width="70" height="70" fill="#fffcfc" class="cell"/>
+<text x="695.0" y="159.0" text-anchor="middle" fill="#222222">0.011</text>
+<rect x="730" y="120" width="70" height="70" fill="#fff5f5" class="cell"/>
+<text x="765.0" y="159.0" text-anchor="middle" fill="#222222">0.038</text>
+<text x="162" y="229.00" text-anchor="end">transaction_weekday</text>
+<rect x="170" y="190" width="70" height="70" fill="#fffdfd" class="cell"/>
+<text x="205.0" y="229.0" text-anchor="middle" fill="#222222">0.005</text>
+<rect x="240" y="190" width="70" height="70" fill="#ff0000" class="cell"/>
+<text x="275.0" y="229.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="310" y="190" width="70" height="70" fill="#fffdfd" class="cell"/>
+<text x="345.0" y="229.0" text-anchor="middle" fill="#222222">0.006</text>
+<rect x="380" y="190" width="70" height="70" fill="#fff8f8" class="cell"/>
+<text x="415.0" y="229.0" text-anchor="middle" fill="#222222">0.025</text>
+<rect x="450" y="190" width="70" height="70" fill="#fffdfd" class="cell"/>
+<text x="485.0" y="229.0" text-anchor="middle" fill="#222222">0.004</text>
+<rect x="520" y="190" width="70" height="70" fill="#fffdfd" class="cell"/>
+<text x="555.0" y="229.0" text-anchor="middle" fill="#222222">0.004</text>
+<rect x="590" y="190" width="70" height="70" fill="#fff7f7" class="cell"/>
+<text x="625.0" y="229.0" text-anchor="middle" fill="#222222">0.031</text>
+<rect x="660" y="190" width="70" height="70" fill="#fffcfc" class="cell"/>
+<text x="695.0" y="229.0" text-anchor="middle" fill="#222222">0.009</text>
+<rect x="730" y="190" width="70" height="70" fill="#fff9f9" class="cell"/>
+<text x="765.0" y="229.0" text-anchor="middle" fill="#222222">0.023</text>
+<text x="162" y="299.00" text-anchor="end">transaction_month</text>
+<rect x="170" y="260" width="70" height="70" fill="#fffdfd" class="cell"/>
+<text x="205.0" y="299.0" text-anchor="middle" fill="#222222">0.005</text>
+<rect x="240" y="260" width="70" height="70" fill="#fffdfd" class="cell"/>
+<text x="275.0" y="299.0" text-anchor="middle" fill="#222222">0.006</text>
+<rect x="310" y="260" width="70" height="70" fill="#ff0000" class="cell"/>
+<text x="345.0" y="299.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="380" y="260" width="70" height="70" fill="#fff8f8" class="cell"/>
+<text x="415.0" y="299.0" text-anchor="middle" fill="#222222">0.025</text>
+<rect x="450" y="260" width="70" height="70" fill="#fffefe" class="cell"/>
+<text x="485.0" y="299.0" text-anchor="middle" fill="#222222">0.003</text>
+<rect x="520" y="260" width="70" height="70" fill="#fffefe" class="cell"/>
+<text x="555.0" y="299.0" text-anchor="middle" fill="#222222">0.004</text>
+<rect x="590" y="260" width="70" height="70" fill="#fff7f7" class="cell"/>
+<text x="625.0" y="299.0" text-anchor="middle" fill="#222222">0.030</text>
+<rect x="660" y="260" width="70" height="70" fill="#fffdfd" class="cell"/>
+<text x="695.0" y="299.0" text-anchor="middle" fill="#222222">0.008</text>
+<rect x="730" y="260" width="70" height="70" fill="#fff9f9" class="cell"/>
+<text x="765.0" y="299.0" text-anchor="middle" fill="#222222">0.022</text>
+<text x="162" y="369.00" text-anchor="end">merchant</text>
+<rect x="170" y="330" width="70" height="70" fill="#ffd4d4" class="cell"/>
+<text x="205.0" y="369.0" text-anchor="middle" fill="#222222">0.167</text>
+<rect x="240" y="330" width="70" height="70" fill="#fff8f8" class="cell"/>
+<text x="275.0" y="369.0" text-anchor="middle" fill="#222222">0.025</text>
+<rect x="310" y="330" width="70" height="70" fill="#fff8f8" class="cell"/>
+<text x="345.0" y="369.0" text-anchor="middle" fill="#222222">0.025</text>
+<rect x="380" y="330" width="70" height="70" fill="#ff0000" class="cell"/>
+<text x="415.0" y="369.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="450" y="330" width="70" height="70" fill="#ff0606" class="cell"/>
+<text x="485.0" y="369.0" text-anchor="middle" fill="#ffffff">0.975</text>
+<rect x="520" y="330" width="70" height="70" fill="#fff6f6" class="cell"/>
+<text x="555.0" y="369.0" text-anchor="middle" fill="#222222">0.033</text>
+<rect x="590" y="330" width="70" height="70" fill="#fff7f7" class="cell"/>
+<text x="625.0" y="369.0" text-anchor="middle" fill="#222222">0.028</text>
+<rect x="660" y="330" width="70" height="70" fill="#fff8f8" class="cell"/>
+<text x="695.0" y="369.0" text-anchor="middle" fill="#222222">0.025</text>
+<rect x="730" y="330" width="70" height="70" fill="#fff8f8" class="cell"/>
+<text x="765.0" y="369.0" text-anchor="middle" fill="#222222">0.025</text>
+<text x="162" y="439.00" text-anchor="end">category</text>
+<rect x="170" y="400" width="70" height="70" fill="#ffc6c6" class="cell"/>
+<text x="205.0" y="439.0" text-anchor="middle" fill="#222222">0.221</text>
+<rect x="240" y="400" width="70" height="70" fill="#fffdfd" class="cell"/>
+<text x="275.0" y="439.0" text-anchor="middle" fill="#222222">0.004</text>
+<rect x="310" y="400" width="70" height="70" fill="#fffefe" class="cell"/>
+<text x="345.0" y="439.0" text-anchor="middle" fill="#222222">0.003</text>
+<rect x="380" y="400" width="70" height="70" fill="#ff0606" class="cell"/>
+<text x="415.0" y="439.0" text-anchor="middle" fill="#ffffff">0.975</text>
+<rect x="450" y="400" width="70" height="70" fill="#ff0000" class="cell"/>
+<text x="485.0" y="439.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="520" y="400" width="70" height="70" fill="#fff8f8" class="cell"/>
+<text x="555.0" y="439.0" text-anchor="middle" fill="#222222">0.024</text>
+<rect x="590" y="400" width="70" height="70" fill="#fff4f4" class="cell"/>
+<text x="625.0" y="439.0" text-anchor="middle" fill="#222222">0.040</text>
+<rect x="660" y="400" width="70" height="70" fill="#fffbfb" class="cell"/>
+<text x="695.0" y="439.0" text-anchor="middle" fill="#222222">0.012</text>
+<rect x="730" y="400" width="70" height="70" fill="#fff7f7" class="cell"/>
+<text x="765.0" y="439.0" text-anchor="middle" fill="#222222">0.030</text>
+<text x="162" y="509.00" text-anchor="end">gender</text>
+<rect x="170" y="470" width="70" height="70" fill="#fff5f5" class="cell"/>
+<text x="205.0" y="509.0" text-anchor="middle" fill="#222222">0.037</text>
+<rect x="240" y="470" width="70" height="70" fill="#fffdfd" class="cell"/>
+<text x="275.0" y="509.0" text-anchor="middle" fill="#222222">0.004</text>
+<rect x="310" y="470" width="70" height="70" fill="#fffefe" class="cell"/>
+<text x="345.0" y="509.0" text-anchor="middle" fill="#222222">0.004</text>
+<rect x="380" y="470" width="70" height="70" fill="#fff6f6" class="cell"/>
+<text x="415.0" y="509.0" text-anchor="middle" fill="#222222">0.033</text>
+<rect x="450" y="470" width="70" height="70" fill="#fff8f8" class="cell"/>
+<text x="485.0" y="509.0" text-anchor="middle" fill="#222222">0.024</text>
+<rect x="520" y="470" width="70" height="70" fill="#ff0000" class="cell"/>
+<text x="555.0" y="509.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="590" y="470" width="70" height="70" fill="#ff3f3f" class="cell"/>
+<text x="625.0" y="509.0" text-anchor="middle" fill="#ffffff">0.751</text>
+<rect x="660" y="470" width="70" height="70" fill="#ffc9c9" class="cell"/>
+<text x="695.0" y="509.0" text-anchor="middle" fill="#222222">0.210</text>
+<rect x="730" y="470" width="70" height="70" fill="#ff6c6c" class="cell"/>
+<text x="765.0" y="509.0" text-anchor="middle" fill="#ffffff">0.576</text>
+<text x="162" y="579.00" text-anchor="end">city</text>
+<rect x="170" y="540" width="70" height="70" fill="#fff2f2" class="cell"/>
+<text x="205.0" y="579.0" text-anchor="middle" fill="#222222">0.050</text>
+<rect x="240" y="540" width="70" height="70" fill="#fff7f7" class="cell"/>
+<text x="275.0" y="579.0" text-anchor="middle" fill="#222222">0.031</text>
+<rect x="310" y="540" width="70" height="70" fill="#fff7f7" class="cell"/>
+<text x="345.0" y="579.0" text-anchor="middle" fill="#222222">0.030</text>
+<rect x="380" y="540" width="70" height="70" fill="#fff7f7" class="cell"/>
+<text x="415.0" y="579.0" text-anchor="middle" fill="#222222">0.028</text>
+<rect x="450" y="540" width="70" height="70" fill="#fff4f4" class="cell"/>
+<text x="485.0" y="579.0" text-anchor="middle" fill="#222222">0.040</text>
+<rect x="520" y="540" width="70" height="70" fill="#ff3f3f" class="cell"/>
+<text x="555.0" y="579.0" text-anchor="middle" fill="#ffffff">0.751</text>
+<rect x="590" y="540" width="70" height="70" fill="#ff0000" class="cell"/>
+<text x="625.0" y="579.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="660" y="540" width="70" height="70" fill="#ff1d1d" class="cell"/>
+<text x="695.0" y="579.0" text-anchor="middle" fill="#ffffff">0.883</text>
+<rect x="730" y="540" width="70" height="70" fill="#ff3636" class="cell"/>
+<text x="765.0" y="579.0" text-anchor="middle" fill="#ffffff">0.788</text>
+<text x="162" y="649.00" text-anchor="end">state</text>
+<rect x="170" y="610" width="70" height="70" fill="#fffcfc" class="cell"/>
+<text x="205.0" y="649.0" text-anchor="middle" fill="#222222">0.011</text>
+<rect x="240" y="610" width="70" height="70" fill="#fffcfc" class="cell"/>
+<text x="275.0" y="649.0" text-anchor="middle" fill="#222222">0.009</text>
+<rect x="310" y="610" width="70" height="70" fill="#fffdfd" class="cell"/>
+<text x="345.0" y="649.0" text-anchor="middle" fill="#222222">0.008</text>
+<rect x="380" y="610" width="70" height="70" fill="#fff8f8" class="cell"/>
+<text x="415.0" y="649.0" text-anchor="middle" fill="#222222">0.025</text>
+<rect x="450" y="610" width="70" height="70" fill="#fffbfb" class="cell"/>
+<text x="485.0" y="649.0" text-anchor="middle" fill="#222222">0.012</text>
+<rect x="520" y="610" width="70" height="70" fill="#ffc9c9" class="cell"/>
+<text x="555.0" y="649.0" text-anchor="middle" fill="#222222">0.210</text>
+<rect x="590" y="610" width="70" height="70" fill="#ff1d1d" class="cell"/>
+<text x="625.0" y="649.0" text-anchor="middle" fill="#ffffff">0.883</text>
+<rect x="660" y="610" width="70" height="70" fill="#ff0000" class="cell"/>
+<text x="695.0" y="649.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="730" y="610" width="70" height="70" fill="#ff5e5e" class="cell"/>
+<text x="765.0" y="649.0" text-anchor="middle" fill="#ffffff">0.630</text>
+<text x="162" y="719.00" text-anchor="end">job</text>
+<rect x="170" y="680" width="70" height="70" fill="#fff5f5" class="cell"/>
+<text x="205.0" y="719.0" text-anchor="middle" fill="#222222">0.038</text>
+<rect x="240" y="680" width="70" height="70" fill="#fff9f9" class="cell"/>
+<text x="275.0" y="719.0" text-anchor="middle" fill="#222222">0.023</text>
+<rect x="310" y="680" width="70" height="70" fill="#fff9f9" class="cell"/>
+<text x="345.0" y="719.0" text-anchor="middle" fill="#222222">0.022</text>
+<rect x="380" y="680" width="70" height="70" fill="#fff8f8" class="cell"/>
+<text x="415.0" y="719.0" text-anchor="middle" fill="#222222">0.025</text>
+<rect x="450" y="680" width="70" height="70" fill="#fff7f7" class="cell"/>
+<text x="485.0" y="719.0" text-anchor="middle" fill="#222222">0.030</text>
+<rect x="520" y="680" width="70" height="70" fill="#ff6c6c" class="cell"/>
+<text x="555.0" y="719.0" text-anchor="middle" fill="#ffffff">0.576</text>
+<rect x="590" y="680" width="70" height="70" fill="#ff3636" class="cell"/>
+<text x="625.0" y="719.0" text-anchor="middle" fill="#ffffff">0.788</text>
+<rect x="660" y="680" width="70" height="70" fill="#ff5e5e" class="cell"/>
+<text x="695.0" y="719.0" text-anchor="middle" fill="#ffffff">0.630</text>
+<rect x="730" y="680" width="70" height="70" fill="#ff0000" class="cell"/>
+<text x="765.0" y="719.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<text x="170" y="783">Scale: 0 to 1</text>
+</svg>

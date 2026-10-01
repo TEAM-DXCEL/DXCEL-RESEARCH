@@ -1,0 +1,60 @@
+{
+  "real_path": "TabDiff/data/credit_fraud_10k/train.csv",
+  "synthetic_path": "data/synthetic/credit_fraud_10k/tabdiff_final_8000.csv",
+  "output_dir": "results/fidelity/credit_fraud_10k/c2st",
+  "seed": 42,
+  "n_splits": 5,
+  "real_rows": 7200,
+  "synthetic_rows": 8000,
+  "synthetic_sampled_rows": 7200,
+  "balanced_rows": 14400,
+  "source_label_mapping": {
+    "real": 0,
+    "synthetic": 1
+  },
+  "source_label_is_only_c2st_target": true,
+  "is_fraud_retained_as_feature": true,
+  "numerical_columns": [
+    "amount",
+    "device_trust_score",
+    "velocity_last_24h",
+    "cardholder_age"
+  ],
+  "categorical_columns": [
+    "transaction_hour",
+    "merchant_category",
+    "foreign_transaction",
+    "location_mismatch",
+    "is_fraud"
+  ],
+  "preprocessing": {
+    "numeric": "passthrough",
+    "categorical": "OneHotEncoder(handle_unknown='ignore')",
+    "fit_scope": "fresh Pipeline/ColumnTransformer per CV training fold"
+  },
+  "classifier": {
+    "class": "xgboost.XGBClassifier",
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 1,
+    "importance_type": "gain"
+  },
+  "versions": {
+    "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "permutation_protocol": "source_label shuffled with seed 42; the observed run's exact CV row partitions were reused",
+  "forbidden_data_used": [
+    "Privacy Holdout",
+    "External Real Test"
+  ]
+}

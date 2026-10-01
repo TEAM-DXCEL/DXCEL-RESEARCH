@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="648" viewBox="0 0 770 648">
+<rect width="100%" height="100%" fill="white"/>
+<text x="385.00" y="28.00" text-anchor="middle" font-size="18" font-family="sans-serif" font-weight="bold">Real Cramer&#x27;s V</text>
+<text x="155.00" y="128.00" text-anchor="end" font-size="11" font-family="sans-serif">transaction_hour</text>
+<rect x="165" y="78" width="92" height="92" fill="#756bb1" stroke="white" stroke-width="1"/>
+<text x="211.00" y="128.00" text-anchor="middle" font-size="11" font-family="sans-serif">1.000</text>
+<rect x="257" y="78" width="92" height="92" fill="#f0f0f3" stroke="white" stroke-width="1"/>
+<text x="303.00" y="128.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.052</text>
+<rect x="349" y="78" width="92" height="92" fill="#f0f0f3" stroke="white" stroke-width="1"/>
+<text x="395.00" y="128.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.053</text>
+<rect x="441" y="78" width="92" height="92" fill="#f0eff3" stroke="white" stroke-width="1"/>
+<text x="487.00" y="128.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.055</text>
+<rect x="533" y="78" width="92" height="92" fill="#dbd9e8" stroke="white" stroke-width="1"/>
+<text x="579.00" y="128.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.218</text>
+<text x="155.00" y="220.00" text-anchor="end" font-size="11" font-family="sans-serif">merchant_category</text>
+<rect x="165" y="170" width="92" height="92" fill="#f0f0f3" stroke="white" stroke-width="1"/>
+<text x="211.00" y="220.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.052</text>
+<rect x="257" y="170" width="92" height="92" fill="#756bb1" stroke="white" stroke-width="1"/>
+<text x="303.00" y="220.00" text-anchor="middle" font-size="11" font-family="sans-serif">1.000</text>
+<rect x="349" y="170" width="92" height="92" fill="#f4f4f5" stroke="white" stroke-width="1"/>
+<text x="395.00" y="220.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.024</text>
+<rect x="441" y="170" width="92" height="92" fill="#f6f5f6" stroke="white" stroke-width="1"/>
+<text x="487.00" y="220.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.011</text>
+<rect x="533" y="170" width="92" height="92" fill="#f3f3f5" stroke="white" stroke-width="1"/>
+<text x="579.00" y="220.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.029</text>
+<text x="155.00" y="312.00" text-anchor="end" font-size="11" font-family="sans-serif">foreign_transaction</text>
+<rect x="165" y="262" width="92" height="92" fill="#f0f0f3" stroke="white" stroke-width="1"/>
+<text x="211.00" y="312.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.053</text>
+<rect x="257" y="262" width="92" height="92" fill="#f4f4f5" stroke="white" stroke-width="1"/>
+<text x="303.00" y="312.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.024</text>
+<rect x="349" y="262" width="92" height="92" fill="#756bb1" stroke="white" stroke-width="1"/>
+<text x="395.00" y="312.00" text-anchor="middle" font-size="11" font-family="sans-serif">1.000</text>
+<rect x="441" y="262" width="92" height="92" fill="#f7f7f7" stroke="white" stroke-width="1"/>
+<text x="487.00" y="312.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.002</text>
+<rect x="533" y="262" width="92" height="92" fill="#e1dfeb" stroke="white" stroke-width="1"/>
+<text x="579.00" y="312.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.171</text>
+<text x="155.00" y="404.00" text-anchor="end" font-size="11" font-family="sans-serif">location_mismatch</text>
+<rect x="165" y="354" width="92" height="92" fill="#f0eff3" stroke="white" stroke-width="1"/>
+<text x="211.00" y="404.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.055</text>
+<rect x="257" y="354" width="92" height="92" fill="#f6f5f6" stroke="white" stroke-width="1"/>
+<text x="303.00" y="404.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.011</text>
+<rect x="349" y="354" width="92" height="92" fill="#f7f7f7" stroke="white" stroke-width="1"/>
+<text x="395.00" y="404.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.002</text>
+<rect x="441" y="354" width="92" height="92" fill="#756bb1" stroke="white" stroke-width="1"/>
+<text x="487.00" y="404.00" text-anchor="middle" font-size="11" font-family="sans-serif">1.000</text>
+<rect x="533" y="354" width="92" height="92" fill="#dedcea" stroke="white" stroke-width="1"/>
+<text x="579.00" y="404.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.192</text>
+<text x="155.00" y="496.00" text-anchor="end" font-size="11" font-family="sans-serif">is_fraud</text>
+<rect x="165" y="446" width="92" height="92" fill="#dbd9e8" stroke="white" stroke-width="1"/>
+<text x="211.00" y="496.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.218</text>
+<rect x="257" y="446" width="92" height="92" fill="#f3f3f5" stroke="white" stroke-width="1"/>
+<text x="303.00" y="496.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.029</text>
+<rect x="349" y="446" width="92" height="92" fill="#e1dfeb" stroke="white" stroke-width="1"/>
+<text x="395.00" y="496.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.171</text>
+<rect x="441" y="446" width="92" height="92" fill="#dedcea" stroke="white" stroke-width="1"/>
+<text x="487.00" y="496.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.192</text>
+<rect x="533" y="446" width="92" height="92" fill="#756bb1" stroke="white" stroke-width="1"/>
+<text x="579.00" y="496.00" text-anchor="middle" font-size="11" font-family="sans-serif">1.000</text>
+<text x="211.00" y="68.00" text-anchor="end" font-size="11" font-family="sans-serif" transform="rotate(-45 211.00 68.00)">transaction_hour</text>
+<text x="303.00" y="68.00" text-anchor="end" font-size="11" font-family="sans-serif" transform="rotate(-45 303.00 68.00)">merchant_category</text>
+<text x="395.00" y="68.00" text-anchor="end" font-size="11" font-family="sans-serif" transform="rotate(-45 395.00 68.00)">foreign_transaction</text>
+<text x="487.00" y="68.00" text-anchor="end" font-size="11" font-family="sans-serif" transform="rotate(-45 487.00 68.00)">location_mismatch</text>
+<text x="579.00" y="68.00" text-anchor="end" font-size="11" font-family="sans-serif" transform="rotate(-45 579.00 68.00)">is_fraud</text>
+<rect x="653" y="78.00" width="16" height="24.00" fill="#756bb1"/>
+<rect x="653" y="102.21" width="16" height="24.00" fill="#7c72b5"/>
+<rect x="653" y="126.42" width="16" height="24.00" fill="#837ab8"/>
+<rect x="653" y="150.63" width="16" height="24.00" fill="#8a81bc"/>
+<rect x="653" y="174.84" width="16" height="24.00" fill="#9088c0"/>
+<rect x="653" y="199.05" width="16" height="24.00" fill="#9790c3"/>
+<rect x="653" y="223.26" width="16" height="24.00" fill="#9e97c7"/>
+<rect x="653" y="247.47" width="16" height="24.00" fill="#a59fcb"/>
+<rect x="653" y="271.68" width="16" height="24.00" fill="#aca6ce"/>
+<rect x="653" y="295.89" width="16" height="24.00" fill="#b3add2"/>
+<rect x="653" y="320.11" width="16" height="24.00" fill="#b9b5d6"/>
+<rect x="653" y="344.32" width="16" height="24.00" fill="#c0bcda"/>
+<rect x="653" y="368.53" width="16" height="24.00" fill="#c7c3dd"/>
+<rect x="653" y="392.74" width="16" height="24.00" fill="#cecbe1"/>
+<rect x="653" y="416.95" width="16" height="24.00" fill="#d5d2e5"/>
+<rect x="653" y="441.16" width="16" height="24.00" fill="#dcdae8"/>
+<rect x="653" y="465.37" width="16" height="24.00" fill="#e2e1ec"/>
+<rect x="653" y="489.58" width="16" height="24.00" fill="#e9e8f0"/>
+<rect x="653" y="513.79" width="16" height="24.00" fill="#f0f0f3"/>
+<rect x="653" y="538.00" width="16" height="24.00" fill="#f7f7f7"/>
+<text x="676.00" y="82.00" text-anchor="start" font-size="10" font-family="sans-serif">1.000</text>
+<text x="676.00" y="312.00" text-anchor="start" font-size="10" font-family="sans-serif">0.500</text>
+<text x="676.00" y="542.00" text-anchor="start" font-size="10" font-family="sans-serif">0.000</text>
+</svg>

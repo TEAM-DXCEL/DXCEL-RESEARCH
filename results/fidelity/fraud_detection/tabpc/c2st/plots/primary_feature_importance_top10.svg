@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="600" viewBox="0 0 1100 600">
+<style>text{font-family:Arial,sans-serif;font-size:13px}.title{font-size:18px;font-weight:600}.axis{stroke:#444;stroke-width:1}.grid{stroke:#dddddd;stroke-width:1}.bar{fill:#4C78A8}.ci{stroke:#F58518;stroke-width:3}.point{fill:#F58518}</style>
+<text x="60" y="28" class="title">Primary C2ST original-column importance</text>
+<text x="250" y="85.70" text-anchor="end">age</text>
+<rect x="260" y="72.12" width="3.89" height="24.25" class="bar"/>
+<text x="269.89" y="85.70">0.27%</text>
+<text x="250" y="134.21" text-anchor="end">long</text>
+<rect x="260" y="120.62" width="4.88" height="24.25" class="bar"/>
+<text x="270.88" y="134.21">0.34%</text>
+<text x="250" y="182.71" text-anchor="end">gender</text>
+<rect x="260" y="169.12" width="5.75" height="24.25" class="bar"/>
+<text x="271.75" y="182.71">0.40%</text>
+<text x="250" y="231.21" text-anchor="end">city_pop</text>
+<rect x="260" y="217.62" width="5.78" height="24.25" class="bar"/>
+<text x="271.78" y="231.21">0.40%</text>
+<text x="250" y="279.70" text-anchor="end">lat</text>
+<rect x="260" y="266.12" width="6.26" height="24.25" class="bar"/>
+<text x="272.26" y="279.70">0.44%</text>
+<text x="250" y="328.20" text-anchor="end">merch_long</text>
+<rect x="260" y="314.62" width="12.20" height="24.25" class="bar"/>
+<text x="278.20" y="328.20">0.85%</text>
+<text x="250" y="376.70" text-anchor="end">merch_lat</text>
+<rect x="260" y="363.12" width="16.28" height="24.25" class="bar"/>
+<text x="282.28" y="376.70">1.14%</text>
+<text x="250" y="425.20" text-anchor="end">state</text>
+<rect x="260" y="411.62" width="204.39" height="24.25" class="bar"/>
+<text x="470.39" y="425.20">14.29%</text>
+<text x="250" y="473.70" text-anchor="end">job</text>
+<rect x="260" y="460.12" width="390.12" height="24.25" class="bar"/>
+<text x="656.12" y="473.70">27.28%</text>
+<text x="250" y="522.21" text-anchor="end">city</text>
+<rect x="260" y="508.62" width="780.00" height="24.25" class="bar"/>
+<text x="1046.00" y="522.21">54.54%</text>
+</svg>

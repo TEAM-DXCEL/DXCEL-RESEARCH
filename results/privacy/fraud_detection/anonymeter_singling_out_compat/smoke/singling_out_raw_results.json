@@ -1,0 +1,96 @@
+{
+  "anonymeter_version": "1.1.0",
+  "evaluator": "anonymeter.evaluators.SinglingOutEvaluator",
+  "n_attacks": 10,
+  "multivariate_n_cols": 3,
+  "seed": 42,
+  "max_attempts": 10000000,
+  "confidence_level": 0.95,
+  "results": {
+    "univariate": {
+      "mode": "univariate",
+      "effective_n_cols": 1,
+      "requested_n_attacks": 10,
+      "n_attacks_ori": 10,
+      "n_attacks_baseline": 10,
+      "n_attacks_control": 10,
+      "n_success_main": 2,
+      "n_success_baseline": 0,
+      "n_success_control_corrected": 0.0,
+      "successful_main_query_count": 2,
+      "successful_baseline_query_count": 0,
+      "main_attack_success_rate": {
+        "value": 0.2832598399588668,
+        "error": 0.2265776885044915,
+        "ci_lower": 0.056682151454375274,
+        "ci_upper": 0.5098375284633583
+      },
+      "control_attack_success_rate": {
+        "value": 0.1387663999314446,
+        "error": 0.13876639993144463,
+        "ci_lower": 0.0,
+        "ci_upper": 0.27753279986288926
+      },
+      "baseline_attack_success_rate": {
+        "value": 0.1387663999314446,
+        "error": 0.13876639993144463,
+        "ci_lower": 0.0,
+        "ci_upper": 0.27753279986288926
+      },
+      "privacy_risk": {
+        "value": 0.16777496838943615,
+        "ci_lower": 0.0,
+        "ci_upper": 0.46306214187638095
+      },
+      "baseline_risk": {
+        "value": 0.1387663999314446,
+        "ci_lower": 0.0,
+        "ci_upper": 0.27753279986288926
+      },
+      "confidence_level": 0.95
+    },
+    "multivariate": {
+      "mode": "multivariate",
+      "effective_n_cols": 3,
+      "requested_n_attacks": 10,
+      "n_attacks_ori": 10,
+      "n_attacks_baseline": 10,
+      "n_attacks_control": 10,
+      "n_success_main": 2,
+      "n_success_baseline": 0,
+      "n_success_control_corrected": 0.0,
+      "successful_main_query_count": 2,
+      "successful_baseline_query_count": 0,
+      "main_attack_success_rate": {
+        "value": 0.2832598399588668,
+        "error": 0.2265776885044915,
+        "ci_lower": 0.056682151454375274,
+        "ci_upper": 0.5098375284633583
+      },
+      "control_attack_success_rate": {
+        "value": 0.1387663999314446,
+        "error": 0.13876639993144463,
+        "ci_lower": 0.0,
+        "ci_upper": 0.27753279986288926
+      },
+      "baseline_attack_success_rate": {
+        "value": 0.1387663999314446,
+        "error": 0.13876639993144463,
+        "ci_lower": 0.0,
+        "ci_upper": 0.27753279986288926
+      },
+      "privacy_risk": {
+        "value": 0.16777496838943615,
+        "ci_lower": 0.0,
+        "ci_upper": 0.46306214187638095
+      },
+      "baseline_risk": {
+        "value": 0.1387663999314446,
+        "ci_lower": 0.0,
+        "ci_upper": 0.27753279986288926
+      },
+      "confidence_level": 0.95
+    }
+  },
+  "raw_count_note": "Main and baseline raw success counts are exposed as results.n_success and results.n_baseline. In anonymeter 1.1.0, results.n_control is corrected for different control/original sizes before it is exposed; the public API does not retain the pre-correction control count."
+}

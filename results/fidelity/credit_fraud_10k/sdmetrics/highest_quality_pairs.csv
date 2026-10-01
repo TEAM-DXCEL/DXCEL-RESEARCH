@@ -1,0 +1,6 @@
+Rank,Table,Column 1,Column 2,Metric,Score,Percentage,Ranking Report
+1,credit_fraud_10k,device_trust_score,cardholder_age,CorrelationSimilarity,0.999706915729618,99.9706915729618,threshold=0 diagnostic; default report preserved separately
+2,credit_fraud_10k,foreign_transaction,is_fraud,ContingencySimilarity,0.9991111111111111,99.91111111111111,threshold=0 diagnostic; default report preserved separately
+3,credit_fraud_10k,amount,device_trust_score,CorrelationSimilarity,0.9983863721462878,99.83863721462878,threshold=0 diagnostic; default report preserved separately
+4,credit_fraud_10k,foreign_transaction,location_mismatch,ContingencySimilarity,0.9978611111111111,99.78611111111111,threshold=0 diagnostic; default report preserved separately
+5,credit_fraud_10k,location_mismatch,is_fraud,ContingencySimilarity,0.9978611111111111,99.78611111111111,threshold=0 diagnostic; default report preserved separately

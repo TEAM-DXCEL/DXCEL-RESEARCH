@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="500" viewBox="0 0 820 500">
+<rect width="100%" height="100%" fill="white"/>
+<text x="410.00" y="28.00" text-anchor="middle" font-size="18" font-family="sans-serif" font-weight="bold">Fraud | velocity_last_24h: Real vs Synthetic histogram</text>
+<line x1="75" y1="410" x2="755" y2="410" stroke="#333"/>
+<line x1="75" y1="60" x2="75" y2="410" stroke="#333"/>
+<line x1="75" y1="410.00" x2="755" y2="410.00" stroke="#e5e7eb"/>
+<text x="67.00" y="414.00" text-anchor="end" font-size="11" font-family="sans-serif">0</text>
+<line x1="75" y1="340.00" x2="755" y2="340.00" stroke="#e5e7eb"/>
+<text x="67.00" y="344.00" text-anchor="end" font-size="11" font-family="sans-serif">0.213</text>
+<line x1="75" y1="270.00" x2="755" y2="270.00" stroke="#e5e7eb"/>
+<text x="67.00" y="274.00" text-anchor="end" font-size="11" font-family="sans-serif">0.426</text>
+<line x1="75" y1="200.00" x2="755" y2="200.00" stroke="#e5e7eb"/>
+<text x="67.00" y="204.00" text-anchor="end" font-size="11" font-family="sans-serif">0.64</text>
+<line x1="75" y1="130.00" x2="755" y2="130.00" stroke="#e5e7eb"/>
+<text x="67.00" y="134.00" text-anchor="end" font-size="11" font-family="sans-serif">0.853</text>
+<line x1="75" y1="60.00" x2="755" y2="60.00" stroke="#e5e7eb"/>
+<text x="67.00" y="64.00" text-anchor="end" font-size="11" font-family="sans-serif">1.07</text>
+<rect x="75.00" y="308.55" width="11.33" height="101.45" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="80.67" y="274.26" width="11.33" height="135.74" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="97.67" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="103.33" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="120.33" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="126.00" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="143.00" y="267.97" width="11.33" height="142.03" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="148.67" y="293.65" width="11.33" height="116.35" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="165.67" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="171.33" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="188.33" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="194.00" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="211.00" y="196.96" width="11.33" height="213.04" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="216.67" y="225.78" width="11.33" height="184.22" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="233.67" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="239.33" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="256.33" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="262.00" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="279.00" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="284.67" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="301.67" y="257.83" width="11.33" height="152.17" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="307.33" y="274.26" width="11.33" height="135.74" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="324.33" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="330.00" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="347.00" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="352.67" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="369.67" y="318.70" width="11.33" height="91.30" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="375.33" y="186.99" width="11.33" height="223.01" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="392.33" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="398.00" y="400.30" width="11.33" height="9.70" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="415.00" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="420.67" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="437.67" y="105.65" width="11.33" height="304.35" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="443.33" y="225.78" width="11.33" height="184.22" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="460.33" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="466.00" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="483.00" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="488.67" y="390.61" width="11.33" height="19.39" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="505.67" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="511.33" y="400.30" width="11.33" height="9.70" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="528.33" y="318.70" width="11.33" height="91.30" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="534.00" y="361.52" width="11.33" height="48.48" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="551.00" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="556.67" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="573.67" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="579.33" y="400.30" width="11.33" height="9.70" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="596.33" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="602.00" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="619.00" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="624.67" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="641.67" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="647.33" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="664.33" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="670.00" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="687.00" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="692.67" y="410.00" width="11.33" height="0.00" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="709.67" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="715.33" y="400.30" width="11.33" height="9.70" fill="#dc2626" fill-opacity="0.48"/>
+<rect x="732.33" y="410.00" width="11.33" height="0.00" fill="#2563eb" fill-opacity="0.48"/>
+<rect x="738.00" y="400.30" width="11.33" height="9.70" fill="#dc2626" fill-opacity="0.48"/>
+<text x="75.00" y="432.00" text-anchor="middle" font-size="11" font-family="sans-serif">0</text>
+<text x="245.00" y="432.00" text-anchor="middle" font-size="11" font-family="sans-serif">2.25</text>
+<text x="415.00" y="432.00" text-anchor="middle" font-size="11" font-family="sans-serif">4.49</text>
+<text x="585.00" y="432.00" text-anchor="middle" font-size="11" font-family="sans-serif">6.74</text>
+<text x="755.00" y="432.00" text-anchor="middle" font-size="11" font-family="sans-serif">8.99</text>
+<text x="415.00" y="458.00" text-anchor="middle" font-size="12" font-family="sans-serif">Fraud | velocity_last_24h</text>
+<text x="749.00" y="78.00" text-anchor="end" font-size="12" font-family="sans-serif" fill="#2563eb">Real</text>
+<text x="749.00" y="96.00" text-anchor="end" font-size="12" font-family="sans-serif" fill="#dc2626">Synthetic</text>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "model": "tabsyn",
+  "started_at_utc": "2026-09-30T11:56:09.892059+00:00",
+  "state": "partial",
+  "stages": {
+    "wnmis": {
+      "state": "failed",
+      "started_at_utc": "2026-09-30T11:56:09.980155+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/tabpc/bin/python",
+        "/home/youngseok3/Dxcel/scripts/evaluate_stronger_fidelity.py",
+        "--real-path",
+        "TabDiff/data/fraud_detection/train.csv",
+        "--synthetic-path",
+        "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+        "--output-dir",
+        "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/wnmis",
+        "--wnmis-only"
+      ],
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_wnmis_retry1.log",
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/wnmis",
+      "archived_failed_output": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/wnmis_failed_attempt1",
+      "exit_code": 1,
+      "finished_at_utc": "2026-09-30T11:59:17.673831+00:00"
+    },
+    "singling_out": {
+      "state": "failed",
+      "started_at_utc": "2026-09-30T11:59:18.260985+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/anonymeter/bin/python",
+        "/home/youngseok3/Dxcel/scripts/evaluate_anonymeter_singling_out_fraud_detection.py",
+        "--syn-path",
+        "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+        "--output-dir",
+        "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/singling_out"
+      ],
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_singling_out_retry1.log",
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/singling_out",
+      "archived_failed_output": null,
+      "exit_code": 1,
+      "finished_at_utc": "2026-09-30T12:14:24.953684+00:00"
+    }
+  },
+  "failed_stages": [
+    "wnmis",
+    "singling_out"
+  ],
+  "finished_at_utc": "2026-09-30T12:14:25.581204+00:00"
+}

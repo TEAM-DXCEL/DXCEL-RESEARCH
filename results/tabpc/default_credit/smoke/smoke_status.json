@@ -1,0 +1,66 @@
+{
+  "status": "failed_before_checkpoint",
+  "official_repository": "https://github.com/april-tools/tabpc",
+  "official_submodule": "dylanponsford/cirkit@cc02ed2",
+  "environment": "tabpc",
+  "python": "3.10.21",
+  "torch": "2.9.1+cu128",
+  "cuda_visible_devices": "4",
+  "smoke_input": "/home/youngseok3/Dxcel/data/processed/default_credit/tabpc_smoke_pool.csv",
+  "smoke_shape": [
+    1000,
+    24
+  ],
+  "seed": 42,
+  "config": {
+    "model": "main TabPC / pc_sota.py",
+    "num_units": 512,
+    "batch_size": 512,
+    "learning_rate": 0.1,
+    "epochs_max": 150,
+    "early_stopping_patience": 10,
+    "optimizer": "RAdam",
+    "lr_scheduler": "ReduceLROnPlateau(factor=0.85, patience=0, min_lr=2e-4)",
+    "dequantization": true,
+    "quantile_normalizer": true,
+    "wandb": false
+  },
+  "runtime_inferred_types": {
+    "numerical": [
+      "LIMIT_BAL",
+      "BILL_AMT1",
+      "BILL_AMT2",
+      "BILL_AMT3",
+      "BILL_AMT4",
+      "BILL_AMT5",
+      "BILL_AMT6",
+      "PAY_AMT1",
+      "PAY_AMT2",
+      "PAY_AMT3",
+      "PAY_AMT4",
+      "PAY_AMT5",
+      "PAY_AMT6"
+    ],
+    "categorical": [
+      "SEX",
+      "EDUCATION",
+      "MARRIAGE",
+      "AGE",
+      "PAY_0",
+      "PAY_2",
+      "PAY_3",
+      "PAY_4",
+      "PAY_5",
+      "PAY_6",
+      "default payment next month"
+    ]
+  },
+  "error": "ValueError: DataFrames differ in column LIMIT_BAL with numerical values differing more than 1e-2",
+  "root_cause": "Official Dequantization after TypeConversion infers LIMIT_BAL as floating and decimals_used=-4; it adds uniform noise at scale 10**4, while precise_round uses Decimal(0.) and the official inversion_check rejects the result. The failure is in official preprocessing, before circuit construction/checkpoint save.",
+  "checkpoint_saved": false,
+  "synthetic_100_saved": false,
+  "full_training_started": false,
+  "external_test_used": false,
+  "privacy_or_utility_evaluation": false,
+  "source_modified": false
+}

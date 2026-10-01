@@ -1,0 +1,4 @@
+analysis,fidelity,utility,n_cells,spearman_rho,expected_sign,p_perm_one_sided,p_perm_two_sided,bootstrap_ci_lower,bootstrap_ci_upper,bootstrap_valid_replicates
+primary,lift_loss,delta_fnr,9,0.39999999999999997,+,0.13738626137386262,0.28217178282171784,0.16666666666666666,0.6166666666666666,10000
+secondary_abs,abs_lift_loss,abs_delta_fnr,9,0.13333333333333333,+,0.36446355364463556,0.7464253574642535,-0.15,0.41004543029030427,10000
+secondary_share,share_loss,delta_fnr,9,0.3,+,0.21987801219878012,0.4323567643235676,0.11666666666666665,0.49999999999999994,10000

@@ -1,0 +1,24 @@
+{
+  "shape": [
+    24300,
+    24
+  ],
+  "columns_ok": true,
+  "nan_cells": 0,
+  "infinite_numeric_cells": 0,
+  "invalid_categories": {
+    "SEX": 0,
+    "EDUCATION": 0,
+    "MARRIAGE": 0,
+    "PAY_0": 0,
+    "PAY_2": 0,
+    "PAY_3": 0,
+    "PAY_4": 0,
+    "PAY_5": 0,
+    "PAY_6": 0
+  },
+  "invalid_target_count": 0,
+  "target_prevalence": 0.2225102880658436,
+  "internal_duplicate_excess": 2,
+  "valid": true
+}

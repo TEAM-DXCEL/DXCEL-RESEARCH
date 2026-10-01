@@ -1,0 +1,6 @@
+rank,table,column_name,metric,score,percentage
+1,fraud_detection,gender,TVComplement,0.9976320851849367,99.76320851849367
+2,fraud_detection,is_fraud,TVComplement,0.9974133243397058,99.74133243397057
+3,fraud_detection,amt,KSComplement,0.9769257064976054,97.69257064976054
+4,fraud_detection,merch_lat,KSComplement,0.9753561006840337,97.53561006840337
+5,fraud_detection,long,KSComplement,0.974182444920949,97.4182444920949

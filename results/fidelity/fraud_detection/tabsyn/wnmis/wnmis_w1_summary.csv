@@ -1,0 +1,3 @@
+analysis,group,mean,runs,n_real,n_synthetic,source
+W1,all,0.7343364655971527,1,1050306,1167007,wnmis_runs.csv; computed before W2 sampling error
+W1-noHC,all,0.959939643740654,1,1050306,1167007,wnmis_runs.csv; computed before W2 sampling error

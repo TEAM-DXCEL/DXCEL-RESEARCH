@@ -1,0 +1,28 @@
+{
+  "comparison": "actual TabDiff train vs final synthetic",
+  "real_path": "/home/youngseok3/Dxcel/TabDiff/data/credit_fraud_10k/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/credit_fraud_10k/tabdiff_final_8000.csv",
+  "real_rows": 7200,
+  "synthetic_rows": 8000,
+  "numerical_columns": [
+    "amount",
+    "device_trust_score",
+    "velocity_last_24h",
+    "cardholder_age"
+  ],
+  "categorical_columns": [
+    "transaction_hour",
+    "merchant_category",
+    "foreign_transaction",
+    "location_mismatch"
+  ],
+  "target_column": "is_fraud",
+  "external_privacy_holdout_loaded": false,
+  "external_real_test_loaded": false,
+  "pairwise_correlation_evaluated": false,
+  "tstr_evaluated": false,
+  "sdmetrics_evaluated": false,
+  "dcr_evaluated": false,
+  "privacy_evaluated": false,
+  "plot_format": "svg"
+}

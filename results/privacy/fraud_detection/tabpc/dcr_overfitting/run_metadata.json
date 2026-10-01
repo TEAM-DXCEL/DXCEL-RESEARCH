@@ -1,0 +1,189 @@
+{
+  "analysis": "fraud_detection DCR Overfitting Protection",
+  "started_at_utc": "2026-09-29T05:32:01.686840+00:00",
+  "finished_at_utc": "2026-09-29T05:35:10.420346+00:00",
+  "total_runtime_seconds": 188.7334763314575,
+  "official_main_runtime_seconds": 93.6969336764887,
+  "stability_runtime_seconds": 91.49835132062435,
+  "peak_rss_gib_observed": 1.4454994201660156,
+  "real_training_path": "TabDiff/data/fraud_detection/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabpc_main_best_1167007.csv",
+  "privacy_holdout_path": "data/processed/fraud_detection/privacy_holdout.csv",
+  "external_real_test_used": false,
+  "real_training_summary": {
+    "rows": 1050306,
+    "normal_count": 1044207,
+    "fraud_count": 6099,
+    "fraud_ratio": 0.0058068791380797595
+  },
+  "synthetic_summary": {
+    "rows": 1167007,
+    "normal_count": 1160255,
+    "fraud_count": 6752,
+    "fraud_ratio": 0.005785740788187217
+  },
+  "privacy_holdout_summary": {
+    "rows": 129668,
+    "normal_count": 128917,
+    "fraud_count": 751,
+    "fraud_ratio": 0.005791714224018262
+  },
+  "schema_validation": {
+    "column_order_match": true,
+    "exact_pandas_dtype_match": false,
+    "logical_metadata_type_match": true,
+    "dtype_by_dataset": {
+      "real_training": {
+        "amt": "float64",
+        "lat": "float64",
+        "long": "float64",
+        "city_pop": "float64",
+        "merch_lat": "float64",
+        "merch_long": "float64",
+        "age": "float64",
+        "transaction_hour": "int64",
+        "transaction_weekday": "int64",
+        "transaction_month": "int64",
+        "merchant": "object",
+        "category": "object",
+        "gender": "object",
+        "city": "object",
+        "state": "object",
+        "job": "object",
+        "is_fraud": "int64"
+      },
+      "synthetic": {
+        "amt": "float64",
+        "lat": "float64",
+        "long": "float64",
+        "city_pop": "float64",
+        "merch_lat": "float64",
+        "merch_long": "float64",
+        "age": "float64",
+        "transaction_hour": "int64",
+        "transaction_weekday": "int64",
+        "transaction_month": "int64",
+        "merchant": "object",
+        "category": "object",
+        "gender": "object",
+        "city": "object",
+        "state": "object",
+        "job": "object",
+        "is_fraud": "int64"
+      },
+      "privacy_holdout": {
+        "amt": "float64",
+        "lat": "float64",
+        "long": "float64",
+        "city_pop": "int64",
+        "merch_lat": "float64",
+        "merch_long": "float64",
+        "age": "int64",
+        "transaction_hour": "int64",
+        "transaction_weekday": "int64",
+        "transaction_month": "int64",
+        "merchant": "object",
+        "category": "object",
+        "gender": "object",
+        "city": "object",
+        "state": "object",
+        "job": "object",
+        "is_fraud": "int64"
+      }
+    },
+    "note": "Physical pandas dtypes may differ for integer-valued numerical columns, but the same SDMetrics logical metadata types are used for every dataset."
+  },
+  "metadata": {
+    "tables": {
+      "fraud_detection": {
+        "columns": {
+          "amt": {
+            "sdtype": "numerical"
+          },
+          "lat": {
+            "sdtype": "numerical"
+          },
+          "long": {
+            "sdtype": "numerical"
+          },
+          "city_pop": {
+            "sdtype": "numerical"
+          },
+          "merch_lat": {
+            "sdtype": "numerical"
+          },
+          "merch_long": {
+            "sdtype": "numerical"
+          },
+          "age": {
+            "sdtype": "numerical"
+          },
+          "transaction_hour": {
+            "sdtype": "categorical"
+          },
+          "transaction_weekday": {
+            "sdtype": "categorical"
+          },
+          "transaction_month": {
+            "sdtype": "categorical"
+          },
+          "merchant": {
+            "sdtype": "categorical"
+          },
+          "category": {
+            "sdtype": "categorical"
+          },
+          "gender": {
+            "sdtype": "categorical"
+          },
+          "city": {
+            "sdtype": "categorical"
+          },
+          "state": {
+            "sdtype": "categorical"
+          },
+          "job": {
+            "sdtype": "categorical"
+          },
+          "is_fraud": {
+            "sdtype": "categorical"
+          }
+        }
+      }
+    }
+  },
+  "sdmetrics_version": "0.31.1",
+  "compute_breakdown_signature": "(real_training_data, synthetic_data, real_validation_data, metadata, table_name, num_rows_subsample=None, num_iterations=1)",
+  "official_subsample_behavior": "Per official iteration, pandas.sample(n=num_rows_subsample) is applied independently to training, synthetic, and holdout data.",
+  "num_rows_subsample": 1000,
+  "num_iterations": 20,
+  "seed": 42,
+  "seed_handling": "random.seed(seed) and numpy.random.seed(seed) before each official call; stability iteration i uses seed + i - 1",
+  "official_api_warnings": [
+    "Your real_validation_data contains 129668 rows while your real_training_data contains 1050306 rows. For most accurate results, we recommend that the validation data at least half the size of the training data."
+  ],
+  "stability_warnings": [
+    "Your real_validation_data contains 129668 rows while your real_training_data contains 1050306 rows. For most accurate results, we recommend that the validation data at least half the size of the training data."
+  ],
+  "interpretation": {
+    "higher_score": "lower training-specific overfitting signal according to SDMetrics",
+    "lower_score": "greater synthetic proximity bias toward training than holdout",
+    "distance_based_indicator_only": true,
+    "formal_privacy_guarantee": false,
+    "fraud_only_dcr": false
+  },
+  "not_performed": [
+    "DCRBaselineProtection",
+    "Singling-Out",
+    "Linkability",
+    "Inference",
+    "Anonymeter",
+    "fraud-only DCR",
+    "External Real Test",
+    "additional fidelity evaluation",
+    "utility reevaluation",
+    "synthetic regeneration",
+    "hyperparameter tuning"
+  ],
+  "python_version": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]"
+}

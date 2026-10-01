@@ -1,0 +1,144 @@
+{
+  "trtr": {
+    "experiment": "TRTR",
+    "train_rows": 24300,
+    "test_rows": 3000,
+    "train_class_0": 18925,
+    "train_class_1": 5375,
+    "test_class_0": 2336,
+    "test_class_1": 664,
+    "pr_auc": 0.5617795579961337,
+    "roc_auc": 0.7862390271703252,
+    "f1": 0.4721115537848606,
+    "precision": 0.6970588235294117,
+    "recall": 0.3569277108433735,
+    "balanced_accuracy": 0.6564176225449745,
+    "accuracy": 0.8233333333333334,
+    "confusion_matrix": [
+      [
+        2233,
+        103
+      ],
+      [
+        427,
+        237
+      ]
+    ],
+    "fit_seconds": 0.6134204249829054
+  },
+  "tstr": {
+    "experiment": "TSTR",
+    "train_rows": 24300,
+    "test_rows": 3000,
+    "train_class_0": 19363,
+    "train_class_1": 4937,
+    "test_class_0": 2336,
+    "test_class_1": 664,
+    "pr_auc": 0.5450288799524794,
+    "roc_auc": 0.780424781317049,
+    "f1": 0.44873096446700506,
+    "precision": 0.6884735202492211,
+    "recall": 0.3328313253012048,
+    "balanced_accuracy": 0.6450115530615613,
+    "accuracy": 0.819,
+    "confusion_matrix": [
+      [
+        2236,
+        100
+      ],
+      [
+        443,
+        221
+      ]
+    ],
+    "fit_seconds": 0.6325478749349713
+  },
+  "comparison": [
+    {
+      "metric": "pr_auc",
+      "trtr": 0.5617795579961337,
+      "tstr": 0.5450288799524794,
+      "tstr_minus_trtr": -0.016750678043654266,
+      "retention_percent": 97.01828274004774
+    },
+    {
+      "metric": "roc_auc",
+      "trtr": 0.7862390271703252,
+      "tstr": 0.780424781317049,
+      "tstr_minus_trtr": -0.005814245853276279,
+      "retention_percent": 99.2604989510376
+    },
+    {
+      "metric": "f1",
+      "trtr": 0.4721115537848606,
+      "tstr": 0.44873096446700506,
+      "tstr_minus_trtr": -0.023380589317855527,
+      "retention_percent": 95.04765576474115
+    },
+    {
+      "metric": "precision",
+      "trtr": 0.6970588235294117,
+      "tstr": 0.6884735202492211,
+      "tstr_minus_trtr": -0.008585303280190582,
+      "retention_percent": 98.76835311592203
+    },
+    {
+      "metric": "recall",
+      "trtr": 0.3569277108433735,
+      "tstr": 0.3328313253012048,
+      "tstr_minus_trtr": -0.024096385542168697,
+      "retention_percent": 93.24894514767932
+    },
+    {
+      "metric": "balanced_accuracy",
+      "trtr": 0.6564176225449745,
+      "tstr": 0.6450115530615613,
+      "tstr_minus_trtr": -0.011406069483413162,
+      "retention_percent": 98.26237610148384
+    },
+    {
+      "metric": "accuracy",
+      "trtr": 0.8233333333333334,
+      "tstr": 0.819,
+      "tstr_minus_trtr": -0.004333333333333411,
+      "retention_percent": 99.4736842105263
+    }
+  ],
+  "threshold": 0.5,
+  "settings": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 1,
+    "eval_metric": "logloss",
+    "objective": "binary:logistic",
+    "scale_pos_weight": 1.0
+  },
+  "preprocessing": "numerical passthrough; categorical OneHotEncoder(handle_unknown='ignore'); fit on each training set only",
+  "test_usage": "final evaluation only; no hyperparameter or threshold tuning",
+  "input_files": {
+    "real_train": "/home/youngseok3/Dxcel/data/processed/default_credit/train.csv",
+    "synthetic_train": "/home/youngseok3/Dxcel/data/synthetic/default_credit/tabdiff_main_24300.csv",
+    "real_test": "/home/youngseok3/Dxcel/data/processed/default_credit/test.csv"
+  },
+  "sha256": {
+    "real_train": "fa228b52856016ea7723905875617153cbd14e91df222ca113565bbfba12eb6f",
+    "synthetic_train": "647c545fca1055d67ba5f82be94eb297243f0c6b35e2f326b93a156db6217f63",
+    "real_test": "1dcc5f95883e2282ac23eef4cfa4b3e148db6f1e80a14387b3541c6051c95315"
+  },
+  "versions": {
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "source_code": "/home/youngseok3/Dxcel/scripts/evaluate_tabpc_default_utility.py",
+  "excluded_inputs": [
+    "Validation",
+    "Privacy Holdout"
+  ],
+  "utility_only": true
+}

@@ -1,0 +1,6 @@
+rank,table,column_name,metric,score,percentage
+1,fraud_detection,transaction_weekday,TVComplement,0.9981486378264272,99.81486378264272
+2,fraud_detection,transaction_hour,TVComplement,0.9977722216501792,99.77722216501792
+3,fraud_detection,gender,TVComplement,0.9969463535048054,99.69463535048054
+4,fraud_detection,is_fraud,TVComplement,0.9958386441574841,99.58386441574841
+5,fraud_detection,category,TVComplement,0.9952486888350545,99.52486888350545

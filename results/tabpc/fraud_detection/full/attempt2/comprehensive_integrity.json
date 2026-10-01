@@ -1,0 +1,100 @@
+{
+  "model": "tabpc",
+  "audited_at_utc": "2026-09-29T05:44:42.290340+00:00",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabpc_main_best_1167007.csv",
+  "synthetic_sha256": "0dfa3910ac95817e17a5c7b75568580cdc5260fc721e17c071297c42f4919166",
+  "real_reference": "/home/youngseok3/Dxcel/TabDiff/data/fraud_detection/train.csv",
+  "columns": [
+    "amt",
+    "lat",
+    "long",
+    "city_pop",
+    "merch_lat",
+    "merch_long",
+    "age",
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "merchant",
+    "category",
+    "gender",
+    "city",
+    "state",
+    "job",
+    "is_fraud"
+  ],
+  "rows": 1167007,
+  "fraud_counts": {
+    "0": 1160255,
+    "1": 6752
+  },
+  "fraud_ratio": 0.005785740788187217,
+  "nan_cells": 0,
+  "infinite_numeric_cells": 0,
+  "invalid_categories": {
+    "transaction_hour": 0,
+    "transaction_weekday": 0,
+    "transaction_month": 0,
+    "merchant": 0,
+    "category": 0,
+    "gender": 0,
+    "city": 0,
+    "state": 0,
+    "job": 0
+  },
+  "invalid_target_count": 0,
+  "internal_duplicate_excess": 0,
+  "real_train_exact_match_rows": 0,
+  "numeric_ranges": {
+    "amt": {
+      "real_min": 1.0,
+      "real_max": 27390.12,
+      "synthetic_min": 1.0,
+      "synthetic_max": 27390.12,
+      "synthetic_outside_real_count": 0
+    },
+    "lat": {
+      "real_min": 20.0271,
+      "real_max": 66.6933,
+      "synthetic_min": 20.0271,
+      "synthetic_max": 66.6933,
+      "synthetic_outside_real_count": 0
+    },
+    "long": {
+      "real_min": -165.6723,
+      "real_max": -67.9503,
+      "synthetic_min": -165.6723,
+      "synthetic_max": -67.9503,
+      "synthetic_outside_real_count": 0
+    },
+    "city_pop": {
+      "real_min": 23.0,
+      "real_max": 2906700.0,
+      "synthetic_min": 23.0,
+      "synthetic_max": 2906700.0,
+      "synthetic_outside_real_count": 0
+    },
+    "merch_lat": {
+      "real_min": 19.027803,
+      "real_max": 67.51027,
+      "synthetic_min": 19.041453055760165,
+      "synthetic_max": 67.4934594221127,
+      "synthetic_outside_real_count": 0
+    },
+    "merch_long": {
+      "real_min": -166.67014,
+      "real_max": -66.950905,
+      "synthetic_min": -166.66569837910518,
+      "synthetic_max": -66.9523054401907,
+      "synthetic_outside_real_count": 0
+    },
+    "age": {
+      "real_min": 13.0,
+      "real_max": 95.0,
+      "synthetic_min": 13.0,
+      "synthetic_max": 95.0,
+      "synthetic_outside_real_count": 0
+    }
+  },
+  "basic_integrity_passed": true
+}

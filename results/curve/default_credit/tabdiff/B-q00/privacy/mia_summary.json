@@ -1,0 +1,31 @@
+{
+  "attack": "nearest-synthetic-record mixed-type DCR; higher score means closer to synthetic",
+  "primary_metric": "ROC-AUC",
+  "roc_auc": 0.5275681065984117,
+  "bootstrap_95pct_ci": [
+    0.5131695979355727,
+    0.541557149870884
+  ],
+  "bootstrap_replicates": 1000,
+  "member_rows": 2994,
+  "nonmember_rows": 2994,
+  "synthetic_reference_rows": 24300,
+  "member_target_counts": {
+    "0": 2331,
+    "1": 663
+  },
+  "nonmember_target_counts": {
+    "0": 2331,
+    "1": 663
+  },
+  "member_dcr_median": 0.006228852597122183,
+  "nonmember_dcr_median": 0.00680816888132265,
+  "member_dcr_mean": 0.0132609590730602,
+  "nonmember_dcr_mean": 0.015519867212636429,
+  "distance_formula": "SDMetrics mean per-column clipped numerical range-normalized distance plus categorical mismatch, minimum over synthetic rows",
+  "distance_uses_target_column": true,
+  "custom_distance_max_abs_error_against_official_small_case": 5.551115123125783e-17,
+  "member_sampling": "seed 42, target-stratified without replacement to match control class counts",
+  "threshold_tuning": false,
+  "seconds": 9.321629130281508
+}

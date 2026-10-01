@@ -1,0 +1,116 @@
+{
+  "schema_consistency": {
+    "all_columns_match": true,
+    "all_dtypes_match": true,
+    "expected_column_order": [
+      "amt",
+      "lat",
+      "long",
+      "city_pop",
+      "merch_lat",
+      "merch_long",
+      "age",
+      "transaction_hour",
+      "transaction_weekday",
+      "transaction_month",
+      "merchant",
+      "category",
+      "gender",
+      "city",
+      "state",
+      "job",
+      "is_fraud"
+    ],
+    "observed_columns": {
+      "real_train": [
+        "amt",
+        "lat",
+        "long",
+        "city_pop",
+        "merch_lat",
+        "merch_long",
+        "age",
+        "transaction_hour",
+        "transaction_weekday",
+        "transaction_month",
+        "merchant",
+        "category",
+        "gender",
+        "city",
+        "state",
+        "job",
+        "is_fraud"
+      ],
+      "privacy_holdout": [
+        "amt",
+        "lat",
+        "long",
+        "city_pop",
+        "merch_lat",
+        "merch_long",
+        "age",
+        "transaction_hour",
+        "transaction_weekday",
+        "transaction_month",
+        "merchant",
+        "category",
+        "gender",
+        "city",
+        "state",
+        "job",
+        "is_fraud"
+      ],
+      "real_test": [
+        "amt",
+        "lat",
+        "long",
+        "city_pop",
+        "merch_lat",
+        "merch_long",
+        "age",
+        "transaction_hour",
+        "transaction_weekday",
+        "transaction_month",
+        "merchant",
+        "category",
+        "gender",
+        "city",
+        "state",
+        "job",
+        "is_fraud"
+      ]
+    }
+  },
+  "missing_total_by_dataset": {
+    "real_train": 0,
+    "privacy_holdout": 0,
+    "real_test": 0
+  },
+  "nan_total_by_dataset": {
+    "real_train": 0,
+    "privacy_holdout": 0,
+    "real_test": 0
+  },
+  "inf_total_by_dataset": {
+    "real_train": 0,
+    "privacy_holdout": 0,
+    "real_test": 0
+  },
+  "duplicate_rows_hash_based_by_dataset": {
+    "real_train": 0,
+    "privacy_holdout": 0,
+    "real_test": 0
+  },
+  "split": {
+    "train_rows": 1167007,
+    "holdout_rows": 129668,
+    "train_class_counts": {
+      "0": 1160252,
+      "1": 6755
+    },
+    "holdout_class_counts": {
+      "0": 128917,
+      "1": 751
+    }
+  }
+}

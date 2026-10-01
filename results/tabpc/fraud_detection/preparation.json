@@ -1,0 +1,34 @@
+{
+  "source_train_rows": 1050306,
+  "source_validation_rows": 116701,
+  "pool_rows": 1167007,
+  "seed": 42,
+  "same_membership_after_official_permutation": true,
+  "numerical_serialization": "float32",
+  "categorical_columns": [
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "merchant",
+    "category",
+    "gender",
+    "city",
+    "state",
+    "job"
+  ],
+  "validation_only_categories": {
+    "transaction_hour": [],
+    "transaction_weekday": [],
+    "transaction_month": [],
+    "merchant": [],
+    "category": [],
+    "gender": [],
+    "city": [],
+    "state": [],
+    "job": []
+  },
+  "permutation_sha256": "b08e43cc63c431cea17feb39808bc6346736ac99ce1b328297c876a084fdd612",
+  "source_train_sha256": "32479f10ef93ac5ba8fd044d2584bc39ef39d1979e561f8f4613ca3429a0bab9",
+  "source_validation_sha256": "bcb0d5b3387f031d8700637f017d31c1c6363175dcd009182e3bff4793326842",
+  "official_train_sha256": "965e7bd572211c3c61ba9003cda1842835ce2b1c7ae8261af86e48d90d74f182"
+}

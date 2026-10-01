@@ -1,0 +1,105 @@
+{
+  "real_path": "TabDiff/data/credit_fraud_10k/train.csv",
+  "synthetic_path": "data/synthetic/credit_fraud_10k/tabdiff_final_8000.csv",
+  "privacy_holdout_used": false,
+  "external_real_test_used": false,
+  "real_rows": 7200,
+  "synthetic_rows": 8000,
+  "schema_validation": {
+    "column_order_match": true,
+    "exact_pandas_dtype_match": true,
+    "logical_metadata_type_match": true,
+    "real_dtypes": {
+      "amount": "float64",
+      "transaction_hour": "int64",
+      "merchant_category": "object",
+      "foreign_transaction": "int64",
+      "location_mismatch": "int64",
+      "device_trust_score": "float64",
+      "velocity_last_24h": "float64",
+      "cardholder_age": "float64",
+      "is_fraud": "int64"
+    },
+    "synthetic_dtypes": {
+      "amount": "float64",
+      "transaction_hour": "int64",
+      "merchant_category": "object",
+      "foreign_transaction": "int64",
+      "location_mismatch": "int64",
+      "device_trust_score": "float64",
+      "velocity_last_24h": "float64",
+      "cardholder_age": "float64",
+      "is_fraud": "int64"
+    }
+  },
+  "metadata": {
+    "tables": {
+      "credit_fraud_10k": {
+        "columns": {
+          "amount": {
+            "sdtype": "numerical"
+          },
+          "device_trust_score": {
+            "sdtype": "numerical"
+          },
+          "velocity_last_24h": {
+            "sdtype": "numerical"
+          },
+          "cardholder_age": {
+            "sdtype": "numerical"
+          },
+          "transaction_hour": {
+            "sdtype": "categorical"
+          },
+          "merchant_category": {
+            "sdtype": "categorical"
+          },
+          "foreign_transaction": {
+            "sdtype": "categorical"
+          },
+          "location_mismatch": {
+            "sdtype": "categorical"
+          },
+          "is_fraud": {
+            "sdtype": "categorical"
+          }
+        }
+      }
+    }
+  },
+  "sdmetrics_version": "0.31.1",
+  "compute_breakdown_signature": "(real_data, synthetic_data, metadata, table_name, num_rows_subsample=None, num_iterations=1)",
+  "num_rows_subsample": 1000,
+  "num_iterations": 20,
+  "seed": 42,
+  "public_seed_argument": false,
+  "runtime_class_seed_attribute": "DCRBaselineProtection._seed",
+  "runtime_class_seed_value": 42,
+  "official_api_warnings": [],
+  "single_iteration_sanity_warnings": [],
+  "interpretation": {
+    "higher_score": "synthetic is less close to real than the random baseline, according to SDMetrics",
+    "lower_score": "synthetic is closer to real than the random baseline",
+    "not_formal_dp": true,
+    "tradeoff_only": true
+  },
+  "previous_overfitting_result": {
+    "metric": "DCROverfittingProtection",
+    "score": 0.9062,
+    "closer_to_training": 0.5469,
+    "closer_to_holdout": 0.4531,
+    "meaning": "training-vs-holdout proximity / memorization-oriented indicator"
+  },
+  "not_run": [
+    "Privacy Holdout",
+    "External Real Test",
+    "Singling-Out",
+    "Linkability",
+    "Inference",
+    "Anonymeter",
+    "additional TSTR",
+    "additional TabDiff training",
+    "additional synthetic generation",
+    "hyperparameter tuning"
+  ]
+}

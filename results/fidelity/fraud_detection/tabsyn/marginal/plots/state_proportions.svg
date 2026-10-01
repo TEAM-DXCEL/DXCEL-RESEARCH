@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1300" viewBox="0 0 1400 1300">
+<style>text{font-family:Arial,sans-serif;font-size:13px}.title{font-size:18px;font-weight:600}.axis{stroke:#444;stroke-width:1}.grid{stroke:#dddddd;stroke-width:1}.real{fill:#4C78A8;stroke:#315f8a}.synthetic{fill:#F58518;stroke:#bd5d00}.line-real{fill:none;stroke:#4C78A8;stroke-width:2}.line-synthetic{fill:none;stroke:#F58518;stroke-width:2}</style>
+<text x="60" y="28" class="title">state: Real vs Synthetic category proportions</text>
+<line x1="250.00" y1="55" x2="250.00" y2="1225" class="grid"/>
+<text x="238.00" y="1255">0</text>
+<line x1="528.75" y1="55" x2="528.75" y2="1225" class="grid"/>
+<text x="516.75" y="1255">0.0161</text>
+<line x1="807.50" y1="55" x2="807.50" y2="1225" class="grid"/>
+<text x="795.50" y="1255">0.0322</text>
+<line x1="1086.25" y1="55" x2="1086.25" y2="1225" class="grid"/>
+<text x="1074.25" y="1255">0.0483</text>
+<line x1="1365.00" y1="55" x2="1365.00" y2="1225" class="grid"/>
+<text x="1353.00" y="1255">0.0644</text>
+<text x="242" y="73.62" text-anchor="end">AK</text>
+<rect x="250" y="60.44" width="28.24" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="70.62" width="23.75" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="102.88" text-anchor="end">AL</text>
+<rect x="250" y="89.69" width="546.54" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="99.88" width="475.53" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="132.12" text-anchor="end">AR</text>
+<rect x="250" y="118.94" width="414.32" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="129.12" width="480.01" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="161.38" text-anchor="end">AZ</text>
+<rect x="250" y="148.19" width="144.12" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="158.38" width="93.81" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="190.62" text-anchor="end">CA</text>
+<rect x="250" y="177.44" width="753.48" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="187.62" width="851.62" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="219.88" text-anchor="end">CO</text>
+<rect x="250" y="206.69" width="186.31" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="216.88" width="260.79" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="249.12" text-anchor="end">CT</text>
+<rect x="250" y="235.94" width="102.88" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="246.12" width="217.07" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="278.38" text-anchor="end">DC</text>
+<rect x="250" y="265.19" width="48.15" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="275.38" width="8.46" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="307.62" text-anchor="end">DE</text>
+<rect x="250" y="294.44" width="0.15" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="304.62" width="6.44" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="336.88" text-anchor="end">FL</text>
+<rect x="250" y="323.69" width="570.29" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="333.88" width="671.63" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="366.12" text-anchor="end">GA</text>
+<rect x="250" y="352.94" width="348.07" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="363.12" width="338.80" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="395.38" text-anchor="end">HI</text>
+<rect x="250" y="382.19" width="34.16" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="392.38" width="13.82" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="424.62" text-anchor="end">IA</text>
+<rect x="250" y="411.44" width="359.39" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="421.62" width="247.69" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="453.88" text-anchor="end">ID</text>
+<rect x="250" y="440.69" width="74.71" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="450.88" width="53.32" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="483.12" text-anchor="end">IL</text>
+<rect x="250" y="469.94" width="577.66" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="480.12" width="693.47" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="512.38" text-anchor="end">IN</text>
+<rect x="250" y="499.19" width="370.67" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="509.38" width="355.83" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="541.62" text-anchor="end">KS</text>
+<rect x="250" y="528.43" width="306.57" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="538.62" width="197.07" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="570.88" text-anchor="end">KY</text>
+<rect x="250" y="557.68" width="380.58" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="567.88" width="263.04" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="600.12" text-anchor="end">LA</text>
+<rect x="250" y="586.93" width="282.23" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="597.12" width="433.17" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="629.38" text-anchor="end">MA</text>
+<rect x="250" y="616.18" width="165.71" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="626.38" width="397.68" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="658.62" text-anchor="end">MD</text>
+<rect x="250" y="645.43" width="349.36" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="655.62" width="347.45" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="687.88" text-anchor="end">ME</text>
+<rect x="250" y="674.68" width="220.22" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="684.88" width="82.33" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="717.12" text-anchor="end">MI</text>
+<rect x="250" y="703.93" width="614.28" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="714.12" width="737.04" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="746.38" text-anchor="end">MN</text>
+<rect x="250" y="733.18" width="421.18" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="743.38" width="221.66" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="775.62" text-anchor="end">MO</text>
+<rect x="250" y="762.43" width="513.55" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="772.62" width="668.04" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="804.88" text-anchor="end">MS</text>
+<rect x="250" y="791.68" width="284.24" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="801.88" width="228.83" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="834.12" text-anchor="end">MT</text>
+<rect x="250" y="820.93" width="157.26" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="831.12" width="92.29" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="863.38" text-anchor="end">NC</text>
+<rect x="250" y="850.18" width="404.06" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="860.38" width="351.12" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="892.62" text-anchor="end">ND</text>
+<rect x="250" y="879.43" width="198.43" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="889.62" width="170.11" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="921.88" text-anchor="end">NE</text>
+<rect x="250" y="908.68" width="323.43" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="918.88" width="306.85" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="951.12" text-anchor="end">NH</text>
+<rect x="250" y="937.93" width="110.89" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="948.12" width="164.90" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="980.38" text-anchor="end">NJ</text>
+<rect x="250" y="967.18" width="329.73" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="977.38" width="375.66" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="1009.62" text-anchor="end">NM</text>
+<rect x="250" y="996.43" width="219.35" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="1006.62" width="160.36" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="1038.88" text-anchor="end">NV</text>
+<rect x="250" y="1025.68" width="74.84" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="1035.88" width="167.04" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="1068.12" text-anchor="end">NY</text>
+<rect x="250" y="1054.93" width="1115.00" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="1065.12" width="1054.26" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="1097.38" text-anchor="end">OH</text>
+<rect x="250" y="1084.18" width="620.98" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="1094.38" width="794.61" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="1126.62" text-anchor="end">OK</text>
+<rect x="250" y="1113.43" width="356.40" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="1123.62" width="250.32" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="1155.88" text-anchor="end">OR</text>
+<rect x="250" y="1142.68" width="248.68" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="1152.88" width="191.39" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="1185.12" text-anchor="end">PA</text>
+<rect x="250" y="1171.93" width="1067.30" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="1182.12" width="1077.67" height="8.19" class="synthetic" opacity="0.78"/>
+<text x="242" y="1214.38" text-anchor="end">RI</text>
+<rect x="250" y="1201.18" width="7.29" height="8.19" class="real" opacity="0.78"/>
+<rect x="250" y="1211.38" width="10.64" height="8.19" class="synthetic" opacity="0.78"/>
+<rect x="1150" y="35" width="13" height="13" class="real"/><text x="1170" y="47">Real</text>
+<rect x="1230" y="35" width="13" height="13" class="synthetic"/><text x="1250" y="47">Synthetic</text>
+<text x="250" y="1282">All observed categories; proportions use full data</text>
+</svg>

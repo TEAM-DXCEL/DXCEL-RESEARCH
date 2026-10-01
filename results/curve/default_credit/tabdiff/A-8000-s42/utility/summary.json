@@ -1,0 +1,144 @@
+{
+  "trtr": {
+    "experiment": "TRTR",
+    "train_rows": 24300,
+    "test_rows": 3000,
+    "train_class_0": 18925,
+    "train_class_1": 5375,
+    "test_class_0": 2336,
+    "test_class_1": 664,
+    "pr_auc": 0.5617795579961337,
+    "roc_auc": 0.7862390271703252,
+    "f1": 0.4721115537848606,
+    "precision": 0.6970588235294117,
+    "recall": 0.3569277108433735,
+    "balanced_accuracy": 0.6564176225449745,
+    "accuracy": 0.8233333333333334,
+    "confusion_matrix": [
+      [
+        2233,
+        103
+      ],
+      [
+        427,
+        237
+      ]
+    ],
+    "fit_seconds": 0.7051979182288051
+  },
+  "tstr": {
+    "experiment": "TSTR",
+    "train_rows": 24300,
+    "test_rows": 3000,
+    "train_class_0": 19343,
+    "train_class_1": 4957,
+    "test_class_0": 2336,
+    "test_class_1": 664,
+    "pr_auc": 0.547600939475331,
+    "roc_auc": 0.7816129672800792,
+    "f1": 0.45875251509054327,
+    "precision": 0.6909090909090909,
+    "recall": 0.3433734939759036,
+    "balanced_accuracy": 0.6498545552071299,
+    "accuracy": 0.8206666666666667,
+    "confusion_matrix": [
+      [
+        2234,
+        102
+      ],
+      [
+        436,
+        228
+      ]
+    ],
+    "fit_seconds": 0.7336280317977071
+  },
+  "comparison": [
+    {
+      "metric": "pr_auc",
+      "trtr": 0.5617795579961337,
+      "tstr": 0.547600939475331,
+      "tstr_minus_trtr": -0.01417861852080271,
+      "retention_percent": 97.47612416311874
+    },
+    {
+      "metric": "roc_auc",
+      "trtr": 0.7862390271703252,
+      "tstr": 0.7816129672800792,
+      "tstr_minus_trtr": -0.004626059890246004,
+      "retention_percent": 99.41162169132011
+    },
+    {
+      "metric": "f1",
+      "trtr": 0.4721115537848606,
+      "tstr": 0.45875251509054327,
+      "tstr_minus_trtr": -0.013359038694317316,
+      "retention_percent": 97.17036395588723
+    },
+    {
+      "metric": "precision",
+      "trtr": 0.6970588235294117,
+      "tstr": 0.6909090909090909,
+      "tstr_minus_trtr": -0.006149732620320814,
+      "retention_percent": 99.11775987725356
+    },
+    {
+      "metric": "recall",
+      "trtr": 0.3569277108433735,
+      "tstr": 0.3433734939759036,
+      "tstr_minus_trtr": -0.013554216867469882,
+      "retention_percent": 96.20253164556961
+    },
+    {
+      "metric": "balanced_accuracy",
+      "trtr": 0.6564176225449745,
+      "tstr": 0.6498545552071299,
+      "tstr_minus_trtr": -0.006563067337844619,
+      "retention_percent": 99.00016893020039
+    },
+    {
+      "metric": "accuracy",
+      "trtr": 0.8233333333333334,
+      "tstr": 0.8206666666666667,
+      "tstr_minus_trtr": -0.002666666666666706,
+      "retention_percent": 99.67611336032388
+    }
+  ],
+  "threshold": 0.5,
+  "settings": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 1,
+    "eval_metric": "logloss",
+    "objective": "binary:logistic",
+    "scale_pos_weight": 1.0
+  },
+  "preprocessing": "numerical passthrough; categorical OneHotEncoder(handle_unknown='ignore'); fit on each training set only",
+  "test_usage": "final evaluation only; no hyperparameter or threshold tuning",
+  "input_files": {
+    "real_train": "/home/youngseok3/Dxcel/data/processed/default_credit/train.csv",
+    "synthetic_train": "/home/youngseok3/Dxcel/data/synthetic/default_credit/curve/A-8000-s42.csv",
+    "real_test": "/home/youngseok3/Dxcel/data/processed/default_credit/test.csv"
+  },
+  "sha256": {
+    "real_train": "fa228b52856016ea7723905875617153cbd14e91df222ca113565bbfba12eb6f",
+    "synthetic_train": "93d64834bbdca873045e453a323d3626420dcb6fe0ebd35a0702cfb66e1fc579",
+    "real_test": "1dcc5f95883e2282ac23eef4cfa4b3e148db6f1e80a14387b3541c6051c95315"
+  },
+  "versions": {
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "source_code": "/home/youngseok3/Dxcel/scripts/evaluate_tabpc_default_utility.py",
+  "excluded_inputs": [
+    "Validation",
+    "Privacy Holdout"
+  ],
+  "utility_only": true
+}

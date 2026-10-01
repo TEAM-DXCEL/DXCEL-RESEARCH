@@ -1,0 +1,29 @@
+{
+  "model": "tabsyn",
+  "path": "/home/youngseok3/Dxcel/data/synthetic/default_credit/tabsyn_main_24300.csv",
+  "shape": [
+    24300,
+    24
+  ],
+  "nan_cells": 0,
+  "infinite_numeric_cells": 0,
+  "invalid_categories": {
+    "SEX": 0,
+    "EDUCATION": 0,
+    "MARRIAGE": 0,
+    "PAY_0": 0,
+    "PAY_2": 0,
+    "PAY_3": 0,
+    "PAY_4": 0,
+    "PAY_5": 0,
+    "PAY_6": 0
+  },
+  "invalid_target_count": 0,
+  "target_counts": {
+    "0": 18901,
+    "1": 5399
+  },
+  "target_prevalence": 0.22218106995884773,
+  "internal_duplicate_excess": 3,
+  "exact_real_train_match_rows": 19
+}

@@ -1,0 +1,89 @@
+{
+  "status": "exploratory_posthoc",
+  "inputs": {
+    "Real Train": {
+      "path": "/home/youngseok3/Dxcel/data/processed/default_credit/train.csv",
+      "sha256": "fa228b52856016ea7723905875617153cbd14e91df222ca113565bbfba12eb6f"
+    },
+    "TabDiff": {
+      "path": "/home/youngseok3/Dxcel/data/synthetic/default_credit/tabdiff_main_24300.csv",
+      "sha256": "647c545fca1055d67ba5f82be94eb297243f0c6b35e2f326b93a156db6217f63"
+    },
+    "TabPC": {
+      "path": "/home/youngseok3/Dxcel/data/synthetic/default_credit/tabpc_main_best_24300.csv",
+      "sha256": "48f937ff656cea49e6d177447f5057dd934d5bd96d07042bf919a26082b13756"
+    },
+    "TabSyn": {
+      "path": "/home/youngseok3/Dxcel/data/synthetic/default_credit/tabsyn_main_24300.csv",
+      "sha256": "aea4a075f8afe70d61fbc47cad450ef488eeb6c4aa324468a17d7f5a4b763fc3"
+    }
+  },
+  "target": "default payment next month",
+  "numeric_quantile_edges_from_real_train": {
+    "LIMIT_BAL": [
+      "-inf",
+      50000.0,
+      100000.0,
+      180000.0,
+      270000.0,
+      "inf"
+    ],
+    "BILL_AMT1": [
+      "-inf",
+      1899.6000000000004,
+      13493.400000000003,
+      36905.6,
+      83773.60000000002,
+      "inf"
+    ],
+    "BILL_AMT2": [
+      "-inf",
+      1467.8000000000002,
+      12768.400000000003,
+      34773.8,
+      80410.00000000001,
+      "inf"
+    ],
+    "PAY_AMT1": [
+      "-inf",
+      316.0,
+      1724.0,
+      3000.0,
+      6225.800000000003,
+      "inf"
+    ]
+  },
+  "binning": "real_train quintile cut points; duplicate cut points removed; outer edges are infinite",
+  "pair_columns": [
+    [
+      "PAY_0",
+      "default payment next month"
+    ],
+    [
+      "LIMIT_BAL_bin",
+      "PAY_0"
+    ],
+    [
+      "PAY_AMT1_bin",
+      "PAY_0"
+    ],
+    [
+      "BILL_AMT1_bin",
+      "BILL_AMT2_bin"
+    ]
+  ],
+  "triple_columns": [
+    "PAY_0",
+    "BILL_AMT1_bin",
+    "PAY_AMT1_bin"
+  ],
+  "conditional_numeric_columns": [
+    "LIMIT_BAL",
+    "BILL_AMT1",
+    "PAY_AMT1"
+  ],
+  "conditional_categorical_column": "PAY_0",
+  "joint_tvd": "0.5 * sum over union of joint cells of absolute(real share - synthetic share)",
+  "conditional_reference": "within each target group; compare subgroup distributions and report both subgroup counts",
+  "uncertainty": "descriptive point estimates; no confidence intervals or held-out query selection"
+}

@@ -1,0 +1,21 @@
+result_type,metric,value,num_rows_subsample,num_iterations,note
+official_compute_breakdown_average,score,0.2792963070506985,1000,20,Primary result from official SDMetrics API
+official_compute_breakdown_average,synthetic_data_median,0.06323070703169531,1000,20,Average of per-iteration synthetic-to-real median DCR values
+official_compute_breakdown_average,random_data_median,0.22647921661607667,1000,20,Average of per-iteration random-baseline-to-real median DCR values
+ratio_from_official_average_medians,synthetic_to_random_dcr_ratio,0.2791898876040481,1000,20,Synthetic median DCR divided by random median DCR; not capped
+single_iteration_sanity,score_mean,0.28573536745795713,1000,20,Mean across 20 separate official API calls with num_iterations=1
+single_iteration_sanity,score_std,0.009523129040479143,1000,20,Sample standard deviation across single-iteration calls
+single_iteration_sanity,score_min,0.2651456467697513,1000,20,Minimum across single-iteration calls
+single_iteration_sanity,score_max,0.2988340751053203,1000,20,Maximum across single-iteration calls
+single_iteration_sanity,synthetic_data_median_mean,0.06418472122199691,1000,20,Mean across 20 separate official API calls with num_iterations=1
+single_iteration_sanity,synthetic_data_median_std,0.0023530737625751283,1000,20,Sample standard deviation across single-iteration calls
+single_iteration_sanity,synthetic_data_median_min,0.06097511011459465,1000,20,Minimum across single-iteration calls
+single_iteration_sanity,synthetic_data_median_max,0.07007966300817389,1000,20,Maximum across single-iteration calls
+single_iteration_sanity,random_data_median_mean,0.22468692569823237,1000,20,Mean across 20 separate official API calls with num_iterations=1
+single_iteration_sanity,random_data_median_std,0.006076309049151197,1000,20,Sample standard deviation across single-iteration calls
+single_iteration_sanity,random_data_median_min,0.21312196487424812,1000,20,Minimum across single-iteration calls
+single_iteration_sanity,random_data_median_max,0.23571293389425005,1000,20,Maximum across single-iteration calls
+single_iteration_sanity,synthetic_to_random_dcr_ratio_mean,0.28573536745795713,1000,20,Mean across 20 separate official API calls with num_iterations=1
+single_iteration_sanity,synthetic_to_random_dcr_ratio_std,0.009523129040479143,1000,20,Sample standard deviation across single-iteration calls
+single_iteration_sanity,synthetic_to_random_dcr_ratio_min,0.2651456467697513,1000,20,Minimum across single-iteration calls
+single_iteration_sanity,synthetic_to_random_dcr_ratio_max,0.2988340751053203,1000,20,Maximum across single-iteration calls

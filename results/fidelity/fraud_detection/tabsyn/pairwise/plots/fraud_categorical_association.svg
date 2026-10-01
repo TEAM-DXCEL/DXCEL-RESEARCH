@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="545" viewBox="0 0 1200 545">
+<style>text{font-family:Arial,sans-serif;font-size:12px}.title{font-size:17px;font-weight:600}.real{fill:#4C78A8}.synthetic{fill:#F58518}.grid{stroke:#dddddd;stroke-width:1}.axis{stroke:#444;stroke-width:1}</style>
+<text x="20" y="28" class="title">Categorical feature association with is_fraud</text>
+<line x1="705.0" y1="60" x2="705.0" y2="475" class="axis"/>
+<line x1="250.00" y1="60" x2="250.00" y2="475" class="grid"/>
+<text x="232.00" y="500">-0.281</text>
+<line x1="477.50" y1="60" x2="477.50" y2="475" class="grid"/>
+<text x="459.50" y="500">-0.14</text>
+<line x1="705.00" y1="60" x2="705.00" y2="475" class="grid"/>
+<text x="687.00" y="500">0</text>
+<line x1="932.50" y1="60" x2="932.50" y2="475" class="grid"/>
+<text x="914.50" y="500">0.14</text>
+<line x1="1160.00" y1="60" x2="1160.00" y2="475" class="grid"/>
+<text x="1142.00" y="500">0.281</text>
+<text x="242" y="87.06" text-anchor="end">transaction_hour</text>
+<rect x="705.00" y="69.53" width="192.52" height="11.53" class="real"/>
+<rect x="705.00" y="85.06" width="77.12" height="11.53" class="synthetic"/>
+<text x="242" y="133.17" text-anchor="end">transaction_weekday</text>
+<rect x="705.00" y="115.64" width="19.09" height="11.53" class="real"/>
+<rect x="705.00" y="131.17" width="8.30" height="11.53" class="synthetic"/>
+<text x="242" y="179.28" text-anchor="end">transaction_month</text>
+<rect x="705.00" y="161.75" width="31.01" height="11.53" class="real"/>
+<rect x="705.00" y="177.28" width="16.98" height="11.53" class="synthetic"/>
+<text x="242" y="225.39" text-anchor="end">merchant</text>
+<rect x="705.00" y="207.86" width="119.85" height="11.53" class="real"/>
+<rect x="705.00" y="223.39" width="39.02" height="11.53" class="synthetic"/>
+<text x="242" y="271.50" text-anchor="end">category</text>
+<rect x="705.00" y="253.97" width="114.28" height="11.53" class="real"/>
+<rect x="705.00" y="269.50" width="60.74" height="11.53" class="synthetic"/>
+<text x="242" y="317.61" text-anchor="end">gender</text>
+<rect x="705.00" y="300.08" width="12.24" height="11.53" class="real"/>
+<rect x="705.00" y="315.61" width="3.01" height="11.53" class="synthetic"/>
+<text x="242" y="363.72" text-anchor="end">city</text>
+<rect x="705.00" y="346.19" width="455.00" height="11.53" class="real"/>
+<rect x="705.00" y="361.72" width="52.64" height="11.53" class="synthetic"/>
+<text x="242" y="409.83" text-anchor="end">state</text>
+<rect x="705.00" y="392.31" width="66.92" height="11.53" class="real"/>
+<rect x="705.00" y="407.83" width="18.30" height="11.53" class="synthetic"/>
+<text x="242" y="455.94" text-anchor="end">job</text>
+<rect x="705.00" y="438.42" width="278.17" height="11.53" class="real"/>
+<rect x="705.00" y="453.94" width="40.81" height="11.53" class="synthetic"/>
+<rect x="980" y="40" width="13" height="13" class="real"/><text x="1000" y="52">Real</text>
+<rect x="1060" y="40" width="13" height="13" class="synthetic"/><text x="1080" y="52">Synthetic</text>
+</svg>

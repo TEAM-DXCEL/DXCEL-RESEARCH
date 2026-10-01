@@ -1,0 +1,261 @@
+{
+  "model": "tabsyn",
+  "synthetic": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+  "started_at_utc": "2026-09-30T11:14:53.319786+00:00",
+  "stages": {
+    "marginal": {
+      "state": "complete",
+      "started_at_utc": "2026-09-30T11:14:53.525305+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+        "/home/youngseok3/Dxcel/scripts/run_fraud_generator_evaluation.py",
+        "--model",
+        "tabsyn",
+        "--stage",
+        "marginal"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/marginal",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_marginal.log",
+      "exit_code": 0,
+      "finished_at_utc": "2026-09-30T11:16:45.336686+00:00"
+    },
+    "pairwise": {
+      "state": "complete",
+      "started_at_utc": "2026-09-30T11:16:45.449530+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+        "/home/youngseok3/Dxcel/scripts/run_fraud_generator_evaluation.py",
+        "--model",
+        "tabsyn",
+        "--stage",
+        "pairwise"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/pairwise",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_pairwise.log",
+      "exit_code": 0,
+      "finished_at_utc": "2026-09-30T11:17:26.343889+00:00"
+    },
+    "conditional": {
+      "state": "complete",
+      "started_at_utc": "2026-09-30T11:17:26.367431+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+        "/home/youngseok3/Dxcel/scripts/run_fraud_generator_evaluation.py",
+        "--model",
+        "tabsyn",
+        "--stage",
+        "conditional"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/conditional",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_conditional.log",
+      "exit_code": 0,
+      "finished_at_utc": "2026-09-30T11:18:22.103402+00:00"
+    },
+    "amount_structure": {
+      "state": "complete",
+      "started_at_utc": "2026-09-30T11:18:22.129827+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+        "/home/youngseok3/Dxcel/scripts/evaluate_amount_fraud_structure.py",
+        "--real-path",
+        "TabDiff/data/fraud_detection/train.csv",
+        "--synthetic-path",
+        "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+        "--output-dir",
+        "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/amount_structure",
+        "--amount-column",
+        "amt",
+        "--bin-quantiles",
+        "0.5,0.75,0.9,0.95",
+        "--z-column",
+        "category",
+        "--min-subgroup-n",
+        "50",
+        "--min-cell-n",
+        "100",
+        "--n-bootstrap",
+        "1000",
+        "--seed",
+        "42",
+        "--n-jobs",
+        "16"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/amount_structure",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_amount_structure.log",
+      "exit_code": 0,
+      "finished_at_utc": "2026-09-30T11:19:50.348703+00:00"
+    },
+    "wnmis": {
+      "state": "failed",
+      "started_at_utc": "2026-09-30T11:19:50.439320+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/tabpc/bin/python",
+        "/home/youngseok3/Dxcel/scripts/evaluate_stronger_fidelity.py",
+        "--real-path",
+        "TabDiff/data/fraud_detection/train.csv",
+        "--synthetic-path",
+        "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+        "--output-dir",
+        "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/wnmis",
+        "--wnmis-only"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/wnmis",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_wnmis.log",
+      "exit_code": 1,
+      "finished_at_utc": "2026-09-30T11:22:53.109895+00:00"
+    },
+    "sdmetrics": {
+      "state": "complete",
+      "started_at_utc": "2026-09-30T11:22:53.343757+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+        "/home/youngseok3/Dxcel/scripts/evaluate_sdmetrics_quality_fraud_detection.py",
+        "--synthetic-path",
+        "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+        "--output-dir",
+        "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/sdmetrics",
+        "--expected-synthetic-fraud",
+        "3758"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/sdmetrics",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_sdmetrics.log",
+      "exit_code": 0,
+      "finished_at_utc": "2026-09-30T11:25:18.592010+00:00"
+    },
+    "utility": {
+      "state": "complete",
+      "started_at_utc": "2026-09-30T11:25:18.680619+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+        "/home/youngseok3/Dxcel/scripts/train_synthetic_tstr_fraud_detection.py",
+        "--synthetic-train-path",
+        "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+        "--output-dir",
+        "/home/youngseok3/Dxcel/results/utility/fraud_detection/tabsyn/tstr",
+        "--save-predictions"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/utility/fraud_detection/tabsyn/tstr",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_utility.log",
+      "exit_code": 0,
+      "finished_at_utc": "2026-09-30T11:26:17.816515+00:00"
+    },
+    "exact_match": {
+      "state": "complete",
+      "started_at_utc": "2026-09-30T11:26:18.137484+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+        "/home/youngseok3/Dxcel/scripts/evaluate_exact_match_fraud_model.py",
+        "--synthetic-path",
+        "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+        "--output-dir",
+        "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/exact_match"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/exact_match",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_exact_match.log",
+      "exit_code": 0,
+      "finished_at_utc": "2026-09-30T11:26:36.580739+00:00"
+    },
+    "dcr_overfitting": {
+      "state": "complete",
+      "started_at_utc": "2026-09-30T11:26:38.169226+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+        "/home/youngseok3/Dxcel/scripts/evaluate_dcr_overfitting_fraud_detection.py",
+        "--synthetic-path",
+        "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+        "--output-dir",
+        "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/dcr_overfitting"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/dcr_overfitting",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_dcr_overfitting.log",
+      "exit_code": 0,
+      "finished_at_utc": "2026-09-30T11:30:37.784771+00:00"
+    },
+    "dcr_baseline": {
+      "state": "complete",
+      "started_at_utc": "2026-09-30T11:30:37.837369+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+        "/home/youngseok3/Dxcel/scripts/evaluate_dcr_baseline_fraud_detection.py",
+        "--synthetic-path",
+        "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+        "--output-dir",
+        "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/dcr_baseline"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/dcr_baseline",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_dcr_baseline.log",
+      "exit_code": 0,
+      "finished_at_utc": "2026-09-30T11:35:09.898908+00:00"
+    },
+    "linkability": {
+      "state": "complete",
+      "started_at_utc": "2026-09-30T11:35:10.035034+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/anonymeter/bin/python",
+        "/home/youngseok3/Dxcel/scripts/evaluate_anonymeter_linkability_fraud_detection.py",
+        "--syn-path",
+        "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+        "--output-dir",
+        "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/linkability"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/linkability",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_linkability.log",
+      "exit_code": 0,
+      "finished_at_utc": "2026-09-30T11:35:54.909984+00:00"
+    },
+    "inference": {
+      "state": "complete",
+      "started_at_utc": "2026-09-30T11:35:56.245027+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/anonymeter/bin/python",
+        "/home/youngseok3/Dxcel/scripts/evaluate_anonymeter_inference_fraud_detection.py",
+        "--syn-path",
+        "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+        "--output-dir",
+        "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/inference"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/inference",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_inference.log",
+      "exit_code": 0,
+      "finished_at_utc": "2026-09-30T11:36:23.826079+00:00"
+    },
+    "singling_out": {
+      "state": "failed",
+      "started_at_utc": "2026-09-30T11:36:23.901940+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/anonymeter/bin/python",
+        "/home/youngseok3/Dxcel/scripts/evaluate_anonymeter_singling_out_fraud_detection.py",
+        "--syn-path",
+        "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+        "--output-dir",
+        "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/singling_out"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/privacy/fraud_detection/tabsyn/singling_out",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_singling_out.log",
+      "exit_code": 1,
+      "finished_at_utc": "2026-09-30T11:50:52.187197+00:00"
+    },
+    "c2st": {
+      "state": "complete",
+      "started_at_utc": "2026-09-30T11:50:52.573568+00:00",
+      "command": [
+        "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+        "/home/youngseok3/Dxcel/scripts/run_fraud_generator_evaluation.py",
+        "--model",
+        "tabsyn",
+        "--stage",
+        "c2st"
+      ],
+      "output_dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/c2st",
+      "log": "/home/youngseok3/Dxcel/logs/tabsyn_fraud_eval_c2st.log",
+      "exit_code": 0,
+      "finished_at_utc": "2026-09-30T11:56:06.831830+00:00"
+    }
+  },
+  "state": "partial",
+  "failed_stages": [
+    "wnmis",
+    "singling_out"
+  ],
+  "finished_at_utc": "2026-09-30T11:56:06.931196+00:00"
+}

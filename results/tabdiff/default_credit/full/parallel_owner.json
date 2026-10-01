@@ -1,0 +1,8 @@
+{
+  "execution": "parallel",
+  "physical_gpu": 2,
+  "checkpoint_owner": "run_tabdiff_parallel_default.py",
+  "sequential_branch_behavior": "skip because checkpoint directory is occupied",
+  "source_modified": false,
+  "started_at_utc": "2026-09-27T06:10:26.155319+00:00"
+}

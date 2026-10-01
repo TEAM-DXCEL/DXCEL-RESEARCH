@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+<style>text{font-family:Arial,sans-serif;font-size:13px}.title{font-size:18px;font-weight:600}.axis{stroke:#444;stroke-width:1}.grid{stroke:#dddddd;stroke-width:1}.real{fill:#4C78A8;stroke:#315f8a}.synthetic{fill:#F58518;stroke:#bd5d00}.line-real{fill:none;stroke:#4C78A8;stroke-width:2}.line-synthetic{fill:none;stroke:#F58518;stroke-width:2}</style>
+<text x="60" y="28" class="title">Normal conditional city: Real vs Synthetic category proportions</text>
+<line x1="250.00" y1="55" x2="250.00" y2="725" class="grid"/>
+<text x="238.00" y="755">0</text>
+<line x1="528.75" y1="55" x2="528.75" y2="725" class="grid"/>
+<text x="516.75" y="755">0.00108</text>
+<line x1="807.50" y1="55" x2="807.50" y2="725" class="grid"/>
+<text x="795.50" y="755">0.00216</text>
+<line x1="1086.25" y1="55" x2="1086.25" y2="725" class="grid"/>
+<text x="1074.25" y="755">0.00324</text>
+<line x1="1365.00" y1="55" x2="1365.00" y2="725" class="grid"/>
+<text x="1353.00" y="755">0.00431</text>
+<text x="242" y="75.75" text-anchor="end">Birmingham</text>
+<rect x="250" y="61.37" width="1113.90" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="72.75" width="1112.09" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="109.25" text-anchor="end">San Antonio</text>
+<rect x="250" y="94.87" width="1023.30" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="106.25" width="971.82" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="142.75" text-anchor="end">Meridian</text>
+<rect x="250" y="128.37" width="1019.84" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="139.75" width="1115.00" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="176.25" text-anchor="end">Phoenix</text>
+<rect x="250" y="161.87" width="1015.87" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="173.25" width="921.71" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="209.75" text-anchor="end">Utica</text>
+<rect x="250" y="195.37" width="1010.43" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="206.75" width="992.63" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="243.25" text-anchor="end">Conway</text>
+<rect x="250" y="228.87" width="924.78" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="240.25" width="836.70" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="276.75" text-anchor="end">Cleveland</text>
+<rect x="250" y="262.37" width="917.11" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="273.75" width="924.39" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="310.25" text-anchor="end">Thomas</text>
+<rect x="250" y="295.87" width="916.61" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="307.25" width="906.05" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="343.75" text-anchor="end">Warren</text>
+<rect x="250" y="329.37" width="903.49" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="340.75" width="866.00" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="377.25" text-anchor="end">Houston</text>
+<rect x="250" y="362.87" width="835.67" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="374.25" width="750.12" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="410.75" text-anchor="end">Burbank</text>
+<rect x="250" y="396.37" width="827.01" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="407.75" width="801.13" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="444.25" text-anchor="end">Arcadia</text>
+<rect x="250" y="429.87" width="819.09" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="441.25" width="770.48" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="477.75" text-anchor="end">Naples</text>
+<rect x="250" y="463.37" width="818.10" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="474.75" width="785.91" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="511.25" text-anchor="end">Indianapolis</text>
+<rect x="250" y="496.87" width="816.12" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="508.25" width="807.39" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="544.75" text-anchor="end">Brandon</text>
+<rect x="250" y="530.37" width="803.74" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="541.75" width="738.71" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="578.25" text-anchor="end">Fulton</text>
+<rect x="250" y="563.87" width="793.59" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="575.25" width="707.17" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="611.75" text-anchor="end">Allentown</text>
+<rect x="250" y="597.37" width="726.51" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="608.75" width="680.54" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="645.25" text-anchor="end">Lahoma</text>
+<rect x="250" y="630.87" width="724.53" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="642.25" width="637.14" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="678.75" text-anchor="end">Lakeland</text>
+<rect x="250" y="664.37" width="724.28" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="675.75" width="781.22" height="9.38" class="synthetic" opacity="0.78"/>
+<text x="242" y="712.25" text-anchor="end">Dallas</text>
+<rect x="250" y="697.87" width="720.07" height="9.38" class="real" opacity="0.78"/>
+<rect x="250" y="709.25" width="738.71" height="9.38" class="synthetic" opacity="0.78"/>
+<rect x="1150" y="35" width="13" height="13" class="real"/><text x="1170" y="47">Real</text>
+<rect x="1230" y="35" width="13" height="13" class="synthetic"/><text x="1250" y="47">Synthetic</text>
+<text x="250" y="782">Real top 20 categories; proportions use full data</text>
+</svg>

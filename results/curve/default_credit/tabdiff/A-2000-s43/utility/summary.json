@@ -1,0 +1,144 @@
+{
+  "trtr": {
+    "experiment": "TRTR",
+    "train_rows": 24300,
+    "test_rows": 3000,
+    "train_class_0": 18925,
+    "train_class_1": 5375,
+    "test_class_0": 2336,
+    "test_class_1": 664,
+    "pr_auc": 0.5617795579961337,
+    "roc_auc": 0.7862390271703252,
+    "f1": 0.4721115537848606,
+    "precision": 0.6970588235294117,
+    "recall": 0.3569277108433735,
+    "balanced_accuracy": 0.6564176225449745,
+    "accuracy": 0.8233333333333334,
+    "confusion_matrix": [
+      [
+        2233,
+        103
+      ],
+      [
+        427,
+        237
+      ]
+    ],
+    "fit_seconds": 0.6411926783621311
+  },
+  "tstr": {
+    "experiment": "TSTR",
+    "train_rows": 24300,
+    "test_rows": 3000,
+    "train_class_0": 19490,
+    "train_class_1": 4810,
+    "test_class_0": 2336,
+    "test_class_1": 664,
+    "pr_auc": 0.5446216769970429,
+    "roc_auc": 0.7852278119326622,
+    "f1": 0.45121951219512196,
+    "precision": 0.69375,
+    "recall": 0.33433734939759036,
+    "balanced_accuracy": 0.6461926473015349,
+    "accuracy": 0.82,
+    "confusion_matrix": [
+      [
+        2238,
+        98
+      ],
+      [
+        442,
+        222
+      ]
+    ],
+    "fit_seconds": 0.6469599911943078
+  },
+  "comparison": [
+    {
+      "metric": "pr_auc",
+      "trtr": 0.5617795579961337,
+      "tstr": 0.5446216769970429,
+      "tstr_minus_trtr": -0.01715788099909077,
+      "retention_percent": 96.94579826644228
+    },
+    {
+      "metric": "roc_auc",
+      "trtr": 0.7862390271703252,
+      "tstr": 0.7852278119326622,
+      "tstr_minus_trtr": -0.0010112152376630101,
+      "retention_percent": 99.87138577420885
+    },
+    {
+      "metric": "f1",
+      "trtr": 0.4721115537848606,
+      "tstr": 0.45121951219512196,
+      "tstr_minus_trtr": -0.02089204158973862,
+      "retention_percent": 95.57476587424102
+    },
+    {
+      "metric": "precision",
+      "trtr": 0.6970588235294117,
+      "tstr": 0.69375,
+      "tstr_minus_trtr": -0.003308823529411753,
+      "retention_percent": 99.52531645569621
+    },
+    {
+      "metric": "recall",
+      "trtr": 0.3569277108433735,
+      "tstr": 0.33433734939759036,
+      "tstr_minus_trtr": -0.022590361445783136,
+      "retention_percent": 93.67088607594937
+    },
+    {
+      "metric": "balanced_accuracy",
+      "trtr": 0.6564176225449745,
+      "tstr": 0.6461926473015349,
+      "tstr_minus_trtr": -0.010224975243439571,
+      "retention_percent": 98.44230640795463
+    },
+    {
+      "metric": "accuracy",
+      "trtr": 0.8233333333333334,
+      "tstr": 0.82,
+      "tstr_minus_trtr": -0.0033333333333334103,
+      "retention_percent": 99.59514170040485
+    }
+  ],
+  "threshold": 0.5,
+  "settings": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 1,
+    "eval_metric": "logloss",
+    "objective": "binary:logistic",
+    "scale_pos_weight": 1.0
+  },
+  "preprocessing": "numerical passthrough; categorical OneHotEncoder(handle_unknown='ignore'); fit on each training set only",
+  "test_usage": "final evaluation only; no hyperparameter or threshold tuning",
+  "input_files": {
+    "real_train": "/home/youngseok3/Dxcel/data/processed/default_credit/train.csv",
+    "synthetic_train": "/home/youngseok3/Dxcel/data/synthetic/default_credit/curve/A-2000-s43.csv",
+    "real_test": "/home/youngseok3/Dxcel/data/processed/default_credit/test.csv"
+  },
+  "sha256": {
+    "real_train": "fa228b52856016ea7723905875617153cbd14e91df222ca113565bbfba12eb6f",
+    "synthetic_train": "2270d4308c6f50ecd6e3f8f7fb5715c4869273f42dd44ca5898b9f7894837f80",
+    "real_test": "1dcc5f95883e2282ac23eef4cfa4b3e148db6f1e80a14387b3541c6051c95315"
+  },
+  "versions": {
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "source_code": "/home/youngseok3/Dxcel/scripts/evaluate_tabpc_default_utility.py",
+  "excluded_inputs": [
+    "Validation",
+    "Privacy Holdout"
+  ],
+  "utility_only": true
+}

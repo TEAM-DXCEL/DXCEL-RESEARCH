@@ -1,0 +1,6 @@
+column,real_unique_count,synthetic_unique_count,new_category_count,new_categories,js_divergence,max_category_proportion_abs_difference
+transaction_hour,24,24,0,,0.0009158791421859845,0.006263888888888888
+merchant_category,5,5,0,,1.3116493934641556e-05,0.0033888888888889135
+foreign_transaction,2,2,0,,4.774786350680366e-08,0.00015277777777777946
+location_mismatch,2,2,0,,1.0714477895034002e-05,0.0021388888888889124
+is_fraud,2,2,0,,9.622768384973503e-06,0.000874999999999999

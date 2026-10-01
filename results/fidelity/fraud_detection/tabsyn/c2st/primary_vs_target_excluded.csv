@@ -1,0 +1,2 @@
+primary_mean_roc_auc,target_excluded_mean_roc_auc,primary_minus_target_excluded_auc,primary_feature_count,target_excluded_feature_count
+0.8368123620204175,0.8386948580088506,-0.0018824959884330417,17,16

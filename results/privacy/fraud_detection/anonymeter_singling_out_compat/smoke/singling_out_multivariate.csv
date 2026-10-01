@@ -1,0 +1,11 @@
+metric,value,ci_lower,ci_upper,error
+main_attack_success_rate,0.2832598399588668,0.056682151454375274,0.5098375284633583,0.2265776885044915
+control_attack_success_rate,0.1387663999314446,0.0,0.27753279986288926,0.13876639993144463
+baseline_attack_success_rate,0.1387663999314446,0.0,0.27753279986288926,0.13876639993144463
+privacy_risk,0.16777496838943615,0.0,0.46306214187638095,
+baseline_risk,0.1387663999314446,0.0,0.27753279986288926,
+n_success_main,2.0,,,
+n_success_control_corrected,0.0,,,
+n_success_baseline,0.0,,,
+successful_main_query_count,2.0,,,
+successful_baseline_query_count,0.0,,,

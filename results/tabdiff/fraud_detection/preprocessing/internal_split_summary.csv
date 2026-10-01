@@ -1,0 +1,5 @@
+dataset,rows,normal_count,fraud_count,fraud_ratio
+input_real_train,1167007,1160252.0,6755.0,0.005788311466854955
+tabdiff_actual_train,1050306,1044207.0,6099.0,0.0058068791380797595
+tabdiff_validation,0,,,
+tabdiff_internal_test,116701,116045.0,656.0,0.0056212029031456456

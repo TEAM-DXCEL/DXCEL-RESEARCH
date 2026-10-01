@@ -1,0 +1,4 @@
+dataset,path,rows,normal_count,fraud_count,fraud_ratio,duplicate_rows_hash_based
+real_train,data/processed/fraud_detection/real_train.csv,1167007,1160252,6755,0.005788311466854955,0
+privacy_holdout,data/processed/fraud_detection/privacy_holdout.csv,129668,128917,751,0.005791714224018262,0
+real_test,data/processed/fraud_detection/real_test.csv,555719,553574,2145,0.0038598644278853163,0

@@ -1,0 +1,28 @@
+{
+  "run_id": "20260926T080319Z",
+  "stage": "complete",
+  "started_at_utc": "2026-09-26T08:03:40.031324+00:00",
+  "updated_at_utc": "2026-09-26T08:04:18.984304+00:00",
+  "artifact_directory": "/home/youngseok3/Dxcel/TabPC/artifacts/default_credit_full/20260926T080319Z_pc_default",
+  "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+  "input_sha256": {
+    "official_train": "f2124c7e9d0162ebb893e7b96ecfcb24c5c712b66ba653d1abd586601ec3c48f",
+    "fixed_train": "fa228b52856016ea7723905875617153cbd14e91df222ca113565bbfba12eb6f",
+    "fixed_validation": "41fd2688ac1879b293eff3b6a2b469893828a74acefd2e5baa21b32f6dcec209"
+  },
+  "training_pool_rows": 27000,
+  "actual_training_rows": 24300,
+  "validation_rows": 2700,
+  "current_epoch": 42,
+  "last_validation_loss": 11.441558702256945,
+  "best_epoch": 32,
+  "best_validation_loss": 11.435544750072339,
+  "checkpoint": "/home/youngseok3/Dxcel/TabPC/artifacts/default_credit_full/20260926T080319Z_pc_default/model/torch_circuit.pth",
+  "final_epoch": 42,
+  "early_stopped": true,
+  "training_seconds": 34.31433933414519,
+  "requested_rows": 24300,
+  "artifact_sample": "/home/youngseok3/Dxcel/TabPC/artifacts/default_credit_full/20260926T080319Z_pc_default/generated_24300.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/default_credit/tabpc_main_best_24300.csv",
+  "ready_for_next_evaluation": true
+}

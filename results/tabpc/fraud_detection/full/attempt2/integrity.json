@@ -1,0 +1,27 @@
+{
+  "shape": [
+    1167007,
+    17
+  ],
+  "nan_cells": 0,
+  "non_numeric_cells": 0,
+  "infinite_numeric_cells": 0,
+  "invalid_categories": {
+    "transaction_hour": 0,
+    "transaction_weekday": 0,
+    "transaction_month": 0,
+    "merchant": 0,
+    "category": 0,
+    "gender": 0,
+    "city": 0,
+    "state": 0,
+    "job": 0
+  },
+  "invalid_target_count": 0,
+  "target_counts": {
+    "0": 1160255,
+    "1": 6752
+  },
+  "internal_duplicate_excess": 0,
+  "passed": true
+}

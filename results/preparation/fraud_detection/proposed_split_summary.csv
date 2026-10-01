@@ -1,0 +1,5 @@
+split,source,rows,fraud_count,fraud_proportion,status
+Real Train,fraudTrain.csv,1167007,6755,0.005788311466854955,proposal only; no split CSV created
+Privacy Holdout,fraudTrain.csv,129668,751,0.005791714224018262,"proposal only; stratified row split, random_state=42"
+External Real Test,fraudTest.csv,555719,2145,0.0038598644278853163,existing time-based file; not modified
+Overall fraudTrain reference,fraudTrain.csv,1296675,7506,0.005788651743883394,reference for proportional expectation

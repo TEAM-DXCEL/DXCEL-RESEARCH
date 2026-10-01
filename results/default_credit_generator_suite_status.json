@@ -1,0 +1,22 @@
+{
+  "stage": "finished",
+  "outcomes": {
+    "tabsyn": {
+      "status": "failed",
+      "error": "unhashable type: 'numpy.ndarray'",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/youngseok3/Dxcel/scripts/run_default_generator_suite.py\", line 207, in main\n    task()\n  File \"/home/youngseok3/Dxcel/scripts/run_default_generator_suite.py\", line 144, in tabsyn\n    integrity(\"tabsyn\", final)\n  File \"/home/youngseok3/Dxcel/scripts/run_default_generator_suite.py\", line 91, in integrity\n    result[\"exact_real_train_match_rows\"] = int(sum(row in real_keys for row in syn.to_numpy(dtype=np.float64)))\n  File \"/home/youngseok3/Dxcel/scripts/run_default_generator_suite.py\", line 91, in <genexpr>\n    result[\"exact_real_train_match_rows\"] = int(sum(row in real_keys for row in syn.to_numpy(dtype=np.float64)))\nTypeError: unhashable type: 'numpy.ndarray'\n"
+    },
+    "tabdiff": {
+      "status": "skipped_due_parallel_checkpoint_owner",
+      "original_sequential_error": "TabDiff full checkpoint path already exists; refusing overwrite",
+      "parallel_status_path": "/home/youngseok3/Dxcel/results/tabdiff/default_credit/full/parallel_status.json",
+      "note": "The independent parallel TabDiff job owns this checkpoint path; its status is authoritative."
+    },
+    "tabtreeformer": {
+      "status": "blocked_before_full_training",
+      "reason": "Official HEAD import error; previous official commit has LightGBM categorical index mismatch. Full-data official masked pipeline/100-row sample not verified without source correction.",
+      "source_modified": false
+    }
+  },
+  "time": "2026-09-27T06:44:01.157843+00:00"
+}

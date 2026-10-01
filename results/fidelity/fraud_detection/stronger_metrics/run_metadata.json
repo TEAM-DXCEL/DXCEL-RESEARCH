@@ -1,0 +1,46 @@
+{
+  "experiment": "EXP-007",
+  "real_path": "/home/youngseok3/Dxcel/TabDiff/data/fraud_detection/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabdiff_final_1167007.csv",
+  "matched_n": 6099,
+  "floor_n": 3049,
+  "repeats": 30,
+  "seed": 42,
+  "numerical": [
+    "amt",
+    "lat",
+    "long",
+    "city_pop",
+    "merch_lat",
+    "merch_long",
+    "age"
+  ],
+  "categorical": [
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "category",
+    "gender",
+    "state",
+    "merchant",
+    "city",
+    "job"
+  ],
+  "high_cardinality": [
+    "city",
+    "job",
+    "merchant",
+    "state"
+  ],
+  "n_bins": 10,
+  "wnmis_source": "TabPC src.util.bin_dataframe / df_mutual_information; aggregate as src.metrics.metrics.MI_l1",
+  "c2st_source": "sdmetrics 0.24.0 DetectionMetric.compute loop with TabPC XGBoostDetection classifier; np.random.seed(seed) before each call; categorical columns cast to str",
+  "c2st_c2": "transformer (one-hot vocabulary) fitted once on all Real rows, then applied to each draw",
+  "full_c2st_device": "cuda",
+  "full_c2st_n": 200000,
+  "c2st_c1_draw": "SeedSequence([seed, 1]) draw without replacement per source; transformer fitted on all Real rows",
+  "sklearn_note": "sklearn 1.7.2 is loaded from the user site (~/.local); the tabpc env has none",
+  "full_edges": "equal-width 10 bins from all Real rows (used by W1, W2, W2-noHC, W2-floor)",
+  "class_edges": "equal-width 10 bins from the Real rows of the class (W2-classbin)",
+  "created_utc": "2026-09-25T16:55:59+00:00"
+}

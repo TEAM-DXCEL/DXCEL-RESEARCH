@@ -1,0 +1,10 @@
+table,column_name,metric,score,percentage
+credit_fraud_10k,amount,KSComplement,0.9913472222222223,99.13472222222222
+credit_fraud_10k,device_trust_score,KSComplement,0.9913055555555556,99.13055555555556
+credit_fraud_10k,velocity_last_24h,KSComplement,0.9887222222222222,98.87222222222222
+credit_fraud_10k,cardholder_age,KSComplement,0.9861111111111112,98.61111111111111
+credit_fraud_10k,transaction_hour,TVComplement,0.9720277777777778,97.20277777777778
+credit_fraud_10k,merchant_category,TVComplement,0.9966111111111111,99.66111111111111
+credit_fraud_10k,foreign_transaction,TVComplement,0.9998472222222222,99.98472222222222
+credit_fraud_10k,location_mismatch,TVComplement,0.9978611111111111,99.78611111111111
+credit_fraud_10k,is_fraud,TVComplement,0.999125,99.91250000000001

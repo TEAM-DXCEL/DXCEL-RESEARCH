@@ -1,0 +1,2 @@
+real_row_count,synthetic_row_count,real_normal_count,real_fraud_count,synthetic_normal_count,synthetic_fraud_count,real_fraud_proportion,synthetic_fraud_proportion,proportion_absolute_difference,js_divergence
+7200,8000,7092,108,7887,113,0.015,0.014125,0.000874999999999999,9.622768384973503e-06

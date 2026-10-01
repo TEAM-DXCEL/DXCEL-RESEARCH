@@ -1,0 +1,12 @@
+{
+    "started_at_utc": "2026-09-26T07:35:20.100420+00:00",
+    "seed": 42,
+    "smoke_epochs": 2,
+    "requested_sample_count": 100,
+    "gpu_visible_device": "1",
+    "source_code_modified": false,
+    "status": "failed",
+    "error_type": "ValueError",
+    "error": "Existing train and validation splits overlap by row content.",
+    "finished_at_utc": "2026-09-26T07:35:20.531354+00:00"
+}

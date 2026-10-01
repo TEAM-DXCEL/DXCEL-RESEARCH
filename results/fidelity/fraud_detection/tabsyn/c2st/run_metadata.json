@@ -1,0 +1,124 @@
+{
+  "analysis": "fraud_detection C2ST fidelity",
+  "started_at_utc": "2026-09-30T11:51:44.848911+00:00",
+  "finished_at_utc": "2026-09-30T11:56:05.315513+00:00",
+  "total_runtime_seconds": 260.4665669724345,
+  "real_path": "/home/youngseok3/Dxcel/TabDiff/data/fraud_detection/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+  "real_rows": 1050306,
+  "synthetic_rows": 1167007,
+  "synthetic_sampled_rows": 1050306,
+  "balanced_rows": 2100612,
+  "source_label_mapping": {
+    "real": 0,
+    "synthetic": 1
+  },
+  "source_balance": {
+    "0": 1050306,
+    "1": 1050306
+  },
+  "synthetic_sampling": {
+    "method": "numpy.default_rng(seed).choice without replacement",
+    "seed": 42,
+    "sampled_position_file": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/c2st/synthetic_sampled_positions.npy",
+    "sampled_rows": 1050306
+  },
+  "primary_features": [
+    "amt",
+    "lat",
+    "long",
+    "city_pop",
+    "merch_lat",
+    "merch_long",
+    "age",
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "merchant",
+    "category",
+    "gender",
+    "city",
+    "state",
+    "job",
+    "is_fraud"
+  ],
+  "target_excluded_features": [
+    "amt",
+    "lat",
+    "long",
+    "city_pop",
+    "merch_lat",
+    "merch_long",
+    "age",
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "merchant",
+    "category",
+    "gender",
+    "city",
+    "state",
+    "job"
+  ],
+  "target_is_feature_in_primary": true,
+  "preprocessing": {
+    "numeric": "passthrough",
+    "categorical": "OneHotEncoder(handle_unknown='ignore', sparse_output=True)",
+    "fit_scope": "fresh Pipeline/ColumnTransformer per CV training fold"
+  },
+  "classifier": {
+    "class": "xgboost.XGBClassifier",
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 1,
+    "importance_type": "gain"
+  },
+  "cv": {
+    "class": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "stratify_target": "source_label"
+  },
+  "ci": "95% t interval across fold metrics",
+  "permutation_diagnostic": {
+    "label": "Permutation Sanity Diagnostic",
+    "full_size_permutation_not_run": true,
+    "reason": "Avoid five additional full 2.1M-row model fits; primary full-size C2ST is unchanged",
+    "source_rows_per_class": 100000,
+    "total_rows": 200000,
+    "label_shuffle_seed": 42,
+    "cv_protocol": "same 5-fold protocol on fixed balanced diagnostic subset"
+  },
+  "resources": {
+    "device": "CPU (XGBoost tree_method=hist; no GPU parameter used)",
+    "observed_max_rss_gib": 2.965892791748047,
+    "available_memory_at_start_note": "Checked before run; approximately 980 GiB available"
+  },
+  "versions": {
+    "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "forbidden_data_used": [
+    "Privacy Holdout",
+    "External Real Test"
+  ],
+  "other_evaluations_run": {
+    "tstr": false,
+    "dcr": false,
+    "anonymeter": false,
+    "additional_tabdiff_training": false,
+    "synthetic_regeneration": false,
+    "feature_drop": false
+  }
+}

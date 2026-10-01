@@ -1,0 +1,85 @@
+{
+  "synthetic_train_path": "data/synthetic/credit_fraud_10k/tabdiff_final_8000.csv",
+  "external_real_test_path": "data/processed/credit_card_fraud_10k/real_test.csv",
+  "output_dir": "results/utility/credit_fraud_10k/tstr",
+  "target": "is_fraud",
+  "numerical_columns": [
+    "amount",
+    "device_trust_score",
+    "velocity_last_24h",
+    "cardholder_age"
+  ],
+  "categorical_columns": [
+    "transaction_hour",
+    "merchant_category",
+    "foreign_transaction",
+    "location_mismatch"
+  ],
+  "synthetic_train_rows": 8000,
+  "external_real_test_rows": 1000,
+  "synthetic_train_target_counts": {
+    "0": 7887,
+    "1": 113
+  },
+  "external_real_test_target_counts": {
+    "0": 985,
+    "1": 15
+  },
+  "synthetic_train_fraud_proportion": 0.014125,
+  "external_real_test_fraud_proportion": 0.015,
+  "preprocessing_source": "scripts/train_real_baseline_10k.py",
+  "preprocessing": {
+    "numerical": "SimpleImputer(strategy='median')",
+    "categorical": "SimpleImputer(strategy='most_frequent') + OneHotEncoder(handle_unknown='ignore', sparse_output=False, dtype=float32)",
+    "fit_on": "Synthetic Train only",
+    "external_real_test_operation": "transform only"
+  },
+  "classifier": {
+    "class": "xgboost.XGBClassifier",
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 1,
+    "scale_pos_weight": 1.0,
+    "threshold": 0.5,
+    "device": "cpu"
+  },
+  "trtr_reference": {
+    "source": "previous completed TRTR baseline; not refit in this stage",
+    "metrics": {
+      "pr_auc": 0.995833,
+      "roc_auc": 0.999932,
+      "f1": 0.846154,
+      "precision": 1.0,
+      "recall": 0.733333,
+      "balanced_accuracy": 0.866667,
+      "accuracy": 0.996
+    },
+    "confusion_matrix": [
+      [
+        985,
+        0
+      ],
+      [
+        4,
+        11
+      ]
+    ]
+  },
+  "restrictions": {
+    "privacy_holdout_used": false,
+    "external_real_test_used_for": "final evaluation only",
+    "smote": false,
+    "oversampling": false,
+    "undersampling": false,
+    "threshold_tuning": false,
+    "hyperparameter_tuning": false,
+    "additional_synthetic_generation": false,
+    "additional_tabdiff_training": false
+  },
+  "elapsed_seconds": 0.7578716529533267
+}

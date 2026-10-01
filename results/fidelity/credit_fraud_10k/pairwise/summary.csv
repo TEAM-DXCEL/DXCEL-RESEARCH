@@ -1,0 +1,13 @@
+section,metric,value,real_value,synthetic_value,absolute_difference,pair_or_feature
+numerical_pearson,mean_absolute_difference,0.011256086296741588,,,,
+numerical_pearson,maximum_absolute_difference,0.019907754606688918,-0.0062417978018328895,-0.026149552408521806,0.019907754606688918,velocity_last_24h <-> cardholder_age
+numerical_spearman,mean_absolute_difference,0.009347297109625249,,,,
+numerical_spearman,maximum_absolute_difference,0.019330724843213777,0.007054317814669928,-0.012276407028543851,0.019330724843213777,amount <-> velocity_last_24h
+categorical_cramers_v,mean_absolute_difference,0.009713536956905041,,,,
+categorical_cramers_v,maximum_absolute_difference,0.031819789771564855,0.19162600070101624,0.15980621092945138,0.031819789771564855,location_mismatch <-> is_fraud
+target_numeric_point_biserial,strongest_real_association,0.14050315607089428,-0.14050315607089428,-0.12671945905002907,0.01378369702086521,device_trust_score
+target_numeric_point_biserial,strongest_synthetic_association,0.12671945905002907,-0.14050315607089428,-0.12671945905002907,0.01378369702086521,device_trust_score
+target_numeric_point_biserial,largest_association_difference,0.01378369702086521,-0.14050315607089428,-0.12671945905002907,0.01378369702086521,device_trust_score
+target_categorical_cramers_v,strongest_real_association,0.2176424565835332,0.2176424565835332,0.21692178896857886,0.0007206676149543456,transaction_hour
+target_categorical_cramers_v,strongest_synthetic_association,0.21692178896857886,0.2176424565835332,0.21692178896857886,0.0007206676149543456,transaction_hour
+target_categorical_cramers_v,largest_association_difference,0.031819789771564855,0.19162600070101624,0.15980621092945138,0.031819789771564855,location_mismatch

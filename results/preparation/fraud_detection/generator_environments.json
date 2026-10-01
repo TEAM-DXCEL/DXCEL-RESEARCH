@@ -1,0 +1,65 @@
+{
+  "recorded_at_utc": "2026-09-29T04:51:42.571290+00:00",
+  "environments": {
+    "tabpc": {
+      "python": "3.10.21",
+      "packages": {
+        "torch": "2.9.1",
+        "pandas": "2.3.3",
+        "numpy": "1.26.4",
+        "scipy": "1.15.3",
+        "scikit-learn": "1.7.2",
+        "xgboost": "3.2.0",
+        "sdmetrics": "0.24.0",
+        "anonymeter": null
+      }
+    },
+    "tabsyn": {
+      "python": "3.10.21",
+      "packages": {
+        "torch": "2.0.1",
+        "pandas": "2.3.3",
+        "numpy": "1.26.4",
+        "scipy": "1.15.3",
+        "scikit-learn": "1.7.2",
+        "xgboost": "3.2.0",
+        "sdmetrics": "0.11.1",
+        "anonymeter": null
+      }
+    },
+    "evaluation": {
+      "python": "3.10.19",
+      "packages": {
+        "torch": "2.0.1",
+        "pandas": "2.3.3",
+        "numpy": "1.26.4",
+        "scipy": "1.15.3",
+        "scikit-learn": "1.7.2",
+        "xgboost": "3.2.0",
+        "sdmetrics": "0.31.1",
+        "anonymeter": null
+      }
+    },
+    "anonymeter": {
+      "python": "3.10.21",
+      "packages": {
+        "torch": null,
+        "pandas": "2.3.3",
+        "numpy": "1.26.4",
+        "scipy": "1.15.3",
+        "scikit-learn": "1.7.2",
+        "xgboost": "3.2.0",
+        "sdmetrics": null,
+        "anonymeter": "1.1.0"
+      }
+    }
+  },
+  "official_source_sha256": {
+    "TabPC/train_scripts/pc_sota.py": "d7965d61bd93d0e8238d65aa3c48a3229a329da6d3c0063f67ba25a0c266a901",
+    "TabPC/src/models/probabilistic_circuit.py": "03fae5a18d5785b387cc20429843920c90b3c8d68e59e527b3e00cbc46f9a4d7",
+    "TabSyn/tabsyn/vae/main.py": "428a360364ab60cd084f31dadbcc2d52bde939edaa9d596539c451ce674692aa",
+    "TabSyn/tabsyn/main.py": "9cd1ccfe50c108296ed92e04c00d1e74a14a84589674431366dda596a303129d",
+    "TabSyn/tabsyn/sample.py": "51f2f4205b10d89d31b37909ce0020295bc87815675affd77da25febc718820e",
+    "TabSyn/process_dataset.py": "89d2e90537062814fda99153ab41419b522f6425b0a17edc3cdbce046359bb21"
+  }
+}

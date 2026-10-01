@@ -1,0 +1,4 @@
+dataset,rows,normal_count,fraud_count,normal_prevalence,fraud_prevalence,majority_class,majority_class_accuracy,majority_class_diagnostic
+ori_training,1050306,1044207,6099,0.9941931208619202,0.0058068791380797595,0,0.9941931208619202,always_is_fraud=0
+synthetic,1167007,1160255,6752,0.9942142592118128,0.005785740788187217,0,0.9942142592118128,always_is_fraud=0
+control_privacy_holdout,129668,128917,751,0.9942082857759817,0.005791714224018262,0,0.9942082857759817,always_is_fraud=0

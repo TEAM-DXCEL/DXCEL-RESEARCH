@@ -1,0 +1,114 @@
+{
+  "source_and_copy": {
+    "source_sha256": "a24bb523316585ba79830bc7cf7dc6f42f48e277e0318098f65e4a2a39232c9c",
+    "copied_sha256": "a24bb523316585ba79830bc7cf7dc6f42f48e277e0318098f65e4a2a39232c9c",
+    "checksum_match": true,
+    "source_rows": 1167007,
+    "copied_rows": 1167007,
+    "row_count_match": true,
+    "column_order_match": true
+  },
+  "input_sanity": {
+    "rows": 1167007,
+    "columns": 17,
+    "missing_total": 0,
+    "inf_total_numerical": 0,
+    "target_values": [
+      0,
+      1
+    ],
+    "invalid_target_values": []
+  },
+  "official_arrays": {
+    "all_nan_zero": true,
+    "all_inf_zero": true,
+    "expected_num_dimensions": 7,
+    "expected_cat_dimensions": 9,
+    "target_binary": true
+  },
+  "category_loss": {
+    "missing_category_count_by_column": {
+      "transaction_hour": 0,
+      "transaction_weekday": 0,
+      "transaction_month": 0,
+      "merchant": 0,
+      "category": 0,
+      "gender": 0,
+      "city": 0,
+      "state": 0,
+      "job": 0
+    },
+    "unexpected_category_loss": false
+  },
+  "official_info": {
+    "train_num": 1050306,
+    "val_num": 0,
+    "test_num": 116701,
+    "num_col_idx": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "cat_col_idx": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "target_col_idx": [
+      16
+    ],
+    "int_col_idx": [
+      3,
+      6
+    ],
+    "int_columns": [
+      "city_pop",
+      "age"
+    ],
+    "column_info_keys": [
+      "0",
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "categorizes",
+      "max",
+      "min",
+      "type"
+    ],
+    "column_info_has_per_column_category_sizes": false
+  },
+  "runtime": {
+    "start_utc": "2026-09-21T05:31:10Z",
+    "end_utc": "2026-09-21T05:31:24Z",
+    "exit_status": 0,
+    "runtime_seconds": 14.0
+  },
+  "privacy_boundaries": {
+    "privacy_holdout_read": false,
+    "external_real_test_read": false,
+    "tabdiff_training_or_sampling_run": false
+  }
+}

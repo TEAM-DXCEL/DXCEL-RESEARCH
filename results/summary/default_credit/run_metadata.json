@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-09-27T10:18:19.733820+00:00",
+  "models": [
+    "tabpc_main",
+    "tabsyn_main",
+    "tabdiff_main"
+  ],
+  "tabtreeformer": "withheld; no synthetic result",
+  "real_train_sha256": "fa228b52856016ea7723905875617153cbd14e91df222ca113565bbfba12eb6f",
+  "external_test_sha256": "1dcc5f95883e2282ac23eef4cfa4b3e148db6f1e80a14387b3541c6051c95315",
+  "control_rows": 2994,
+  "source_modified": false
+}

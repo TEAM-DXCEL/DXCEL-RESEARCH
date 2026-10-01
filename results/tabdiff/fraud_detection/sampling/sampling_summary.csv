@@ -1,0 +1,23 @@
+field,value
+requested_rows,1167007
+generated_rows,1167007
+generated_columns,17
+nan_total,0
+inf_total,0
+invalid_target_count,0
+target_unique_values,"[0, 1]"
+sampling_batch_size,10000
+output_file_size_bytes,167051207
+output_file_size_mib,159.31244564056396
+sampling_runtime_seconds,864.3810748551041
+csv_write_runtime_seconds,4.653033624403179
+total_wrapper_runtime_seconds,876.1836016206071
+gpu_peak_memory_allocated_mib,2399.1826171875
+gpu_peak_memory_reserved_mib,2922.0
+checkpoint_used,/home/youngseok3/Dxcel/TabDiff/tabdiff/ckpt/fraud_detection/fraud_detection_baseline/model_8000.pt
+checkpoint_role,final non-EMA model_8000.pt
+ema_checkpoint,/home/youngseok3/Dxcel/TabDiff/tabdiff/ckpt/fraud_detection/fraud_detection_baseline/ema_model_8000.pt
+ema_load_attempted,False
+ema_load_compatible_with_official_trainer_loader,False
+ema_issue,official Trainer expects top-level denoise_fn/num_schedule/cat_schedule; ema_model_8000.pt is a direct EMA state_dict without denoise_fn
+model_checkpoint_top_level_keys,"['cat_schedule', 'denoise_fn', 'num_schedule']"

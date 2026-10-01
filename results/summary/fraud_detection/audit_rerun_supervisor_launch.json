@@ -1,0 +1,10 @@
+{
+  "pid": 198450,
+  "command": [
+    "python3",
+    "-u",
+    "scripts/watch_fraud_audit_reruns.py"
+  ],
+  "log": "/home/youngseok3/Dxcel/logs/fraud_audit_rerun_supervisor.log",
+  "previous_waiting_pid": 197583
+}

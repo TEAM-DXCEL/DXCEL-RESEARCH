@@ -1,0 +1,20 @@
+{
+  "run_id": "20260926T080117Z",
+  "stage": "failed",
+  "started_at_utc": "2026-09-26T08:02:24.911841+00:00",
+  "updated_at_utc": "2026-09-26T08:02:29.503064+00:00",
+  "artifact_directory": "/home/youngseok3/Dxcel/TabPC/artifacts/default_credit_full/20260926T080117Z_pc_default",
+  "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+  "input_sha256": {
+    "official_train": "f2124c7e9d0162ebb893e7b96ecfcb24c5c712b66ba653d1abd586601ec3c48f",
+    "fixed_train": "fa228b52856016ea7723905875617153cbd14e91df222ca113565bbfba12eb6f",
+    "fixed_validation": "41fd2688ac1879b293eff3b6a2b469893828a74acefd2e5baa21b32f6dcec209"
+  },
+  "training_pool_rows": 27000,
+  "actual_training_rows": 24300,
+  "validation_rows": 2700,
+  "current_epoch": 0,
+  "error_type": "TypeError",
+  "error": "run.<locals>.run_full_experiment.<locals>.guarded_split() got an unexpected keyword argument 'train_size'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/youngseok3/Dxcel/TabPC/../scripts/run_tabpc_full_default.py\", line 476, in run\n    pc_sota.main(\n  File \"/home/youngseok3/Dxcel/TabPC/train_scripts/pc_sota.py\", line 122, in main\n    run_experiment(experiment=experiment, do_plots=DO_PLOTS, target_folder=target_folder)\n  File \"/home/youngseok3/Dxcel/TabPC/../scripts/run_tabpc_full_default.py\", line 346, in run_full_experiment\n    report = model.train(\n  File \"/home/youngseok3/Dxcel/TabPC/src/models/model.py\", line 134, in train\n    training_data, validation_data = self.get_preprocessed_data(\n  File \"/home/youngseok3/Dxcel/TabPC/src/models/model.py\", line 88, in get_preprocessed_data\n    split_torch_dataset(x_preprocessed, train_size=1 - validation_size)\nTypeError: run.<locals>.run_full_experiment.<locals>.guarded_split() got an unexpected keyword argument 'train_size'\n"
+}

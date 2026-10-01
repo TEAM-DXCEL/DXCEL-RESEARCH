@@ -1,0 +1,9 @@
+{
+  "started_at_utc": "2026-10-01T01:28:21.756522+00:00",
+  "stage": "waiting",
+  "models": {
+    "tabdiff_best_ema": {
+      "stage": "waiting_for_generation"
+    }
+  }
+}

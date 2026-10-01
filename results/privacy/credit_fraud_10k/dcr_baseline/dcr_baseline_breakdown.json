@@ -1,0 +1,44 @@
+{
+  "metric": "DCRBaselineProtection",
+  "api": "sdmetrics.single_table.DCRBaselineProtection.compute_breakdown",
+  "table_name": "credit_fraud_10k",
+  "num_rows_subsample": 1000,
+  "num_iterations": 20,
+  "seed": 42,
+  "official_average_result": {
+    "score": 0.2792963070506985,
+    "median_DCR_to_real_data": {
+      "synthetic_data": 0.06323070703169531,
+      "random_data_baseline": 0.22647921661607667
+    },
+    "synthetic_to_random_dcr_ratio_from_average_medians": 0.2791898876040481
+  },
+  "single_iteration_sanity_summary": {
+    "score": {
+      "mean": 0.28573536745795713,
+      "std": 0.009523129040479143,
+      "min": 0.2651456467697513,
+      "max": 0.2988340751053203
+    },
+    "synthetic_data_median": {
+      "mean": 0.06418472122199691,
+      "std": 0.0023530737625751283,
+      "min": 0.06097511011459465,
+      "max": 0.07007966300817389
+    },
+    "random_data_median": {
+      "mean": 0.22468692569823237,
+      "std": 0.006076309049151197,
+      "min": 0.21312196487424812,
+      "max": 0.23571293389425005
+    },
+    "synthetic_to_random_dcr_ratio": {
+      "mean": 0.28573536745795713,
+      "std": 0.009523129040479143,
+      "min": 0.2651456467697513,
+      "max": 0.2988340751053203
+    }
+  },
+  "ratio_note": "The official score is the average of per-iteration min(raw_ratio, 1). The reported synthetic_to_random_dcr_ratio is the uncapped ratio of the official average medians, so it can differ from the official score.",
+  "iteration_note": "The official multi-iteration API returns averages only. The iteration CSV contains a separate 20-call stability diagnostic, not values extracted from inside one official multi-iteration call."
+}

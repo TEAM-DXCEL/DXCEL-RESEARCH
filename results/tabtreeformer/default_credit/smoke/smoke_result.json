@@ -1,0 +1,61 @@
+{
+  "status": "COMPONENT_SMOKE_PASS",
+  "official_commit": "c080cf0",
+  "variant": "masked (tree 0.2-0.4, data 0.1-0.4); NOT TTF-NM",
+  "full_training_ready": false,
+  "why_not_full_training_ready": "Official HEAD import failure and official LightGBM categorical-index misalignment",
+  "external_test_read": false,
+  "train_rows": 24300,
+  "numeric_columns": [
+    "LIMIT_BAL",
+    "AGE",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "categorical_columns": [
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "default payment next month"
+  ],
+  "token_shape": [
+    24300,
+    38
+  ],
+  "leaf_shape": [
+    24300,
+    10
+  ],
+  "n_leaves": 8,
+  "transformer_parameters": 4995584,
+  "masked_tokens_in_batch": 221,
+  "one_step_loss": 7.037872791290283,
+  "checkpoint": "/home/youngseok3/Dxcel/results/tabtreeformer/default_credit/smoke/transformer_smoke",
+  "synthetic_path": "/home/youngseok3/Dxcel/results/tabtreeformer/default_credit/smoke/synthetic_smoke_100.csv",
+  "synthetic_shape": [
+    100,
+    24
+  ],
+  "target_counts": {
+    "0": 58,
+    "1": 42
+  },
+  "source_modified": false,
+  "elapsed_seconds": 8.130270776338875
+}

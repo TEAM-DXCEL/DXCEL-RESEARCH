@@ -1,0 +1,39 @@
+{
+  "runs": [
+    {
+      "combo_id": "D1",
+      "x": "LIMIT_BAL",
+      "z": "EDUCATION",
+      "dir": "/home/youngseok3/Dxcel/results/fidelity/default_credit/conditional_screening/D1_LIMIT_BAL__EDUCATION"
+    },
+    {
+      "combo_id": "D2",
+      "x": "LIMIT_BAL",
+      "z": "PAY_0",
+      "dir": "/home/youngseok3/Dxcel/results/fidelity/default_credit/conditional_screening/D2_LIMIT_BAL__PAY_0"
+    },
+    {
+      "combo_id": "D3",
+      "x": "PAY_AMT1",
+      "z": "PAY_0",
+      "dir": "/home/youngseok3/Dxcel/results/fidelity/default_credit/conditional_screening/D3_PAY_AMT1__PAY_0"
+    },
+    {
+      "combo_id": "D4",
+      "x": "BILL_AMT1",
+      "z": "PAY_0",
+      "dir": "/home/youngseok3/Dxcel/results/fidelity/default_credit/conditional_screening/D4_BILL_AMT1__PAY_0"
+    },
+    {
+      "combo_id": "D5",
+      "x": "AGE",
+      "z": "MARRIAGE",
+      "dir": "/home/youngseok3/Dxcel/results/fidelity/default_credit/conditional_screening/D5_AGE__MARRIAGE"
+    }
+  ],
+  "primary_definition": "group in (normal, fraud) and sample_status == ok",
+  "primary_summary": "median excess D (main); Real-n-weighted mean excess D; share of BH-significant subgroups",
+  "bh_primary_family": "primary subgroups of all combinations, separately for normal and fraud",
+  "fdr_level": 0.05,
+  "created_utc": "2026-09-26T14:12:02+00:00"
+}

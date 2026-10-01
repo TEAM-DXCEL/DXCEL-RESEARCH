@@ -1,0 +1,4 @@
+rank,table,column_name,metric,score,percentage
+1,credit_fraud_10k,transaction_hour,TVComplement,0.9720277777777778,97.20277777777778
+2,credit_fraud_10k,cardholder_age,KSComplement,0.9861111111111112,98.61111111111111
+3,credit_fraud_10k,velocity_last_24h,KSComplement,0.9887222222222222,98.87222222222222

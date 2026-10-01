@@ -1,0 +1,13 @@
+{
+  "state": "partial",
+  "W1": "complete",
+  "W1_noHC": "complete",
+  "W2": "unavailable_with_original_matched_n",
+  "synthetic_fraud_rows": 3758,
+  "requested_matched_n": 6099,
+  "reason": "W2 requires sampling 6,099 synthetic fraud rows without replacement; only 3,758 were generated. Both attempts failed after W1 was saved.",
+  "W1_value": 0.7343364655971527,
+  "W1_noHC_value": 0.959939643740654,
+  "source_sha256": "d97a23b513453c1223f51d10f0faad4f1ff91dd018fd31ddce89b1964b381830",
+  "created_at_utc": "2026-10-01T00:14:25.245541+00:00"
+}

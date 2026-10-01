@@ -1,0 +1,8 @@
+column,real_min,real_max,synthetic_below_real_min_count,synthetic_above_real_max_count,out_of_real_range_count,out_of_real_range_proportion
+amt,1.0,27390.12,0,0,0,0.0
+lat,20.0271,66.6933,0,0,0,0.0
+long,-165.6723,-67.9503,0,0,0,0.0
+city_pop,23.0,2906700.0,0,0,0,0.0
+merch_lat,19.027803,67.51027,0,0,0,0.0
+merch_long,-166.67014,-66.950905,0,0,0,0.0
+age,13.0,95.0,0,0,0,0.0

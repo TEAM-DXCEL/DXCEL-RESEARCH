@@ -1,0 +1,10 @@
+column,input_unique_count,actual_train_unique_count,internal_test_unique_count,categories_missing_from_actual_train,categories_missing_from_internal_test,official_column_info_category_count,official_metadata_sdtype
+transaction_hour,24,24,24,0,0,,categorical
+transaction_weekday,7,7,7,0,0,,categorical
+transaction_month,12,12,12,0,0,,categorical
+merchant,693,693,693,0,0,,categorical
+category,14,14,14,0,0,,categorical
+gender,2,2,2,0,0,,categorical
+city,894,894,875,0,19,,categorical
+state,51,51,50,0,1,,categorical
+job,494,494,489,0,5,,categorical

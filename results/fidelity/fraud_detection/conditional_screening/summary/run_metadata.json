@@ -1,0 +1,39 @@
+{
+  "runs": [
+    {
+      "combo_id": "S1",
+      "x": "amt",
+      "z": "category",
+      "dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/conditional_screening/S1_amt__category"
+    },
+    {
+      "combo_id": "S2",
+      "x": "amt",
+      "z": "transaction_hour",
+      "dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/conditional_screening/S2_amt__transaction_hour"
+    },
+    {
+      "combo_id": "S3",
+      "x": "amt",
+      "z": "gender",
+      "dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/conditional_screening/S3_amt__gender"
+    },
+    {
+      "combo_id": "S4",
+      "x": "age",
+      "z": "category",
+      "dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/conditional_screening/S4_age__category"
+    },
+    {
+      "combo_id": "S5",
+      "x": "city_pop",
+      "z": "category",
+      "dir": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/conditional_screening/S5_city_pop__category"
+    }
+  ],
+  "primary_definition": "group in (normal, fraud) and sample_status == ok",
+  "primary_summary": "median excess D (main); Real-n-weighted mean excess D; share of BH-significant subgroups",
+  "bh_primary_family": "primary subgroups of all combinations, separately for normal and fraud",
+  "fdr_level": 0.05,
+  "created_utc": "2026-09-25T15:45:13+00:00"
+}

@@ -1,0 +1,126 @@
+{
+  "created_at_utc": "2026-09-21T05:17:37.174211+00:00",
+  "started_at_utc": "2026-09-21T05:17:14.091631+00:00",
+  "script": "/home/youngseok3/Dxcel/scripts/train_real_baseline_fraud_detection.py",
+  "command": "scripts/train_real_baseline_fraud_detection.py --n-jobs 1",
+  "python_version": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+  "package_versions": {
+    "pandas": "2.3.3",
+    "numpy": "1.26.4",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "input_paths": {
+    "real_train": "data/processed/fraud_detection/real_train.csv",
+    "external_real_test": "data/processed/fraud_detection/real_test.csv",
+    "privacy_holdout": "not read or used"
+  },
+  "seed": 42,
+  "threshold": 0.5,
+  "model_parameters": {
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "device": "cpu",
+    "random_state": 42,
+    "n_jobs": 1,
+    "scale_pos_weight": 1.0
+  },
+  "preprocessing": {
+    "numerical_columns": [
+      "amt",
+      "lat",
+      "long",
+      "city_pop",
+      "merch_lat",
+      "merch_long",
+      "age"
+    ],
+    "categorical_columns": [
+      "transaction_hour",
+      "transaction_weekday",
+      "transaction_month",
+      "merchant",
+      "category",
+      "gender",
+      "city",
+      "state",
+      "job"
+    ],
+    "target_excluded_from_features": true,
+    "numerical_transform": "passthrough; no scaling or imputation",
+    "categorical_transform": "OneHotEncoder(handle_unknown=ignore, sparse_output=True)",
+    "preprocessing_fit_dataset": "real_train only",
+    "test_operation": "transform only",
+    "encoded_train_shape": [
+      1167007,
+      2198
+    ],
+    "encoded_test_shape": [
+      555719,
+      2198
+    ],
+    "encoded_feature_count": 2198,
+    "encoded_train_sparse": true,
+    "encoded_test_sparse": true,
+    "unseen_test_category_counts": {
+      "transaction_hour": 0,
+      "transaction_weekday": 0,
+      "transaction_month": 0,
+      "merchant": 0,
+      "category": 0,
+      "gender": 0,
+      "city": 12,
+      "state": 0,
+      "job": 3
+    },
+    "preprocessing_seconds": 1.3528817677870393
+  },
+  "timing_seconds": {
+    "preprocessing": 1.3528817677870393,
+    "model_fit": 16.37579399626702,
+    "evaluation": 1.8453598357737064,
+    "total": 23.082553778775036
+  },
+  "not_performed": [
+    "privacy holdout use",
+    "TabDiff preprocessing/training",
+    "synthetic generation",
+    "Fidelity, TSTR, DCR, Anonymeter",
+    "hyperparameter tuning",
+    "threshold tuning",
+    "SMOTE/oversampling/undersampling",
+    "weighted XGBoost comparison"
+  ],
+  "train_summary": {
+    "rows": 1167007,
+    "normal_count": 1160252,
+    "fraud_count": 6755,
+    "fraud_ratio": 0.005788311466854955
+  },
+  "test_summary": {
+    "rows": 555719,
+    "normal_count": 553574,
+    "fraud_count": 2145,
+    "fraud_ratio": 0.0038598644278853163
+  },
+  "metrics": {
+    "PR-AUC (Average Precision)": 0.8015965535098346,
+    "ROC-AUC": 0.9934202507910811,
+    "F1": 0.7426915986304977,
+    "Precision": 0.8535108958837773,
+    "Recall": 0.6573426573426573,
+    "Balanced Accuracy": 0.828452749041505,
+    "Accuracy": 0.9982419172279515,
+    "true_negative": 553332,
+    "false_positive": 242,
+    "false_negative": 735,
+    "true_positive": 1410
+  }
+}

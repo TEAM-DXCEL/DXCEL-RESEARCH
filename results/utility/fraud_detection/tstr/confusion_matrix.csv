@@ -1,0 +1,5 @@
+actual,predicted,count
+normal,normal,553471
+normal,fraud,103
+fraud,normal,890
+fraud,fraud,1255

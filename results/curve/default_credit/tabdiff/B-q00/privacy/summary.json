@@ -1,0 +1,84 @@
+{
+  "protocol": "EVALUATION_PROTOCOL.md Privacy: Exact Match + DCR Overfitting + nearest-synthetic-record MIA",
+  "exact_match": {
+    "component": "Exact Match",
+    "real_reference": "/home/youngseok3/Dxcel/data/processed/default_credit/train.csv",
+    "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/default_credit/curve/B-q00.csv",
+    "real_train_rows": 24300,
+    "synthetic_rows": 24300,
+    "synthetic_duplicate_excess_rows": 9,
+    "synthetic_rows_in_duplicate_groups": 18,
+    "synthetic_duplicate_excess_rate": 0.00037037037037037035,
+    "synthetic_rows_exactly_matching_real_train": 27,
+    "unique_exact_matching_patterns": 25,
+    "exact_match_rate": 0.0011111111111111111,
+    "exact_match_percent": 0.1111111111111111,
+    "status": "complete",
+    "interpretation_limit": "Exact Match alone cannot establish or rule out memorization; DCR/MIA require an unexposed non-member reference.",
+    "unread_inputs": [
+      "Validation",
+      "External Real Test",
+      "Privacy Holdout"
+    ]
+  },
+  "dcr": {
+    "metric": "SDMetrics DCROverfittingProtection",
+    "score": 0.9934999999999998,
+    "closer_to_training": 0.4407,
+    "closer_to_holdout": 0.5592999999999999,
+    "num_rows_subsample": 1000,
+    "num_iterations": 20,
+    "seed": 42,
+    "control_role": "External Real Test reused as non-dedicated privacy control, after exact exposed-value exclusion",
+    "seconds": 119.94942553713918
+  },
+  "mia": {
+    "attack": "nearest-synthetic-record mixed-type DCR; higher score means closer to synthetic",
+    "primary_metric": "ROC-AUC",
+    "roc_auc": 0.5275681065984117,
+    "bootstrap_95pct_ci": [
+      0.5131695979355727,
+      0.541557149870884
+    ],
+    "bootstrap_replicates": 1000,
+    "member_rows": 2994,
+    "nonmember_rows": 2994,
+    "synthetic_reference_rows": 24300,
+    "member_target_counts": {
+      "0": 2331,
+      "1": 663
+    },
+    "nonmember_target_counts": {
+      "0": 2331,
+      "1": 663
+    },
+    "member_dcr_median": 0.006228852597122183,
+    "nonmember_dcr_median": 0.00680816888132265,
+    "member_dcr_mean": 0.0132609590730602,
+    "nonmember_dcr_mean": 0.015519867212636429,
+    "distance_formula": "SDMetrics mean per-column clipped numerical range-normalized distance plus categorical mismatch, minimum over synthetic rows",
+    "distance_uses_target_column": true,
+    "custom_distance_max_abs_error_against_official_small_case": 5.551115123125783e-17,
+    "member_sampling": "seed 42, target-stratified without replacement to match control class counts",
+    "threshold_tuning": false,
+    "seconds": 9.321629130281508
+  },
+  "control_rows_original": 3000,
+  "control_rows_after_exclusion": 2994,
+  "excluded_control_exact_seen_value_rows": 6,
+  "excluded_control_target_counts": {
+    "0": 5,
+    "1": 1
+  },
+  "control_reuse_disclosure": "External Real Test was already used for Utility final evaluation; not a dedicated Privacy Holdout",
+  "generator_exposure_caveat": "Official TabDiff optimizer uses Train 24300; fixed Validation 2700 is its internal test for diagnostics, not External Real Test. Re-sampled from a saved checkpoint for EXP-016.",
+  "privacy_guarantee": "Neither DCR nor this MIA provides differential privacy or a formal privacy guarantee.",
+  "input_sha256": {
+    "train": "fa228b52856016ea7723905875617153cbd14e91df222ca113565bbfba12eb6f",
+    "validation": "41fd2688ac1879b293eff3b6a2b469893828a74acefd2e5baa21b32f6dcec209",
+    "test": "1dcc5f95883e2282ac23eef4cfa4b3e148db6f1e80a14387b3541c6051c95315",
+    "synthetic": "647c545fca1055d67ba5f82be94eb297243f0c6b35e2f326b93a156db6217f63"
+  },
+  "sdmetrics_version": "0.31.1",
+  "seed": 42
+}

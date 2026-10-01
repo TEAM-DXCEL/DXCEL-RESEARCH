@@ -1,0 +1,39 @@
+{
+  "metric": "DCROverfittingProtection",
+  "api": "sdmetrics.single_table.DCROverfittingProtection.compute_breakdown",
+  "table_name": "fraud_detection",
+  "sdmetrics_version": "0.31.1",
+  "compute_breakdown_signature": "(real_training_data, synthetic_data, real_validation_data, metadata, table_name, num_rows_subsample=None, num_iterations=1)",
+  "num_rows_subsample": 1000,
+  "num_iterations": 20,
+  "seed": 42,
+  "official_average_result": {
+    "score": 0.9696,
+    "synthetic_data_percentages": {
+      "closer_to_training": 0.49355000000000004,
+      "closer_to_holdout": 0.50645
+    }
+  },
+  "stability_summary": {
+    "score": {
+      "mean": 0.9744999999999999,
+      "std": 0.04363906989215779,
+      "min": 0.8380000000000001,
+      "max": 1.0
+    },
+    "closer_to_training": {
+      "mean": 0.49105,
+      "std": 0.04424153204732784,
+      "min": 0.401,
+      "max": 0.581
+    },
+    "closer_to_holdout": {
+      "mean": 0.50895,
+      "std": 0.04424153204732784,
+      "min": 0.41900000000000004,
+      "max": 0.599
+    }
+  },
+  "official_api_returns_iteration_values": false,
+  "note": "The official multi-iteration call returns averages only. Stability values come from 20 separate official calls with num_iterations=1."
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
+<style>text{font-family:Arial,sans-serif;font-size:12px}.title{font-size:17px;font-weight:600}.real{fill:#4C78A8}.synthetic{fill:#F58518}.grid{stroke:#dddddd;stroke-width:1}.axis{stroke:#444;stroke-width:1}</style>
+<text x="20" y="28" class="title">Numerical feature association with is_fraud</text>
+<line x1="705.0" y1="60" x2="705.0" y2="430" class="axis"/>
+<line x1="250.00" y1="60" x2="250.00" y2="430" class="grid"/>
+<text x="232.00" y="455">-0.222</text>
+<line x1="477.50" y1="60" x2="477.50" y2="430" class="grid"/>
+<text x="459.50" y="455">-0.111</text>
+<line x1="705.00" y1="60" x2="705.00" y2="430" class="grid"/>
+<text x="687.00" y="455">0</text>
+<line x1="932.50" y1="60" x2="932.50" y2="430" class="grid"/>
+<text x="914.50" y="455">0.111</text>
+<line x1="1160.00" y1="60" x2="1160.00" y2="430" class="grid"/>
+<text x="1142.00" y="455">0.222</text>
+<text x="242" y="90.43" text-anchor="end">amt</text>
+<rect x="705.00" y="71.21" width="455.00" height="13.21" class="real"/>
+<rect x="705.00" y="88.43" width="441.23" height="13.21" class="synthetic"/>
+<text x="242" y="143.29" text-anchor="end">lat</text>
+<rect x="705.00" y="124.07" width="3.55" height="13.21" class="real"/>
+<rect x="705.00" y="141.29" width="2.12" height="13.21" class="synthetic"/>
+<text x="242" y="196.14" text-anchor="end">long</text>
+<rect x="705.00" y="176.93" width="4.42" height="13.21" class="real"/>
+<rect x="705.00" y="194.14" width="0.91" height="13.21" class="synthetic"/>
+<text x="242" y="249.00" text-anchor="end">city_pop</text>
+<rect x="705.00" y="229.79" width="5.43" height="13.21" class="real"/>
+<rect x="704.97" y="247.00" width="0.03" height="13.21" class="synthetic"/>
+<text x="242" y="301.86" text-anchor="end">merch_lat</text>
+<rect x="705.00" y="282.64" width="3.25" height="13.21" class="real"/>
+<rect x="705.00" y="299.86" width="2.57" height="13.21" class="synthetic"/>
+<text x="242" y="354.71" text-anchor="end">merch_long</text>
+<rect x="705.00" y="335.50" width="4.42" height="13.21" class="real"/>
+<rect x="705.00" y="352.71" width="0.79" height="13.21" class="synthetic"/>
+<text x="242" y="407.57" text-anchor="end">age</text>
+<rect x="705.00" y="388.36" width="24.70" height="13.21" class="real"/>
+<rect x="705.00" y="405.57" width="8.30" height="13.21" class="synthetic"/>
+<rect x="980" y="40" width="13" height="13" class="real"/><text x="1000" y="52">Real</text>
+<rect x="1060" y="40" width="13" height="13" class="synthetic"/><text x="1080" y="52">Synthetic</text>
+</svg>

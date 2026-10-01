@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="746" height="711" viewBox="0 0 746 711">
+<style>text{font-family:Arial,sans-serif;font-size:11px}.title{font-size:16px;font-weight:600}.cell{stroke:#ffffff;stroke-width:1}</style>
+<text x="20" y="28" class="title">Synthetic Spearman correlation</text>
+<text x="209.00" y="110" text-anchor="middle" transform="rotate(-45 209.00,110)">amt</text>
+<text x="287.00" y="110" text-anchor="middle" transform="rotate(-45 287.00,110)">lat</text>
+<text x="365.00" y="110" text-anchor="middle" transform="rotate(-45 365.00,110)">long</text>
+<text x="443.00" y="110" text-anchor="middle" transform="rotate(-45 443.00,110)">city_pop</text>
+<text x="521.00" y="110" text-anchor="middle" transform="rotate(-45 521.00,110)">merch_lat</text>
+<text x="599.00" y="110" text-anchor="middle" transform="rotate(-45 599.00,110)">merch_long</text>
+<text x="677.00" y="110" text-anchor="middle" transform="rotate(-45 677.00,110)">age</text>
+<text x="162" y="163.00" text-anchor="end">amt</text>
+<rect x="170" y="120" width="78" height="78" fill="#ff0000" class="cell"/>
+<text x="209.0" y="163.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="248" y="120" width="78" height="78" fill="#fffcfc" class="cell"/>
+<text x="287.0" y="163.0" text-anchor="middle" fill="#222222">0.010</text>
+<rect x="326" y="120" width="78" height="78" fill="#fefeff" class="cell"/>
+<text x="365.0" y="163.0" text-anchor="middle" fill="#222222">-0.001</text>
+<rect x="404" y="120" width="78" height="78" fill="#fdfdff" class="cell"/>
+<text x="443.0" y="163.0" text-anchor="middle" fill="#222222">-0.006</text>
+<rect x="482" y="120" width="78" height="78" fill="#fffcfc" class="cell"/>
+<text x="521.0" y="163.0" text-anchor="middle" fill="#222222">0.010</text>
+<rect x="560" y="120" width="78" height="78" fill="#fefeff" class="cell"/>
+<text x="599.0" y="163.0" text-anchor="middle" fill="#222222">-0.001</text>
+<rect x="638" y="120" width="78" height="78" fill="#fdfdff" class="cell"/>
+<text x="677.0" y="163.0" text-anchor="middle" fill="#222222">-0.005</text>
+<text x="162" y="241.00" text-anchor="end">lat</text>
+<rect x="170" y="198" width="78" height="78" fill="#fffcfc" class="cell"/>
+<text x="209.0" y="241.0" text-anchor="middle" fill="#222222">0.010</text>
+<rect x="248" y="198" width="78" height="78" fill="#ff0000" class="cell"/>
+<text x="287.0" y="241.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="326" y="198" width="78" height="78" fill="#ffe3e3" class="cell"/>
+<text x="365.0" y="241.0" text-anchor="middle" fill="#222222">0.108</text>
+<rect x="404" y="198" width="78" height="78" fill="#bbbbff" class="cell"/>
+<text x="443.0" y="241.0" text-anchor="middle" fill="#222222">-0.265</text>
+<rect x="482" y="198" width="78" height="78" fill="#ff0909" class="cell"/>
+<text x="521.0" y="241.0" text-anchor="middle" fill="#ffffff">0.962</text>
+<rect x="560" y="198" width="78" height="78" fill="#ffe3e3" class="cell"/>
+<text x="599.0" y="241.0" text-anchor="middle" fill="#222222">0.106</text>
+<rect x="638" y="198" width="78" height="78" fill="#fff3f3" class="cell"/>
+<text x="677.0" y="241.0" text-anchor="middle" fill="#222222">0.044</text>
+<text x="162" y="319.00" text-anchor="end">long</text>
+<rect x="170" y="276" width="78" height="78" fill="#fefeff" class="cell"/>
+<text x="209.0" y="319.0" text-anchor="middle" fill="#222222">-0.001</text>
+<rect x="248" y="276" width="78" height="78" fill="#ffe3e3" class="cell"/>
+<text x="287.0" y="319.0" text-anchor="middle" fill="#222222">0.108</text>
+<rect x="326" y="276" width="78" height="78" fill="#ff0000" class="cell"/>
+<text x="365.0" y="319.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="404" y="276" width="78" height="78" fill="#ffebeb" class="cell"/>
+<text x="443.0" y="319.0" text-anchor="middle" fill="#222222">0.075</text>
+<rect x="482" y="276" width="78" height="78" fill="#ffe3e3" class="cell"/>
+<text x="521.0" y="319.0" text-anchor="middle" fill="#222222">0.107</text>
+<rect x="560" y="276" width="78" height="78" fill="#ff0202" class="cell"/>
+<text x="599.0" y="319.0" text-anchor="middle" fill="#ffffff">0.989</text>
+<rect x="638" y="276" width="78" height="78" fill="#f9f9ff" class="cell"/>
+<text x="677.0" y="319.0" text-anchor="middle" fill="#222222">-0.020</text>
+<text x="162" y="397.00" text-anchor="end">city_pop</text>
+<rect x="170" y="354" width="78" height="78" fill="#fdfdff" class="cell"/>
+<text x="209.0" y="397.0" text-anchor="middle" fill="#222222">-0.006</text>
+<rect x="248" y="354" width="78" height="78" fill="#bbbbff" class="cell"/>
+<text x="287.0" y="397.0" text-anchor="middle" fill="#222222">-0.265</text>
+<rect x="326" y="354" width="78" height="78" fill="#ffebeb" class="cell"/>
+<text x="365.0" y="397.0" text-anchor="middle" fill="#222222">0.075</text>
+<rect x="404" y="354" width="78" height="78" fill="#ff0000" class="cell"/>
+<text x="443.0" y="397.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="482" y="354" width="78" height="78" fill="#bbbbff" class="cell"/>
+<text x="521.0" y="397.0" text-anchor="middle" fill="#222222">-0.263</text>
+<rect x="560" y="354" width="78" height="78" fill="#ffebeb" class="cell"/>
+<text x="599.0" y="397.0" text-anchor="middle" fill="#222222">0.076</text>
+<rect x="638" y="354" width="78" height="78" fill="#eaeaff" class="cell"/>
+<text x="677.0" y="397.0" text-anchor="middle" fill="#222222">-0.080</text>
+<text x="162" y="475.00" text-anchor="end">merch_lat</text>
+<rect x="170" y="432" width="78" height="78" fill="#fffcfc" class="cell"/>
+<text x="209.0" y="475.0" text-anchor="middle" fill="#222222">0.010</text>
+<rect x="248" y="432" width="78" height="78" fill="#ff0909" class="cell"/>
+<text x="287.0" y="475.0" text-anchor="middle" fill="#ffffff">0.962</text>
+<rect x="326" y="432" width="78" height="78" fill="#ffe3e3" class="cell"/>
+<text x="365.0" y="475.0" text-anchor="middle" fill="#222222">0.107</text>
+<rect x="404" y="432" width="78" height="78" fill="#bbbbff" class="cell"/>
+<text x="443.0" y="475.0" text-anchor="middle" fill="#222222">-0.263</text>
+<rect x="482" y="432" width="78" height="78" fill="#ff0000" class="cell"/>
+<text x="521.0" y="475.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="560" y="432" width="78" height="78" fill="#ffe4e4" class="cell"/>
+<text x="599.0" y="475.0" text-anchor="middle" fill="#222222">0.106</text>
+<rect x="638" y="432" width="78" height="78" fill="#fff3f3" class="cell"/>
+<text x="677.0" y="475.0" text-anchor="middle" fill="#222222">0.044</text>
+<text x="162" y="553.00" text-anchor="end">merch_long</text>
+<rect x="170" y="510" width="78" height="78" fill="#fefeff" class="cell"/>
+<text x="209.0" y="553.0" text-anchor="middle" fill="#222222">-0.001</text>
+<rect x="248" y="510" width="78" height="78" fill="#ffe3e3" class="cell"/>
+<text x="287.0" y="553.0" text-anchor="middle" fill="#222222">0.106</text>
+<rect x="326" y="510" width="78" height="78" fill="#ff0202" class="cell"/>
+<text x="365.0" y="553.0" text-anchor="middle" fill="#ffffff">0.989</text>
+<rect x="404" y="510" width="78" height="78" fill="#ffebeb" class="cell"/>
+<text x="443.0" y="553.0" text-anchor="middle" fill="#222222">0.076</text>
+<rect x="482" y="510" width="78" height="78" fill="#ffe4e4" class="cell"/>
+<text x="521.0" y="553.0" text-anchor="middle" fill="#222222">0.106</text>
+<rect x="560" y="510" width="78" height="78" fill="#ff0000" class="cell"/>
+<text x="599.0" y="553.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<rect x="638" y="510" width="78" height="78" fill="#f9f9ff" class="cell"/>
+<text x="677.0" y="553.0" text-anchor="middle" fill="#222222">-0.021</text>
+<text x="162" y="631.00" text-anchor="end">age</text>
+<rect x="170" y="588" width="78" height="78" fill="#fdfdff" class="cell"/>
+<text x="209.0" y="631.0" text-anchor="middle" fill="#222222">-0.005</text>
+<rect x="248" y="588" width="78" height="78" fill="#fff3f3" class="cell"/>
+<text x="287.0" y="631.0" text-anchor="middle" fill="#222222">0.044</text>
+<rect x="326" y="588" width="78" height="78" fill="#f9f9ff" class="cell"/>
+<text x="365.0" y="631.0" text-anchor="middle" fill="#222222">-0.020</text>
+<rect x="404" y="588" width="78" height="78" fill="#eaeaff" class="cell"/>
+<text x="443.0" y="631.0" text-anchor="middle" fill="#222222">-0.080</text>
+<rect x="482" y="588" width="78" height="78" fill="#fff3f3" class="cell"/>
+<text x="521.0" y="631.0" text-anchor="middle" fill="#222222">0.044</text>
+<rect x="560" y="588" width="78" height="78" fill="#f9f9ff" class="cell"/>
+<text x="599.0" y="631.0" text-anchor="middle" fill="#222222">-0.021</text>
+<rect x="638" y="588" width="78" height="78" fill="#ff0000" class="cell"/>
+<text x="677.0" y="631.0" text-anchor="middle" fill="#ffffff">1.000</text>
+<text x="170" y="699">Scale: -1 to 1</text>
+</svg>

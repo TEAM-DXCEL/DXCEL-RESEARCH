@@ -1,0 +1,8 @@
+column,min,max,mean,nan_count,inf_count,physical_invalid_count,physical_rule
+amt,1.0000036,26452.658,76.35568905115775,0,0,0,none
+lat,20.0271,66.65758,38.49027972545923,0,0,0,"lat outside [-90, 90]"
+long,-165.6723,-67.9503,-90.0351184249135,0,0,0,"long outside [-180, 180]"
+city_pop,23.0,2906700.0,77039.6100760087,0,0,0,city_pop < 0
+merch_lat,19.028534,67.1688,38.48858224049384,0,0,0,"merch_lat outside [-90, 90]"
+merch_long,-166.667,-66.95229,-90.03323220373997,0,0,0,"merch_long outside [-180, 180]"
+age,13.0,95.0,45.35357861407601,0,0,0,age < 0

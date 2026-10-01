@@ -1,0 +1,33 @@
+{
+  "recorded_at_utc": "2026-09-29T04:45:29.338773+00:00",
+  "model": "TabSyn",
+  "run_status_path": "results/tabsyn/fraud_detection/full/status.json",
+  "seed": 42,
+  "gpu_physical": 1,
+  "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+  "train_rows": 1050306,
+  "validation_rows": 116701,
+  "sample_rows": 1167007,
+  "input_sha256": {
+    "train.csv": "32479f10ef93ac5ba8fd044d2584bc39ef39d1979e561f8f4613ca3429a0bab9",
+    "test.csv": "bcb0d5b3387f031d8700637f017d31c1c6363175dcd009182e3bff4793326842"
+  },
+  "runtime": {
+    "python": "3.10.21",
+    "packages": {
+      "torch": "2.0.1",
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.7.2"
+    }
+  },
+  "source_sha256": {
+    "scripts/run_tabsyn_fraud_full.py": "4db14f802b077e8e9fd9f4b0d9189797126c0516d03b7be70fd6d8e357aa6d8f",
+    "scripts/seeded_official_main.py": "b00f7c84872434230a14ea750b638f999f8825c99892f277b03027cc1f8e3592",
+    "scripts/sample_tabsyn_fraud.py": "4d5afd0edfb8f598ec4c2e9b8f16e681a6a29a57c7d8b88badede87fc74d6195",
+    "TabSyn/tabsyn/vae/main.py": "428a360364ab60cd084f31dadbcc2d52bde939edaa9d596539c451ce674692aa",
+    "TabSyn/tabsyn/main.py": "9cd1ccfe50c108296ed92e04c00d1e74a14a84589674431366dda596a303129d",
+    "TabSyn/tabsyn/sample.py": "51f2f4205b10d89d31b37909ce0020295bc87815675affd77da25febc718820e"
+  },
+  "note": "TabSyn sampling wrapper was updated during VAE training; the VAE subprocess had already loaded its code."
+}

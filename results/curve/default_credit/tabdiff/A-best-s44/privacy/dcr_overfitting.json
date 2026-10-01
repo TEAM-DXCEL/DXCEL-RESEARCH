@@ -1,0 +1,11 @@
+{
+  "metric": "SDMetrics DCROverfittingProtection",
+  "score": 0.9985000000000002,
+  "closer_to_training": 0.4425,
+  "closer_to_holdout": 0.5575,
+  "num_rows_subsample": 1000,
+  "num_iterations": 20,
+  "seed": 42,
+  "control_role": "External Real Test reused as non-dedicated privacy control, after exact exposed-value exclusion",
+  "seconds": 97.32690673787147
+}

@@ -1,0 +1,64 @@
+{
+  "dataset": "default_credit_tabsyn",
+  "fixed_train_unchanged": true,
+  "fixed_validation_unchanged": true,
+  "external_test_read": false,
+  "official_internal_test_role": "existing validation, not external test",
+  "train_shape": [
+    24300,
+    24
+  ],
+  "validation_shape": [
+    2700,
+    24
+  ],
+  "num_shape": [
+    24300,
+    14
+  ],
+  "cat_shape": [
+    24300,
+    9
+  ],
+  "target_shape": [
+    24300,
+    1
+  ],
+  "num_dtype": "float32",
+  "train_target_counts": {
+    "0": 18925,
+    "1": 5375
+  },
+  "validation_target_counts": {
+    "0": 2103,
+    "1": 597
+  },
+  "numeric_columns": [
+    "LIMIT_BAL",
+    "AGE",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "categorical_columns": [
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6"
+  ],
+  "target_column": "default payment next month"
+}

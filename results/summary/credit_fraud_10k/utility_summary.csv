@@ -1,0 +1,12 @@
+Dimension,Analysis,Metric,Result,Interpretation
+Utility,TRTR → TSTR,PR-AUC (main),0.995833 → 0.781041,Absolute difference (TSTR - TRTR): -0.214792.
+Utility,TRTR → TSTR,roc_auc,0.999932 → 0.987073,Absolute difference (TSTR - TRTR): -0.012859.
+Utility,TRTR → TSTR,f1,0.846154 → 0.666667,Absolute difference (TSTR - TRTR): -0.179487.
+Utility,TRTR → TSTR,precision,1.000000 → 0.888889,Absolute difference (TSTR - TRTR): -0.111111.
+Utility,TRTR → TSTR,recall,0.733333 → 0.533333,Absolute difference (TSTR - TRTR): -0.200000.
+Utility,TRTR → TSTR,balanced_accuracy,0.866667 → 0.766159,Absolute difference (TSTR - TRTR): -0.100508.
+Utility,TRTR → TSTR,accuracy,0.996000 → 0.992000,Absolute difference (TSTR - TRTR): -0.004000.
+Utility,TRTR → TSTR,PR-AUC Retention,0.784310 (78.43%),TSTR / TRTR; absolute difference magnitude 0.214792.
+Utility,TRTR → TSTR,F1 Retention,0.787879 (78.79%),TSTR / TRTR; absolute difference magnitude 0.179487.
+Utility,TRTR → TSTR,Recall Absolute Drop,0.200000,The saved TSTR recall is lower by this absolute amount; External Real Test has 15 fraud rows.
+Utility,TRTR → TSTR,False Negative Change,4 → 7 (+3),Confusion matrices from the completed threshold=0.5 evaluations.

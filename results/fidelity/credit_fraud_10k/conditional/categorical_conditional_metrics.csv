@@ -1,0 +1,9 @@
+group,is_fraud,real_rows,synthetic_rows,feature,real_unique_count,synthetic_unique_count,new_category_count,new_categories,js_divergence,max_category_proportion_abs_difference,largest_difference_category
+normal,0,7092,7887,transaction_hour,24,24,0,,0.0009323328166213424,0.006460973604103824,4
+normal,0,7092,7887,merchant_category,5,5,0,,1.4357390026806807e-05,0.0032276978308454773,Clothing
+normal,0,7092,7887,foreign_transaction,2,2,0,,9.573878510098707e-07,0.000665437803045954,0
+normal,0,7092,7887,location_mismatch,2,2,0,,1.668635348087817e-06,0.0008163640525640226,0
+fraud,1,108,113,transaction_hour,19,16,3,5|12|22,0.05998723722555557,0.04318256309406751,3
+fraud,1,108,113,merchant_category,5,5,0,,0.008735083900860873,0.08267781055391676,Food
+fraud,1,108,113,foreign_transaction,2,2,0,,0.0007106912122241059,0.031383153064569014,0
+fraud,1,108,113,location_mismatch,2,2,0,,0.003262057880197537,0.06719108489019993,0

@@ -1,0 +1,144 @@
+{
+  "trtr": {
+    "experiment": "TRTR",
+    "train_rows": 24300,
+    "test_rows": 3000,
+    "train_class_0": 18925,
+    "train_class_1": 5375,
+    "test_class_0": 2336,
+    "test_class_1": 664,
+    "pr_auc": 0.5617795579961337,
+    "roc_auc": 0.7862390271703252,
+    "f1": 0.4721115537848606,
+    "precision": 0.6970588235294117,
+    "recall": 0.3569277108433735,
+    "balanced_accuracy": 0.6564176225449745,
+    "accuracy": 0.8233333333333334,
+    "confusion_matrix": [
+      [
+        2233,
+        103
+      ],
+      [
+        427,
+        237
+      ]
+    ],
+    "fit_seconds": 0.776108861900866
+  },
+  "tstr": {
+    "experiment": "TSTR",
+    "train_rows": 24300,
+    "test_rows": 3000,
+    "train_class_0": 19272,
+    "train_class_1": 5028,
+    "test_class_0": 2336,
+    "test_class_1": 664,
+    "pr_auc": 0.5463336942283573,
+    "roc_auc": 0.7788671810529791,
+    "f1": 0.4495967741935484,
+    "precision": 0.6798780487804879,
+    "recall": 0.3358433734939759,
+    "balanced_accuracy": 0.6454473716784948,
+    "accuracy": 0.818,
+    "confusion_matrix": [
+      [
+        2231,
+        105
+      ],
+      [
+        441,
+        223
+      ]
+    ],
+    "fit_seconds": 0.7901678448542953
+  },
+  "comparison": [
+    {
+      "metric": "pr_auc",
+      "trtr": 0.5617795579961337,
+      "tstr": 0.5463336942283573,
+      "tstr_minus_trtr": -0.015445863767776347,
+      "retention_percent": 97.25054720344905
+    },
+    {
+      "metric": "roc_auc",
+      "trtr": 0.7862390271703252,
+      "tstr": 0.7788671810529791,
+      "tstr_minus_trtr": -0.0073718461173460925,
+      "retention_percent": 99.0623912242213
+    },
+    {
+      "metric": "f1",
+      "trtr": 0.4721115537848606,
+      "tstr": 0.4495967741935484,
+      "tstr_minus_trtr": -0.022514779591312206,
+      "retention_percent": 95.23104668572206
+    },
+    {
+      "metric": "precision",
+      "trtr": 0.6970588235294117,
+      "tstr": 0.6798780487804879,
+      "tstr_minus_trtr": -0.017180774748923877,
+      "retention_percent": 97.5352475043738
+    },
+    {
+      "metric": "recall",
+      "trtr": 0.3569277108433735,
+      "tstr": 0.3358433734939759,
+      "tstr_minus_trtr": -0.021084337349397575,
+      "retention_percent": 94.09282700421942
+    },
+    {
+      "metric": "balanced_accuracy",
+      "trtr": 0.6564176225449745,
+      "tstr": 0.6454473716784948,
+      "tstr_minus_trtr": -0.010970250866479736,
+      "retention_percent": 98.32876959884969
+    },
+    {
+      "metric": "accuracy",
+      "trtr": 0.8233333333333334,
+      "tstr": 0.818,
+      "tstr_minus_trtr": -0.005333333333333412,
+      "retention_percent": 99.35222672064776
+    }
+  ],
+  "threshold": 0.5,
+  "settings": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 1,
+    "eval_metric": "logloss",
+    "objective": "binary:logistic",
+    "scale_pos_weight": 1.0
+  },
+  "preprocessing": "numerical passthrough; categorical OneHotEncoder(handle_unknown='ignore'); fit on each training set only",
+  "test_usage": "final evaluation only; no hyperparameter or threshold tuning",
+  "input_files": {
+    "real_train": "/home/youngseok3/Dxcel/data/processed/default_credit/train.csv",
+    "synthetic_train": "/home/youngseok3/Dxcel/data/synthetic/default_credit/curve/B-q05.csv",
+    "real_test": "/home/youngseok3/Dxcel/data/processed/default_credit/test.csv"
+  },
+  "sha256": {
+    "real_train": "fa228b52856016ea7723905875617153cbd14e91df222ca113565bbfba12eb6f",
+    "synthetic_train": "6880176ee1bbee887a236f51ac0a1cbfd85f5d1a9a936651aa7ec62baf888764",
+    "real_test": "1dcc5f95883e2282ac23eef4cfa4b3e148db6f1e80a14387b3541c6051c95315"
+  },
+  "versions": {
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "source_code": "/home/youngseok3/Dxcel/scripts/evaluate_tabpc_default_utility.py",
+  "excluded_inputs": [
+    "Validation",
+    "Privacy Holdout"
+  ],
+  "utility_only": true
+}

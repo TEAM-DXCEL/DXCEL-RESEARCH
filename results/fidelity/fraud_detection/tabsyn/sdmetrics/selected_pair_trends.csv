@@ -1,0 +1,6 @@
+Table,Column 1,Column 2,Metric,default_Score,default_Real Correlation,default_Synthetic Correlation,default_Real Association,default_Meets Threshold?,threshold0_Score,threshold0_Real Correlation,threshold0_Synthetic Correlation,threshold0_Real Association,threshold0_Meets Threshold?
+fraud_detection,amt,is_fraud,ContingencySimilarity,,,,0.0016968602411885569,False,0.9964,,,,True
+fraud_detection,city,is_fraud,ContingencySimilarity,0.77612,,,0.30178721638462885,True,0.77262,,,,True
+fraud_detection,city,job,ContingencySimilarity,0.013599999999999723,,,0.9581680701412544,True,0.012820000000000054,,,,True
+fraud_detection,gender,city,ContingencySimilarity,0.5253,,,0.9652959470061491,True,0.52762,,,,True
+fraud_detection,job,is_fraud,ContingencySimilarity,,,,0.18970031706785562,False,0.78608,,,,True

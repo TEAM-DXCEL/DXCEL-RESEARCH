@@ -1,0 +1,48 @@
+{
+  "experiment": "credit_fraud_10k_master_summary",
+  "purpose": "Aggregate completed Fidelity, Utility, and Privacy result artifacts only",
+  "new_experiment_run": false,
+  "raw_datasets_read": false,
+  "new_model_training": false,
+  "new_synthetic_generation": false,
+  "new_attack_or_metric_evaluation": false,
+  "derived_operations": [
+    "read existing CSV/JSON result files",
+    "compute requested descriptive means and differences from saved metrics",
+    "write summary tables and markdown interpretation"
+  ],
+  "source_groups": {
+    "fidelity": [
+      "results/fidelity/credit_fraud_10k/marginal/",
+      "results/fidelity/credit_fraud_10k/pairwise/",
+      "results/fidelity/credit_fraud_10k/conditional/",
+      "results/fidelity/credit_fraud_10k/sdmetrics/",
+      "results/fidelity/credit_fraud_10k/c2st/"
+    ],
+    "utility": [
+      "results/utility/credit_fraud_10k/tstr/"
+    ],
+    "privacy": [
+      "results/privacy/credit_fraud_10k/dcr_overfitting/",
+      "results/privacy/credit_fraud_10k/dcr_baseline/",
+      "results/privacy/credit_fraud_10k/anonymeter_singling_out/",
+      "results/privacy/credit_fraud_10k/anonymeter_linkability/",
+      "results/privacy/credit_fraud_10k/anonymeter_inference/"
+    ]
+  },
+  "output_files": [
+    "results/summary/credit_fraud_10k/master_summary.csv",
+    "results/summary/credit_fraud_10k/fidelity_summary.csv",
+    "results/summary/credit_fraud_10k/utility_summary.csv",
+    "results/summary/credit_fraud_10k/privacy_summary.csv",
+    "results/summary/credit_fraud_10k/key_findings.md",
+    "results/summary/credit_fraud_10k/limitations.md",
+    "results/summary/credit_fraud_10k/run_metadata.json"
+  ],
+  "score_combination": false,
+  "notes": [
+    "Default SDMetrics Column Pair Trends NaN is preserved and explained; it is not replaced with zero.",
+    "Threshold=0 SDMetrics Column Pair Trends is supplementary diagnostic only.",
+    "C2ST permutation result is retained as a sanity-check context, not combined into a score."
+  ]
+}

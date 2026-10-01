@@ -1,0 +1,58 @@
+{
+  "model": "TabPC",
+  "dataset": "fraud_detection",
+  "stage": "generation_complete",
+  "started_at_utc": "2026-09-29T04:37:10.967298+00:00",
+  "seed": 42,
+  "gpu_physical": 0,
+  "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+  "train_rows": 1050306,
+  "validation_rows": 116701,
+  "sample_rows": 1167007,
+  "input_sha256": "965e7bd572211c3c61ba9003cda1842835ce2b1c7ae8261af86e48d90d74f182",
+  "expected_permutation_sha256": "b08e43cc63c431cea17feb39808bc6346736ac99ce1b328297c876a084fdd612",
+  "official_source_modified": false,
+  "external_test_or_privacy_holdout_read": false,
+  "updated_at_utc": "2026-09-29T05:28:58.162358+00:00",
+  "permutation_sha256": "b08e43cc63c431cea17feb39808bc6346736ac99ce1b328297c876a084fdd612",
+  "current_epoch": 86,
+  "last_validation_loss": 21.15098541926858,
+  "best_epoch": 83,
+  "best_validation_loss": 21.150379528935055,
+  "checkpoint": "/home/youngseok3/Dxcel/TabPC/artifacts/fraud_detection_full/attempt2/model/torch_circuit.pth",
+  "checkpoint_sha256": "7186bdc1d62d0a4e5021a8ba35f741e9cf882f6d296292a7af02ad465c1dee6a",
+  "final_epoch": 86,
+  "training_seconds": 3062.3169857580215,
+  "requested_rows": 1167007,
+  "completed_at_utc": "2026-09-29T05:28:57.947463+00:00",
+  "synthetic": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabpc_main_best_1167007.csv",
+  "synthetic_sha256": "0dfa3910ac95817e17a5c7b75568580cdc5260fc721e17c071297c42f4919166",
+  "sampling_seconds": 28.600361375138164,
+  "integrity": {
+    "shape": [
+      1167007,
+      17
+    ],
+    "nan_cells": 0,
+    "non_numeric_cells": 0,
+    "infinite_numeric_cells": 0,
+    "invalid_categories": {
+      "transaction_hour": 0,
+      "transaction_weekday": 0,
+      "transaction_month": 0,
+      "merchant": 0,
+      "category": 0,
+      "gender": 0,
+      "city": 0,
+      "state": 0,
+      "job": 0
+    },
+    "invalid_target_count": 0,
+    "target_counts": {
+      "0": 1160255,
+      "1": 6752
+    },
+    "internal_duplicate_excess": 0,
+    "passed": true
+  }
+}

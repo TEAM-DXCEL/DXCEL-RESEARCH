@@ -1,0 +1,44 @@
+{
+  "created_at_utc": "2026-09-21T05:40:26.908379+00:00",
+  "script": "/home/youngseok3/Dxcel/scripts/audit_tabdiff_fraud_detection.py",
+  "python_version": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+  "repository": "official MinkaiXu/TabDiff implementation (README source marker)",
+  "official_source_modified": false,
+  "source_file": "/home/youngseok3/Dxcel/data/processed/fraud_detection/real_train.csv",
+  "tabdiff_input_file": "/home/youngseok3/Dxcel/TabDiff/data/fraud_detection/fraud_detection.csv",
+  "registered_info_file": "/home/youngseok3/Dxcel/TabDiff/data/Info/fraud_detection.json",
+  "official_output_info_file": "/home/youngseok3/Dxcel/TabDiff/data/fraud_detection/info.json",
+  "official_process_log": "/home/youngseok3/Dxcel/results/tabdiff/fraud_detection/preprocessing/process_dataset.log",
+  "source_sha256": "a24bb523316585ba79830bc7cf7dc6f42f48e277e0318098f65e4a2a39232c9c",
+  "copied_input_sha256": "a24bb523316585ba79830bc7cf7dc6f42f48e277e0318098f65e4a2a39232c9c",
+  "official_command": "cd /home/youngseok3/Dxcel/TabDiff && conda run --no-capture-output -n tabdiff python process_dataset.py --dataname fraud_detection",
+  "randomness_note": "Official process_dataset.py uses its internal seed=1234 and increments it until every categorical value is present in the internal training subset; this is not the prior external random_state=42 split.",
+  "reference_rules": {
+    "fidelity_primary_real_reference": "TabDiff actual training subset: data/fraud_detection/train.csv and X_*_train.npy",
+    "privacy_training_reference": "TabDiff actual training subset",
+    "privacy_holdout": "data/processed/fraud_detection/privacy_holdout.csv (not read)",
+    "utility_trtr_training": "data/processed/fraud_detection/real_train.csv (1,167,007 rows)",
+    "utility_tstr_training": "future synthetic train (not created)",
+    "external_utility_test": "data/processed/fraud_detection/real_test.csv (not read)"
+  },
+  "runtime": {
+    "start_utc": "2026-09-21T05:31:10Z",
+    "end_utc": "2026-09-21T05:31:24Z",
+    "exit_status": 0,
+    "runtime_seconds": 14.0
+  },
+  "resource_note": "Exact peak RSS was unavailable because /usr/bin/time is not installed. One in-run ps sample observed the Python process at approximately 875,752 KiB RSS (~855 MiB); this is an observed sample, not a guaranteed peak.",
+  "disk_usage": {
+    "tabdiff_dataset_dir_bytes": 400154333,
+    "tabdiff_dataset_dir_mib": 381.6169099807739,
+    "audit_dir_bytes_before_metadata": 8690
+  },
+  "not_performed": [
+    "TabDiff model training",
+    "synthetic generation",
+    "density/fidelity/SDMetrics/C2ST/TSTR/DCR/Anonymeter",
+    "Privacy Holdout or External Real Test use",
+    "row sampling, feature dropping, rare-category grouping"
+  ]
+}

@@ -1,0 +1,16 @@
+result_type,metric,value,percentage,num_rows_subsample,num_iterations,note
+official_compute_breakdown_average,score,0.9062000000000001,90.62,1000,20,Primary result from official SDMetrics API
+official_compute_breakdown_average,closer_to_training,0.5469,54.690000000000005,1000,20,Synthetic rows whose DCR is closer to real training than holdout
+official_compute_breakdown_average,closer_to_holdout,0.45310000000000006,45.31,1000,20,Synthetic rows whose DCR is closer to holdout than training
+single_iteration_sanity,score_mean,0.8878999999999999,88.78999999999999,1000,20,Mean across 20 separate official API calls with num_iterations=1
+single_iteration_sanity,score_std,0.0420599822308944,4.2059982230894395,1000,20,Sample standard deviation across single-iteration calls
+single_iteration_sanity,score_min,0.806,80.60000000000001,1000,20,Minimum across single-iteration calls
+single_iteration_sanity,score_max,0.956,95.6,1000,20,Maximum across single-iteration calls
+single_iteration_sanity,closer_to_training_mean,0.5560499999999999,55.60499999999999,1000,20,Mean across 20 separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_training_std,0.021029991115447202,2.10299911154472,1000,20,Sample standard deviation across single-iteration calls
+single_iteration_sanity,closer_to_training_min,0.522,52.2,1000,20,Minimum across single-iteration calls
+single_iteration_sanity,closer_to_training_max,0.597,59.699999999999996,1000,20,Maximum across single-iteration calls
+single_iteration_sanity,closer_to_holdout_mean,0.44394999999999996,44.394999999999996,1000,20,Mean across 20 separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_holdout_std,0.0210299911154472,2.1029991115447197,1000,20,Sample standard deviation across single-iteration calls
+single_iteration_sanity,closer_to_holdout_min,0.403,40.300000000000004,1000,20,Minimum across single-iteration calls
+single_iteration_sanity,closer_to_holdout_max,0.478,47.8,1000,20,Maximum across single-iteration calls

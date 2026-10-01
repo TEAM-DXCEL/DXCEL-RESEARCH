@@ -1,0 +1,2 @@
+model,labels_equal,target_equal,max_abs_distance_diff,auc_recomputed,auc_saved
+B-q05,True,True,9.974659986866641e-17,0.5245377751718088,0.5245377751718088

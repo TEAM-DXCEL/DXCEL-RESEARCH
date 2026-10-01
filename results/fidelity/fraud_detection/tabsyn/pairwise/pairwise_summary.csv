@@ -1,0 +1,17 @@
+section,metric,value
+pearson,mean_absolute_difference,0.014536222029718928
+pearson,median_absolute_difference,0.007336542089117945
+pearson,maximum_absolute_difference,0.047521583837616246
+pearson,maximum_difference_pair,city_pop <-> merch_long
+spearman,mean_absolute_difference,0.02318346832607729
+spearman,median_absolute_difference,0.014123462247956325
+spearman,maximum_absolute_difference,0.06719235208111274
+spearman,maximum_difference_pair,lat <-> city_pop
+cramers_v_feature_only,mean_absolute_difference,0.1400382758912829
+cramers_v_feature_only,median_absolute_difference,0.011669748233976054
+cramers_v_feature_only,maximum_absolute_difference,0.912664804782327
+cramers_v_feature_only,maximum_difference_pair,merchant <-> category
+target_numerical,largest_absolute_difference,0.009411088480978066
+target_numerical,largest_difference_feature,age
+target_categorical,largest_absolute_difference,0.24842937784601218
+target_categorical,largest_difference_feature,city

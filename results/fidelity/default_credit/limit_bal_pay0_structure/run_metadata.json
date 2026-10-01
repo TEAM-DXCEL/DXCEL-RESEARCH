@@ -1,0 +1,53 @@
+{
+  "comparison": "TabDiff train Real vs final synthetic",
+  "real_path": "/home/youngseok3/Dxcel/data/processed/default_credit/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/default_credit/tabpc_main_best_24300.csv",
+  "real_rows": 24300,
+  "synthetic_rows": 24300,
+  "external_test_or_holdout_loaded": false,
+  "amount_column": "LIMIT_BAL",
+  "target_column": "default payment next month",
+  "amount_bins": 5,
+  "binning": "Real Amount quantiles; same fixed edges applied to Synthetic",
+  "top_percentages": [
+    1,
+    5,
+    10,
+    25
+  ],
+  "joint_distribution": "P(Amount bin, is_fraud)",
+  "bin_quantile_levels": [
+    0.0,
+    0.5,
+    0.75,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "z_column": "PAY_0",
+  "z_values": [
+    "-2",
+    "-1",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "min_subgroup_n": 50,
+  "min_cell_n": 100,
+  "n_bootstrap": 1000,
+  "ci_level": 0.95,
+  "ci_method": "percentile",
+  "seed": 42,
+  "seed_derivation": "numpy SeedSequence(seed).spawn(4): C/D subgroups, global-bin E, within-Z E, permutation null",
+  "subgroup_bootstrap": "Real and Synthetic resampled independently within each (Z, group)",
+  "cell_bootstrap": "Real and Synthetic resampled independently as whole datasets (multinomial cell counts)",
+  "gap_direction": "Synthetic - Real",
+  "prevalence_adjustment": "fraud-rate lift and P(Z, bin | class); no downsampling",
+  "created_utc": "2026-09-26T14:12:05+00:00"
+}

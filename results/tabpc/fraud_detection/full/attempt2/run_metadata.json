@@ -1,0 +1,27 @@
+{
+  "recorded_at_utc": "2026-09-29T04:45:23.127498+00:00",
+  "model": "TabPC",
+  "run_status_path": "results/tabpc/fraud_detection/full/attempt2/status.json",
+  "seed": 42,
+  "gpu_physical": 0,
+  "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+  "train_rows": 1050306,
+  "validation_rows": 116701,
+  "sample_rows": 1167007,
+  "input_sha256": "965e7bd572211c3c61ba9003cda1842835ce2b1c7ae8261af86e48d90d74f182",
+  "runtime": {
+    "python": "3.10.21",
+    "packages": {
+      "torch": "2.9.1",
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.7.2"
+    }
+  },
+  "source_sha256": {
+    "scripts/run_tabpc_fraud_full.py": "f2ea6e9be840975e50597971f25fd405284f6898320cf062bbcf7a01acbfc0b9",
+    "TabPC/src/models/probabilistic_circuit.py": "03fae5a18d5785b387cc20429843920c90b3c8d68e59e527b3e00cbc46f9a4d7",
+    "TabPC/src/models/model.py": "e7f16402b75e90234b1c0e8a35fc472fa89a1a2b852377695ffb3794abffc61d"
+  },
+  "note": "TabPC attempt2 metadata captured during training."
+}

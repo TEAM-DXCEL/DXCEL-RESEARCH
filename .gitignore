@@ -1,0 +1,16 @@
+# 화이트리스트 방식: 아래에 명시한 폴더만 추적한다.
+# data/, 합성표/, logs/, Tab* 외부 구현 등은 추적하지 않는다 (CLAUDE.md 9장).
+/*
+!/.gitignore
+!/experiments/
+!/scripts/
+!/results/
+!/결과표/
+
+# 체크포인트 · 로그
+results/**/*.pt
+results/**/*.log
+
+# Python 캐시
+__pycache__/
+*.pyc

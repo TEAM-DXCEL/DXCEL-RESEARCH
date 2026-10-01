@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560">
+<style>text{font-family:Arial,sans-serif;font-size:13px}.title{font-size:18px;font-weight:600}.axis{stroke:#444;stroke-width:1}.grid{stroke:#dddddd;stroke-width:1}.real{fill:#4C78A8;stroke:#315f8a}.synthetic{fill:#F58518;stroke:#bd5d00}.line-real{fill:none;stroke:#4C78A8;stroke-width:2}.line-synthetic{fill:none;stroke:#F58518;stroke-width:2}</style>
+<text x="60" y="28" class="title">Fraud conditional transaction_weekday: Real vs Synthetic category proportions</text>
+<line x1="250.00" y1="55" x2="250.00" y2="485" class="grid"/>
+<text x="238.00" y="515">0</text>
+<line x1="528.75" y1="55" x2="528.75" y2="485" class="grid"/>
+<text x="516.75" y="515">0.0495</text>
+<line x1="807.50" y1="55" x2="807.50" y2="485" class="grid"/>
+<text x="795.50" y="515">0.099</text>
+<line x1="1086.25" y1="55" x2="1086.25" y2="485" class="grid"/>
+<text x="1074.25" y="515">0.148</text>
+<line x1="1365.00" y1="55" x2="1365.00" y2="485" class="grid"/>
+<text x="1353.00" y="515">0.198</text>
+<text x="242" y="89.71" text-anchor="end">6</text>
+<rect x="250" y="67.51" width="916.03" height="17.20" class="real" opacity="0.78"/>
+<rect x="250" y="86.71" width="1079.03" height="17.20" class="synthetic" opacity="0.78"/>
+<text x="242" y="151.14" text-anchor="end">5</text>
+<rect x="250" y="128.94" width="910.49" height="17.20" class="real" opacity="0.78"/>
+<rect x="250" y="148.14" width="945.65" height="17.20" class="synthetic" opacity="0.78"/>
+<text x="242" y="212.57" text-anchor="end">0</text>
+<rect x="250" y="190.37" width="892.03" height="17.20" class="real" opacity="0.78"/>
+<rect x="250" y="209.57" width="1115.00" height="17.20" class="synthetic" opacity="0.78"/>
+<text x="242" y="274.00" text-anchor="end">4</text>
+<rect x="250" y="251.80" width="810.76" height="17.20" class="real" opacity="0.78"/>
+<rect x="250" y="271.00" width="520.03" height="17.20" class="synthetic" opacity="0.78"/>
+<text x="242" y="335.43" text-anchor="end">3</text>
+<rect x="250" y="313.23" width="754.44" height="17.20" class="real" opacity="0.78"/>
+<rect x="250" y="332.43" width="837.75" height="17.20" class="synthetic" opacity="0.78"/>
+<text x="242" y="396.86" text-anchor="end">1</text>
+<rect x="250" y="374.66" width="707.34" height="17.20" class="real" opacity="0.78"/>
+<rect x="250" y="393.86" width="647.42" height="17.20" class="synthetic" opacity="0.78"/>
+<text x="242" y="458.29" text-anchor="end">2</text>
+<rect x="250" y="436.09" width="640.85" height="17.20" class="real" opacity="0.78"/>
+<rect x="250" y="455.29" width="487.06" height="17.20" class="synthetic" opacity="0.78"/>
+<rect x="1150" y="35" width="13" height="13" class="real"/><text x="1170" y="47">Real</text>
+<rect x="1230" y="35" width="13" height="13" class="synthetic"/><text x="1250" y="47">Synthetic</text>
+<text x="250" y="542">Real top 20 categories; proportions use full data</text>
+</svg>

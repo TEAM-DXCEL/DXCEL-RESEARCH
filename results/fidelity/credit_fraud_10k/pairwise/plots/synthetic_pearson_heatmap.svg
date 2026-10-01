@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="678" height="556" viewBox="0 0 678 556">
+<rect width="100%" height="100%" fill="white"/>
+<text x="339.00" y="28.00" text-anchor="middle" font-size="18" font-family="sans-serif" font-weight="bold">Synthetic Pearson correlation</text>
+<text x="155.00" y="128.00" text-anchor="end" font-size="11" font-family="sans-serif">amount</text>
+<rect x="165" y="78" width="92" height="92" fill="#d62728" stroke="white" stroke-width="1"/>
+<text x="211.00" y="128.00" text-anchor="middle" font-size="11" font-family="sans-serif">1.000</text>
+<rect x="257" y="78" width="92" height="92" fill="#f7f4f4" stroke="white" stroke-width="1"/>
+<text x="303.00" y="128.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.013</text>
+<rect x="349" y="78" width="92" height="92" fill="#f4f5f6" stroke="white" stroke-width="1"/>
+<text x="395.00" y="128.00" text-anchor="middle" font-size="11" font-family="sans-serif">-0.014</text>
+<rect x="441" y="78" width="92" height="92" fill="#f6f7f7" stroke="white" stroke-width="1"/>
+<text x="487.00" y="128.00" text-anchor="middle" font-size="11" font-family="sans-serif">-0.003</text>
+<text x="155.00" y="220.00" text-anchor="end" font-size="11" font-family="sans-serif">device_trust_score</text>
+<rect x="165" y="170" width="92" height="92" fill="#f7f4f4" stroke="white" stroke-width="1"/>
+<text x="211.00" y="220.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.013</text>
+<rect x="257" y="170" width="92" height="92" fill="#d62728" stroke="white" stroke-width="1"/>
+<text x="303.00" y="220.00" text-anchor="middle" font-size="11" font-family="sans-serif">1.000</text>
+<rect x="349" y="170" width="92" height="92" fill="#f7f5f5" stroke="white" stroke-width="1"/>
+<text x="395.00" y="220.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.012</text>
+<rect x="441" y="170" width="92" height="92" fill="#f6f3f3" stroke="white" stroke-width="1"/>
+<text x="487.00" y="220.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.018</text>
+<text x="155.00" y="312.00" text-anchor="end" font-size="11" font-family="sans-serif">velocity_last_24h</text>
+<rect x="165" y="262" width="92" height="92" fill="#f4f5f6" stroke="white" stroke-width="1"/>
+<text x="211.00" y="312.00" text-anchor="middle" font-size="11" font-family="sans-serif">-0.014</text>
+<rect x="257" y="262" width="92" height="92" fill="#f7f5f5" stroke="white" stroke-width="1"/>
+<text x="303.00" y="312.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.012</text>
+<rect x="349" y="262" width="92" height="92" fill="#d62728" stroke="white" stroke-width="1"/>
+<text x="395.00" y="312.00" text-anchor="middle" font-size="11" font-family="sans-serif">1.000</text>
+<rect x="441" y="262" width="92" height="92" fill="#f2f4f5" stroke="white" stroke-width="1"/>
+<text x="487.00" y="312.00" text-anchor="middle" font-size="11" font-family="sans-serif">-0.026</text>
+<text x="155.00" y="404.00" text-anchor="end" font-size="11" font-family="sans-serif">cardholder_age</text>
+<rect x="165" y="354" width="92" height="92" fill="#f6f7f7" stroke="white" stroke-width="1"/>
+<text x="211.00" y="404.00" text-anchor="middle" font-size="11" font-family="sans-serif">-0.003</text>
+<rect x="257" y="354" width="92" height="92" fill="#f6f3f3" stroke="white" stroke-width="1"/>
+<text x="303.00" y="404.00" text-anchor="middle" font-size="11" font-family="sans-serif">0.018</text>
+<rect x="349" y="354" width="92" height="92" fill="#f2f4f5" stroke="white" stroke-width="1"/>
+<text x="395.00" y="404.00" text-anchor="middle" font-size="11" font-family="sans-serif">-0.026</text>
+<rect x="441" y="354" width="92" height="92" fill="#d62728" stroke="white" stroke-width="1"/>
+<text x="487.00" y="404.00" text-anchor="middle" font-size="11" font-family="sans-serif">1.000</text>
+<text x="211.00" y="68.00" text-anchor="end" font-size="11" font-family="sans-serif" transform="rotate(-45 211.00 68.00)">amount</text>
+<text x="303.00" y="68.00" text-anchor="end" font-size="11" font-family="sans-serif" transform="rotate(-45 303.00 68.00)">device_trust_score</text>
+<text x="395.00" y="68.00" text-anchor="end" font-size="11" font-family="sans-serif" transform="rotate(-45 395.00 68.00)">velocity_last_24h</text>
+<text x="487.00" y="68.00" text-anchor="end" font-size="11" font-family="sans-serif" transform="rotate(-45 487.00 68.00)">cardholder_age</text>
+<rect x="561" y="78.00" width="16" height="19.40" fill="#d62728"/>
+<rect x="561" y="97.37" width="16" height="19.40" fill="#d93d3e"/>
+<rect x="561" y="116.74" width="16" height="19.40" fill="#dd5354"/>
+<rect x="561" y="136.11" width="16" height="19.40" fill="#e06969"/>
+<rect x="561" y="155.47" width="16" height="19.40" fill="#e47f7f"/>
+<rect x="561" y="174.84" width="16" height="19.40" fill="#e79495"/>
+<rect x="561" y="194.21" width="16" height="19.40" fill="#ebaaab"/>
+<rect x="561" y="213.58" width="16" height="19.40" fill="#eec0c1"/>
+<rect x="561" y="232.95" width="16" height="19.40" fill="#f2d6d6"/>
+<rect x="561" y="252.32" width="16" height="19.40" fill="#f5ecec"/>
+<rect x="561" y="271.68" width="16" height="19.40" fill="#edf1f4"/>
+<rect x="561" y="291.05" width="16" height="19.40" fill="#d8e5ee"/>
+<rect x="561" y="310.42" width="16" height="19.40" fill="#c3d8e8"/>
+<rect x="561" y="329.79" width="16" height="19.40" fill="#aecce2"/>
+<rect x="561" y="349.16" width="16" height="19.40" fill="#99c0dc"/>
+<rect x="561" y="368.53" width="16" height="19.40" fill="#84b3d5"/>
+<rect x="561" y="387.89" width="16" height="19.40" fill="#70a7cf"/>
+<rect x="561" y="407.26" width="16" height="19.40" fill="#5b9bc9"/>
+<rect x="561" y="426.63" width="16" height="19.40" fill="#468ec3"/>
+<rect x="561" y="446.00" width="16" height="19.40" fill="#3182bd"/>
+<text x="584.00" y="82.00" text-anchor="start" font-size="10" font-family="sans-serif">1.000</text>
+<text x="584.00" y="266.00" text-anchor="start" font-size="10" font-family="sans-serif">0.000</text>
+<text x="584.00" y="450.00" text-anchor="start" font-size="10" font-family="sans-serif">-1.000</text>
+</svg>

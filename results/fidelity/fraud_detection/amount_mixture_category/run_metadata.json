@@ -1,0 +1,26 @@
+{
+  "experiment": "EXP-005",
+  "real_path": "/home/youngseok3/Dxcel/TabDiff/data/fraud_detection/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabdiff_final_1167007.csv",
+  "amount_column": "amt",
+  "target_column": "is_fraud",
+  "z_column": "category",
+  "components": {
+    "same_class_same_z": "Real, same class, same Z value",
+    "same_class_other_z": "Real, same class, all other Z values (Z value itself excluded)",
+    "other_class_same_z": "Real, other class, same Z value"
+  },
+  "constraint": "w >= 0, sum(w) = 1; exact simplex least squares over support subsets",
+  "objective": "sum of squared ECDF differences on the grid",
+  "grid": "unique union of the 0.005..0.995 (step 0.005) quantiles of the four distributions per (Z, class)",
+  "n_bootstrap": 1000,
+  "bootstrap": "all four samples resampled independently (multinomial on grid intervals)",
+  "n_gof": 1000,
+  "gof": "parametric bootstrap from the fitted mixture with components resampled; statistic SSE",
+  "gof_bh": "Benjamini-Hochberg within group over Z values",
+  "ci": "95% percentile",
+  "seed": 42,
+  "seed_derivation": "SeedSequence(seed).spawn per (Z, class), then bootstrap / GOF",
+  "external_test_or_holdout_loaded": false,
+  "created_utc": "2026-09-25T16:18:03+00:00"
+}

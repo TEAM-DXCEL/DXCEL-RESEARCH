@@ -1,0 +1,16 @@
+result_type,metric,value,percentage,num_rows_subsample,num_iterations,note
+official_compute_breakdown_average,score,0.9696,96.96000000000001,1000,20,Primary result from official SDMetrics API
+official_compute_breakdown_average,closer_to_training,0.49355000000000004,49.355000000000004,1000,20,Primary result from official SDMetrics API
+official_compute_breakdown_average,closer_to_holdout,0.50645,50.644999999999996,1000,20,Primary result from official SDMetrics API
+single_iteration_sanity,score_mean,0.9744999999999999,97.44999999999999,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,score_std,0.04363906989215779,4.363906989215779,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,score_min,0.8380000000000001,83.80000000000001,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,score_max,1.0,100.0,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_training_mean,0.49105,49.105,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_training_std,0.04424153204732784,4.424153204732784,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_training_min,0.401,40.1,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_training_max,0.581,58.099999999999994,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_holdout_mean,0.50895,50.895,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_holdout_std,0.04424153204732784,4.424153204732784,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_holdout_min,0.41900000000000004,41.900000000000006,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_holdout_max,0.599,59.9,1000,20,Separate official API calls with num_iterations=1

@@ -1,0 +1,193 @@
+{
+    "started_at_utc": "2026-09-26T07:38:39.832575+00:00",
+    "seed": 42,
+    "smoke_epochs": 2,
+    "requested_sample_count": 100,
+    "gpu_visible_device": "1",
+    "source_code_modified": false,
+    "status": "complete",
+    "serialization_audit": {
+        "dataset_path": "/home/youngseok3/Dxcel/TabPC/data/default",
+        "serialization": "Official TabPC directory with train.csv and test.csv; numerical fields written as float32",
+        "seed": 42,
+        "row_membership_preserved": true,
+        "official_internal_split_recovers_fixed_train_validation": true,
+        "existing_split_rows": {
+            "train": 24300,
+            "validation": 2700,
+            "test": 3000,
+            "training_pool": 27000
+        },
+        "column_order": [
+            "LIMIT_BAL",
+            "SEX",
+            "EDUCATION",
+            "MARRIAGE",
+            "AGE",
+            "PAY_0",
+            "PAY_2",
+            "PAY_3",
+            "PAY_4",
+            "PAY_5",
+            "PAY_6",
+            "BILL_AMT1",
+            "BILL_AMT2",
+            "BILL_AMT3",
+            "BILL_AMT4",
+            "BILL_AMT5",
+            "BILL_AMT6",
+            "PAY_AMT1",
+            "PAY_AMT2",
+            "PAY_AMT3",
+            "PAY_AMT4",
+            "PAY_AMT5",
+            "PAY_AMT6",
+            "default payment next month"
+        ],
+        "numerical_columns": [
+            "LIMIT_BAL",
+            "AGE",
+            "BILL_AMT1",
+            "BILL_AMT2",
+            "BILL_AMT3",
+            "BILL_AMT4",
+            "BILL_AMT5",
+            "BILL_AMT6",
+            "PAY_AMT1",
+            "PAY_AMT2",
+            "PAY_AMT3",
+            "PAY_AMT4",
+            "PAY_AMT5",
+            "PAY_AMT6"
+        ],
+        "categorical_columns": [
+            "SEX",
+            "EDUCATION",
+            "MARRIAGE",
+            "PAY_0",
+            "PAY_2",
+            "PAY_3",
+            "PAY_4",
+            "PAY_5",
+            "PAY_6"
+        ],
+        "target_columns": [
+            "default payment next month"
+        ],
+        "csv_dtype_after_read": {
+            "LIMIT_BAL": "float64",
+            "SEX": "int64",
+            "EDUCATION": "int64",
+            "MARRIAGE": "int64",
+            "AGE": "float64",
+            "PAY_0": "int64",
+            "PAY_2": "int64",
+            "PAY_3": "int64",
+            "PAY_4": "int64",
+            "PAY_5": "int64",
+            "PAY_6": "int64",
+            "BILL_AMT1": "float64",
+            "BILL_AMT2": "float64",
+            "BILL_AMT3": "float64",
+            "BILL_AMT4": "float64",
+            "BILL_AMT5": "float64",
+            "BILL_AMT6": "float64",
+            "PAY_AMT1": "float64",
+            "PAY_AMT2": "float64",
+            "PAY_AMT3": "float64",
+            "PAY_AMT4": "float64",
+            "PAY_AMT5": "float64",
+            "PAY_AMT6": "float64",
+            "default payment next month": "int64"
+        },
+        "output_sha256": {
+            "train.csv": "f2124c7e9d0162ebb893e7b96ecfcb24c5c712b66ba653d1abd586601ec3c48f",
+            "validation.csv": "097719e3731dec5e0e6029546aed9b9e4a6ab67fc7b486100e9b464f64b3d040",
+            "test.csv": "48c7d41e4cf6ccb81d9f756f6034e29c276eff738d4081d69a85e9784e741252"
+        },
+        "official_split_permutation_sha256": "c7baabb45c925a8afbe0f9c7cdaffdec866e9da25be1aba45a663b9b287ea829",
+        "aligned_train_csv_sha256": "f2124c7e9d0162ebb893e7b96ecfcb24c5c712b66ba653d1abd586601ec3c48f"
+    },
+    "device": "cuda:0",
+    "torch_cuda": "12.8",
+    "torch_version": "2.9.1+cu128",
+    "preprocessing": {
+        "passed": true,
+        "fit_rows": 27000,
+        "train_shape": [
+            24300,
+            30
+        ],
+        "validation_shape": [
+            2700,
+            30
+        ],
+        "type_inference": {
+            "LIMIT_BAL": "integer",
+            "AGE": "integer",
+            "LIMIT_BAL_is_numerical": true,
+            "AGE_is_numerical": true
+        },
+        "dequantization_precision": {
+            "LIMIT_BAL": 0,
+            "AGE": 0
+        },
+        "inversion_check": "PASS",
+        "fixed_train_validation_membership": "PASS",
+        "official_split_permutation_sha256": "c7baabb45c925a8afbe0f9c7cdaffdec866e9da25be1aba45a663b9b287ea829"
+    },
+    "model_initialized": true,
+    "training": {
+        "epochs_completed": 2,
+        "train_losses": [
+            38.02920307677469,
+            33.26839916087963
+        ],
+        "validation_losses": [
+            35.14748191550926,
+            30.34377314814815
+        ],
+        "last_train_loss": 33.26839916087963,
+        "last_validation_loss": 30.34377314814815,
+        "seconds": 4.339650958776474,
+        "nan_or_inf_loss": false
+    },
+    "sampling": {
+        "rows": 100,
+        "columns": [
+            "LIMIT_BAL",
+            "SEX",
+            "EDUCATION",
+            "MARRIAGE",
+            "AGE",
+            "PAY_0",
+            "PAY_2",
+            "PAY_3",
+            "PAY_4",
+            "PAY_5",
+            "PAY_6",
+            "BILL_AMT1",
+            "BILL_AMT2",
+            "BILL_AMT3",
+            "BILL_AMT4",
+            "BILL_AMT5",
+            "BILL_AMT6",
+            "PAY_AMT1",
+            "PAY_AMT2",
+            "PAY_AMT3",
+            "PAY_AMT4",
+            "PAY_AMT5",
+            "PAY_AMT6",
+            "default payment next month"
+        ],
+        "seconds": 0.11113449931144714,
+        "csv": "artifacts/default_credit_smoke_official/2026-09-26_07:38:49_103178_pc_default_smoke/smoke_samples_100.csv"
+    },
+    "checkpoint": {
+        "path": "artifacts/default_credit_smoke_official/2026-09-26_07:38:49_103178_pc_default_smoke/model/torch_circuit.pth",
+        "bytes": 51647645,
+        "store_seconds": 0.15593598503619432
+    },
+    "artifact_directory": "artifacts/default_credit_smoke_official/2026-09-26_07:38:49_103178_pc_default_smoke",
+    "finished_at_utc": "2026-09-26T07:38:49.373538+00:00"
+}

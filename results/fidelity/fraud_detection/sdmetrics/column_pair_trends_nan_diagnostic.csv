@@ -1,0 +1,2 @@
+default_real_correlation_threshold,default_real_association_threshold,total_pairs,evaluated_pairs,score_nan_count,threshold_excluded_pairs,meets_threshold_false_count,calculation_error_pairs,max_abs_real_correlation,max_real_association,cause
+0.5,0.3,136,26,110,110,110,0,0.9991201323302669,0.994845824220278,SDMetrics 0.31.1 applies correlation_threshold=0.5 and association_threshold=0.3 by default. Pairs below the relevant Real-data threshold are excluded from scoring and retain official NaN scores; they are not replaced by zero.

@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "evaluator": "anonymeter.evaluators.LinkabilityEvaluator",
+  "result": {
+    "n_attacks_ori": 500,
+    "n_attacks_baseline": 500,
+    "n_attacks_control": 500,
+    "n_success_main": 0,
+    "n_success_control": 0,
+    "n_success_baseline": 0,
+    "main_attack_success_rate": {
+      "value": 0.0038121702307761206,
+      "error": 0.00381217023077612,
+      "ci_lower": 4.336808689942018e-19,
+      "ci_upper": 0.007624340461552241
+    },
+    "control_attack_success_rate": {
+      "value": 0.0038121702307761206,
+      "error": 0.00381217023077612,
+      "ci_lower": 4.336808689942018e-19,
+      "ci_upper": 0.007624340461552241
+    },
+    "baseline_attack_success_rate": {
+      "value": 0.0038121702307761206,
+      "error": 0.00381217023077612,
+      "ci_lower": 4.336808689942018e-19,
+      "ci_upper": 0.007624340461552241
+    },
+    "privacy_risk": {
+      "value": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.005411853750198381
+    },
+    "baseline_risk": {
+      "value": 0.0038121702307761206,
+      "ci_lower": 4.336808689942018e-19,
+      "ci_upper": 0.007624340461552241
+    }
+  },
+  "raw_count_definition": "n_success, n_success_control, and n_success_baseline are official EvaluationResults counts; Linkability 1.1.0 does not apply Singling-Out-style control-size correction."
+}

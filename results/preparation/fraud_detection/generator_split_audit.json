@@ -1,0 +1,53 @@
+{
+  "real_train_sha256": "a24bb523316585ba79830bc7cf7dc6f42f48e277e0318098f65e4a2a39232c9c",
+  "tabdiff_input_sha256": "a24bb523316585ba79830bc7cf7dc6f42f48e277e0318098f65e4a2a39232c9c",
+  "tabdiff_train_sha256": "32479f10ef93ac5ba8fd044d2584bc39ef39d1979e561f8f4613ca3429a0bab9",
+  "tabdiff_validation_sha256": "bcb0d5b3387f031d8700637f017d31c1c6363175dcd009182e3bff4793326842",
+  "tabsyn_train_sha256": "32479f10ef93ac5ba8fd044d2584bc39ef39d1979e561f8f4613ca3429a0bab9",
+  "tabsyn_validation_sha256": "bcb0d5b3387f031d8700637f017d31c1c6363175dcd009182e3bff4793326842",
+  "real_train_equals_tabdiff_input_bytes": true,
+  "tabdiff_split_multiset_matches_real_train_after_float32": true,
+  "tabsyn_train_equals_tabdiff_train_bytes": true,
+  "tabsyn_validation_equals_tabdiff_validation_bytes": true,
+  "rows": {
+    "real_train": 1167007,
+    "actual_training": 1050306,
+    "validation": 116701
+  },
+  "target_counts": {
+    "real_train": {
+      "0": 1160252,
+      "1": 6755
+    },
+    "actual_training": {
+      "0": 1044207,
+      "1": 6099
+    },
+    "validation": {
+      "0": 116045,
+      "1": 656
+    }
+  },
+  "categorical_cardinality_actual_training": {
+    "transaction_hour": 24,
+    "transaction_weekday": 7,
+    "transaction_month": 12,
+    "merchant": 693,
+    "category": 14,
+    "gender": 2,
+    "city": 894,
+    "state": 51,
+    "job": 494
+  },
+  "validation_only_categories": {
+    "transaction_hour": 0,
+    "transaction_weekday": 0,
+    "transaction_month": 0,
+    "merchant": 0,
+    "category": 0,
+    "gender": 0,
+    "city": 0,
+    "state": 0,
+    "job": 0
+  }
+}

@@ -1,0 +1,11 @@
+Rank,Table,Column 1,Column 2,Metric,Score,Percentage,Ranking Report
+1,fraud_detection,merch_long,age,CorrelationSimilarity,0.9998170709687293,99.98170709687292,threshold=0 diagnostic; default report preserved separately
+2,fraud_detection,long,age,CorrelationSimilarity,0.9997644151527343,99.97644151527342,threshold=0 diagnostic; default report preserved separately
+3,fraud_detection,amt,is_fraud,ContingencySimilarity,0.99974,99.97399999999999,threshold=0 diagnostic; default report preserved separately
+4,fraud_detection,amt,lat,CorrelationSimilarity,0.9995723401279158,99.95723401279159,threshold=0 diagnostic; default report preserved separately
+5,fraud_detection,amt,merch_lat,CorrelationSimilarity,0.9994857524161564,99.94857524161564,threshold=0 diagnostic; default report preserved separately
+6,fraud_detection,amt,gender,ContingencySimilarity,0.99944,99.944,threshold=0 diagnostic; default report preserved separately
+7,fraud_detection,amt,long,CorrelationSimilarity,0.9993962250335449,99.93962250335449,threshold=0 diagnostic; default report preserved separately
+8,fraud_detection,amt,merch_long,CorrelationSimilarity,0.9993887665106158,99.93887665106158,threshold=0 diagnostic; default report preserved separately
+9,fraud_detection,city_pop,merch_long,CorrelationSimilarity,0.9989213328269221,99.89213328269221,threshold=0 diagnostic; default report preserved separately
+10,fraud_detection,city_pop,merch_lat,CorrelationSimilarity,0.9989107139427967,99.89107139427968,threshold=0 diagnostic; default report preserved separately

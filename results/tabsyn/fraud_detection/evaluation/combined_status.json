@@ -1,0 +1,36 @@
+{
+  "model": "tabsyn",
+  "state": "complete_with_partial_and_unavailable_metrics",
+  "completed_at_utc": "2026-10-01T00:14:25.252252+00:00",
+  "complete_stages": [
+    "marginal",
+    "pairwise",
+    "conditional",
+    "amount_structure",
+    "sdmetrics",
+    "utility",
+    "exact_match",
+    "dcr_overfitting",
+    "dcr_baseline",
+    "linkability",
+    "inference",
+    "c2st"
+  ],
+  "partial_stages": {
+    "wnmis": {
+      "W1": "complete",
+      "W1_noHC": "complete",
+      "W2": "unavailable",
+      "summary": "results/fidelity/fraud_detection/tabsyn/wnmis/wnmis_w1_summary.csv",
+      "reason": "3,758 synthetic fraud rows < fixed matched_n 6,099; no replacement permitted"
+    }
+  },
+  "unavailable_stages": {
+    "singling_out": {
+      "reason": "Anonymeter/SciPy ValueError: x is not within the trust region; reproduced in two full-setting attempts. No risk estimate is reported."
+    }
+  },
+  "original_status": "results/tabsyn/fraud_detection/evaluation/status.json",
+  "retry_status": "results/tabsyn/fraud_detection/evaluation/retry_status.json",
+  "stage_count": 14
+}

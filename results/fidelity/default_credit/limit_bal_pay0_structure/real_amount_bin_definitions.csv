@@ -1,0 +1,6 @@
+amount_bin,lower_bound,upper_bound,interval,binning_reference
+B01,10000.0,140000.0,"[10000.000000, 140000.000000]",Real Amount quantiles
+B02,140000.0,240000.0,"[140000.000000, 240000.000000]",Real Amount quantiles
+B03,240000.0,360000.0,"[240000.000000, 360000.000000]",Real Amount quantiles
+B04,360000.0,430000.0,"[360000.000000, 430000.000000]",Real Amount quantiles
+B05,430000.0,1000000.0,"[430000.000000, 1000000.000000]",Real Amount quantiles

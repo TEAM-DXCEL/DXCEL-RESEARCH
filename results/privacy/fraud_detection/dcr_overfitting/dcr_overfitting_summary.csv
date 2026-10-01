@@ -1,0 +1,16 @@
+result_type,metric,value,percentage,num_rows_subsample,num_iterations,note
+official_compute_breakdown_average,score,0.9684000000000001,96.84000000000002,1000,20,Primary result from official SDMetrics API
+official_compute_breakdown_average,closer_to_training,0.4971500000000001,49.71500000000001,1000,20,Primary result from official SDMetrics API
+official_compute_breakdown_average,closer_to_holdout,0.50285,50.285000000000004,1000,20,Primary result from official SDMetrics API
+single_iteration_sanity,score_mean,0.9649999999999999,96.49999999999999,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,score_std,0.051255808399993504,5.12558083999935,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,score_min,0.8680000000000001,86.80000000000001,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,score_max,1.0,100.0,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_training_mean,0.4918,49.18,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_training_std,0.05070617111825428,5.070617111825428,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_training_min,0.395,39.5,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_training_max,0.566,56.599999999999994,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_holdout_mean,0.5082000000000001,50.82000000000001,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_holdout_std,0.05070617111825429,5.070617111825429,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_holdout_min,0.43400000000000005,43.400000000000006,1000,20,Separate official API calls with num_iterations=1
+single_iteration_sanity,closer_to_holdout_max,0.605,60.5,1000,20,Separate official API calls with num_iterations=1

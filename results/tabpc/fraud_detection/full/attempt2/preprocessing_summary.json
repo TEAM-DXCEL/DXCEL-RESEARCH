@@ -1,0 +1,161 @@
+{
+  "recorded_at_utc": "2026-09-29T05:49:33.298640+00:00",
+  "source_checkpoint_preprocessor": "/home/youngseok3/Dxcel/TabPC/artifacts/fraud_detection_full/attempt2/model/preprocessor.pkl",
+  "source_log": "logs/tabpc_fraud_detection_attempt2.log",
+  "inferred_types": {
+    "amt": "floating",
+    "lat": "floating",
+    "long": "floating",
+    "city_pop": "integer",
+    "merch_lat": "floating",
+    "merch_long": "floating",
+    "age": "integer",
+    "transaction_hour": "categorical",
+    "transaction_weekday": "categorical",
+    "transaction_month": "categorical",
+    "merchant": "categorical",
+    "category": "categorical",
+    "gender": "categorical",
+    "city": "categorical",
+    "state": "categorical",
+    "job": "categorical",
+    "is_fraud": "categorical"
+  },
+  "dequantization": {
+    "enabled": true,
+    "all_floats": false,
+    "precision": {
+      "amt": 2,
+      "lat": 4,
+      "long": 4,
+      "city_pop": 0,
+      "age": 0
+    }
+  },
+  "inflated_values": {
+    "amt": {
+      "min": 1.0
+    }
+  },
+  "input_layers": {
+    "0": {
+      "col_name": "amt",
+      "name": "gaussian",
+      "args": {}
+    },
+    "1": {
+      "col_name": "lat",
+      "name": "gaussian",
+      "args": {}
+    },
+    "2": {
+      "col_name": "long",
+      "name": "gaussian",
+      "args": {}
+    },
+    "3": {
+      "col_name": "city_pop",
+      "name": "gaussian",
+      "args": {}
+    },
+    "4": {
+      "col_name": "merch_lat",
+      "name": "gaussian",
+      "args": {}
+    },
+    "5": {
+      "col_name": "merch_long",
+      "name": "gaussian",
+      "args": {}
+    },
+    "6": {
+      "col_name": "age",
+      "name": "gaussian",
+      "args": {}
+    },
+    "7": {
+      "col_name": "transaction_hour",
+      "name": "categorical",
+      "args": {
+        "num_categories": 24
+      }
+    },
+    "8": {
+      "col_name": "transaction_weekday",
+      "name": "categorical",
+      "args": {
+        "num_categories": 7
+      }
+    },
+    "9": {
+      "col_name": "transaction_month",
+      "name": "categorical",
+      "args": {
+        "num_categories": 12
+      }
+    },
+    "10": {
+      "col_name": "merchant",
+      "name": "categorical",
+      "args": {
+        "num_categories": 693
+      }
+    },
+    "11": {
+      "col_name": "category",
+      "name": "categorical",
+      "args": {
+        "num_categories": 14
+      }
+    },
+    "12": {
+      "col_name": "gender",
+      "name": "categorical",
+      "args": {
+        "num_categories": 2
+      }
+    },
+    "13": {
+      "col_name": "city",
+      "name": "categorical",
+      "args": {
+        "num_categories": 894
+      }
+    },
+    "14": {
+      "col_name": "state",
+      "name": "categorical",
+      "args": {
+        "num_categories": 51
+      }
+    },
+    "15": {
+      "col_name": "job",
+      "name": "categorical",
+      "args": {
+        "num_categories": 494
+      }
+    },
+    "16": {
+      "col_name": "is_fraud",
+      "name": "categorical",
+      "args": {
+        "num_categories": 2
+      }
+    },
+    "17": {
+      "col_name": "amt_is_inflated",
+      "name": "categorical",
+      "args": {
+        "num_categories": 2
+      }
+    }
+  },
+  "high_cardinality_categories": {
+    "merchant": 693,
+    "city": 894,
+    "state": 51,
+    "job": 494
+  },
+  "model_config": "TabPC/artifacts/fraud_detection_full/attempt2/config.json"
+}

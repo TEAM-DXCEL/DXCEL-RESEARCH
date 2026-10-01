@@ -1,0 +1,33 @@
+{
+  "experiment": "EXP-007 \u00a710",
+  "method": "Zhang (2026) arXiv 2607.21636 v5 \u00a73, controlled permutation",
+  "real_path": "/home/youngseok3/Dxcel/TabDiff/data/fraud_detection/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabdiff_final_1167007.csv",
+  "matched_n": 6099,
+  "repeats": 30,
+  "seed": 42,
+  "permutation_seed": "SeedSequence([seed, 3, target, repeat])",
+  "numerical_block": [
+    "amt",
+    "lat",
+    "long",
+    "city_pop",
+    "merch_lat",
+    "merch_long",
+    "age"
+  ],
+  "categorical_block": [
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "category",
+    "gender",
+    "state",
+    "merchant",
+    "city",
+    "job"
+  ],
+  "classifier": "EXP-007 C2ST (SDMetrics loop, default XGBoost, 3-fold)",
+  "components_from": "auc_raw (not clipped at 0.5)",
+  "created_utc": "2026-09-28T07:03:37+00:00"
+}

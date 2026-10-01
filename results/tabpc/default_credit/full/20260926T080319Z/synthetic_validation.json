@@ -1,0 +1,35 @@
+{
+  "shape": [
+    24300,
+    24
+  ],
+  "column_order_valid": true,
+  "shape_valid": true,
+  "nan_cells": 0,
+  "nonnumeric_numerical_cells": 0,
+  "inf_numerical_cells": 0,
+  "target_values_valid": true,
+  "target_distribution": {
+    "0": 18930,
+    "1": 5370
+  },
+  "target_proportions": {
+    "0": 0.7790123456790123,
+    "1": 0.22098765432098766
+  },
+  "invalid_categorical_count_by_column": {
+    "SEX": 0,
+    "EDUCATION": 0,
+    "MARRIAGE": 0,
+    "PAY_0": 0,
+    "PAY_2": 0,
+    "PAY_3": 0,
+    "PAY_4": 0,
+    "PAY_5": 0,
+    "PAY_6": 0
+  },
+  "exact_duplicate_rows_within_synthetic": 4,
+  "synthetic_rows_exactly_matching_real_train": 9,
+  "basic_integrity_pass": true,
+  "ready_for_next_evaluation": true
+}

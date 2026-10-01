@@ -1,0 +1,15 @@
+{
+  "pid": 197241,
+  "command": [
+    "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+    "-u",
+    "scripts/train_real_baseline_fraud_detection.py",
+    "--train-path",
+    "TabDiff/data/fraud_detection/train.csv",
+    "--output-dir",
+    "/home/youngseok3/Dxcel/results/utility/fraud_detection/trtr_actual_train",
+    "--n-jobs",
+    "1"
+  ],
+  "log": "/home/youngseok3/Dxcel/logs/trtr_fraud_actual_train_background.log"
+}

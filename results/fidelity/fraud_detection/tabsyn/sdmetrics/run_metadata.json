@@ -1,0 +1,133 @@
+{
+  "experiment": "fraud_detection second experiment",
+  "sdmetrics_version": "0.31.1",
+  "quality_report_class": "sdmetrics.reports.quality_report.QualityReport",
+  "generate_signature": "(self, real_data, synthetic_data, metadata, verbose=True)",
+  "real_path": "/home/youngseok3/Dxcel/TabDiff/data/fraud_detection/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+  "real_rows": 1050306,
+  "synthetic_rows": 1167007,
+  "real_fraud_rows": 6099,
+  "synthetic_fraud_rows": 3758,
+  "metadata": {
+    "tables": {
+      "fraud_detection": {
+        "columns": {
+          "amt": {
+            "sdtype": "numerical"
+          },
+          "lat": {
+            "sdtype": "numerical"
+          },
+          "long": {
+            "sdtype": "numerical"
+          },
+          "city_pop": {
+            "sdtype": "numerical"
+          },
+          "merch_lat": {
+            "sdtype": "numerical"
+          },
+          "merch_long": {
+            "sdtype": "numerical"
+          },
+          "age": {
+            "sdtype": "numerical"
+          },
+          "transaction_hour": {
+            "sdtype": "categorical"
+          },
+          "transaction_weekday": {
+            "sdtype": "categorical"
+          },
+          "transaction_month": {
+            "sdtype": "categorical"
+          },
+          "merchant": {
+            "sdtype": "categorical"
+          },
+          "category": {
+            "sdtype": "categorical"
+          },
+          "gender": {
+            "sdtype": "categorical"
+          },
+          "city": {
+            "sdtype": "categorical"
+          },
+          "state": {
+            "sdtype": "categorical"
+          },
+          "job": {
+            "sdtype": "categorical"
+          },
+          "is_fraud": {
+            "sdtype": "categorical"
+          }
+        }
+      }
+    }
+  },
+  "default_thresholds": {
+    "real_correlation_threshold": 0.5,
+    "real_association_threshold": 0.3
+  },
+  "threshold0_diagnostic": {
+    "real_correlation_threshold": 0.0,
+    "real_association_threshold": 0.0
+  },
+  "pair_nan_diagnostic": {
+    "default_real_correlation_threshold": 0.5,
+    "default_real_association_threshold": 0.3,
+    "total_pairs": 136,
+    "evaluated_pairs": 26,
+    "score_nan_count": 110,
+    "threshold_excluded_pairs": 110,
+    "meets_threshold_false_count": 110,
+    "calculation_error_pairs": 0,
+    "max_abs_real_correlation": 0.9991201323302669,
+    "max_real_association": 0.9948852707026574,
+    "cause": "SDMetrics 0.31.1 applies correlation_threshold=0.5 and association_threshold=0.3 by default. Pairs below the relevant Real-data threshold are excluded from scoring and retain official NaN scores; they are not replaced by zero."
+  },
+  "external_privacy_holdout_loaded": false,
+  "external_real_test_loaded": false,
+  "c2st_evaluated": false,
+  "tstr_evaluated": false,
+  "xgboost_evaluated": false,
+  "dcr_evaluated": false,
+  "anonymeter_evaluated": false,
+  "privacy_evaluated": false,
+  "additional_tabdiff_training": false,
+  "hyperparameter_tuning": false,
+  "conditional_recomputed": false,
+  "visualizations": [
+    {
+      "report_mode": "default",
+      "property": "Column Shapes",
+      "status": "saved",
+      "path": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/sdmetrics/plots/default_column_shapes.html",
+      "error": ""
+    },
+    {
+      "report_mode": "default",
+      "property": "Column Pair Trends",
+      "status": "saved",
+      "path": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/sdmetrics/plots/default_column_pair_trends.html",
+      "error": ""
+    },
+    {
+      "report_mode": "threshold0",
+      "property": "Column Shapes",
+      "status": "saved",
+      "path": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/sdmetrics/plots/threshold0_column_shapes.html",
+      "error": ""
+    },
+    {
+      "report_mode": "threshold0",
+      "property": "Column Pair Trends",
+      "status": "saved",
+      "path": "/home/youngseok3/Dxcel/results/fidelity/fraud_detection/tabsyn/sdmetrics/plots/threshold0_column_pair_trends.html",
+      "error": ""
+    }
+  ]
+}

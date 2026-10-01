@@ -1,0 +1,42 @@
+{
+  "experiment": "EXP-007 \u00a710",
+  "method": "Zhang (2026) arXiv 2607.21636 v5 \u00a73, controlled permutation",
+  "real_path": "/home/youngseok3/Dxcel/data/processed/default_credit/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/default_credit/tabdiff_main_24300.csv",
+  "matched_n": 4937,
+  "repeats": 1,
+  "seed": 42,
+  "permutation_seed": "SeedSequence([seed, 3, target, repeat])",
+  "numerical_block": [
+    "LIMIT_BAL",
+    "AGE",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "categorical_block": [
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6"
+  ],
+  "classifier": "EXP-007 C2ST (SDMetrics loop, default XGBoost, 3-fold)",
+  "components_from": "auc_raw (not clipped at 0.5)",
+  "column_attribution": true,
+  "column_permutation_seed": "SeedSequence([seed, 4, target, repeat, column index])",
+  "created_utc": "2026-09-29T01:13:27+00:00"
+}

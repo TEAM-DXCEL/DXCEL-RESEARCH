@@ -1,0 +1,11 @@
+Rank,Table,Column 1,Column 2,Metric,Score,Percentage,Ranking Report
+1,fraud_detection,city,job,ContingencySimilarity,0.012820000000000054,1.2820000000000054,threshold=0 diagnostic; default report preserved separately
+2,fraud_detection,city,state,ContingencySimilarity,0.0710599999999999,7.10599999999999,threshold=0 diagnostic; default report preserved separately
+3,fraud_detection,merchant,category,ContingencySimilarity,0.08687999999999996,8.687999999999995,threshold=0 diagnostic; default report preserved separately
+4,fraud_detection,merchant,city,ContingencySimilarity,0.09006000000000003,9.006000000000004,threshold=0 diagnostic; default report preserved separately
+5,fraud_detection,state,job,ContingencySimilarity,0.12549999999999994,12.549999999999994,threshold=0 diagnostic; default report preserved separately
+6,fraud_detection,merchant,job,ContingencySimilarity,0.1486599999999999,14.86599999999999,threshold=0 diagnostic; default report preserved separately
+7,fraud_detection,age,city,ContingencySimilarity,0.1947199999999999,19.47199999999999,threshold=0 diagnostic; default report preserved separately
+8,fraud_detection,long,city,ContingencySimilarity,0.27676,27.676000000000002,threshold=0 diagnostic; default report preserved separately
+9,fraud_detection,merch_long,city,ContingencySimilarity,0.30301999999999996,30.301999999999996,threshold=0 diagnostic; default report preserved separately
+10,fraud_detection,lat,city,ContingencySimilarity,0.3106,31.06,threshold=0 diagnostic; default report preserved separately

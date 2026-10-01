@@ -1,0 +1,116 @@
+{
+  "real_training_path": "TabDiff/data/credit_fraud_10k/train.csv",
+  "synthetic_path": "data/synthetic/credit_fraud_10k/tabdiff_final_8000.csv",
+  "privacy_holdout_path": "data/processed/credit_card_fraud_10k/privacy_holdout.csv",
+  "external_real_test_used": false,
+  "privacy_holdout_used_for": "privacy evaluation only; no model selection or tuning",
+  "real_training_rows": 7200,
+  "synthetic_rows": 8000,
+  "privacy_holdout_rows": 1000,
+  "schema_validation": {
+    "column_order_match": true,
+    "exact_pandas_dtype_match": false,
+    "logical_metadata_type_match": true,
+    "dtype_by_dataset": {
+      "real_training": {
+        "amount": "float64",
+        "transaction_hour": "int64",
+        "merchant_category": "object",
+        "foreign_transaction": "int64",
+        "location_mismatch": "int64",
+        "device_trust_score": "float64",
+        "velocity_last_24h": "float64",
+        "cardholder_age": "float64",
+        "is_fraud": "int64"
+      },
+      "synthetic": {
+        "amount": "float64",
+        "transaction_hour": "int64",
+        "merchant_category": "object",
+        "foreign_transaction": "int64",
+        "location_mismatch": "int64",
+        "device_trust_score": "float64",
+        "velocity_last_24h": "float64",
+        "cardholder_age": "float64",
+        "is_fraud": "int64"
+      },
+      "privacy_holdout": {
+        "amount": "float64",
+        "transaction_hour": "int64",
+        "merchant_category": "object",
+        "foreign_transaction": "int64",
+        "location_mismatch": "int64",
+        "device_trust_score": "int64",
+        "velocity_last_24h": "int64",
+        "cardholder_age": "int64",
+        "is_fraud": "int64"
+      }
+    },
+    "note": "Physical pandas dtypes differ for some integer-valued numerical columns in the holdout, but all numerical fields are numeric and the SDMetrics metadata assigns the same logical types across datasets."
+  },
+  "metadata": {
+    "tables": {
+      "credit_fraud_10k": {
+        "columns": {
+          "amount": {
+            "sdtype": "numerical"
+          },
+          "device_trust_score": {
+            "sdtype": "numerical"
+          },
+          "velocity_last_24h": {
+            "sdtype": "numerical"
+          },
+          "cardholder_age": {
+            "sdtype": "numerical"
+          },
+          "transaction_hour": {
+            "sdtype": "categorical"
+          },
+          "merchant_category": {
+            "sdtype": "categorical"
+          },
+          "foreign_transaction": {
+            "sdtype": "categorical"
+          },
+          "location_mismatch": {
+            "sdtype": "categorical"
+          },
+          "is_fraud": {
+            "sdtype": "categorical"
+          }
+        }
+      }
+    }
+  },
+  "sdmetrics_version": "0.31.1",
+  "compute_breakdown_signature": "(real_training_data, synthetic_data, real_validation_data, metadata, table_name, num_rows_subsample=None, num_iterations=1)",
+  "num_rows_subsample": 1000,
+  "num_iterations": 20,
+  "seed": 42,
+  "official_api_returns_iteration_values": false,
+  "official_api_warnings": [
+    "Your real_validation_data contains 1000 rows while your real_training_data contains 7200 rows. For most accurate results, we recommend that the validation data at least half the size of the training data."
+  ],
+  "single_iteration_sanity_warnings": [
+    "Your real_validation_data contains 1000 rows while your real_training_data contains 7200 rows. For most accurate results, we recommend that the validation data at least half the size of the training data."
+  ],
+  "interpretation": {
+    "higher_score": "lower overfitting risk according to SDMetrics DCR Overfitting Protection",
+    "lower_score": "synthetic data is more biased toward training proximity than holdout proximity",
+    "not_formal_dp": true,
+    "distance_based_indicator_only": true
+  },
+  "not_run": [
+    "DCRBaselineProtection",
+    "Singling-Out",
+    "Linkability",
+    "Inference",
+    "Anonymeter",
+    "Membership Inference Attack",
+    "External Real Test",
+    "additional TabDiff training",
+    "additional synthetic generation",
+    "hyperparameter tuning"
+  ]
+}

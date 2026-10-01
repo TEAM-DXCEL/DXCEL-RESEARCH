@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560">
+<style>text{font-family:Arial,sans-serif;font-size:13px}.title{font-size:18px;font-weight:600}.axis{stroke:#444;stroke-width:1}.grid{stroke:#dddddd;stroke-width:1}.real{fill:#4C78A8;stroke:#315f8a}.synthetic{fill:#F58518;stroke:#bd5d00}.line-real{fill:none;stroke:#4C78A8;stroke-width:2}.line-synthetic{fill:none;stroke:#F58518;stroke-width:2}</style>
+<text x="60" y="28" class="title">Fraud conditional gender: Real vs Synthetic category proportions</text>
+<line x1="250.00" y1="55" x2="250.00" y2="485" class="grid"/>
+<text x="238.00" y="515">0</text>
+<line x1="528.75" y1="55" x2="528.75" y2="485" class="grid"/>
+<text x="516.75" y="515">0.133</text>
+<line x1="807.50" y1="55" x2="807.50" y2="485" class="grid"/>
+<text x="795.50" y="515">0.267</text>
+<line x1="1086.25" y1="55" x2="1086.25" y2="485" class="grid"/>
+<text x="1074.25" y="515">0.4</text>
+<line x1="1365.00" y1="55" x2="1365.00" y2="485" class="grid"/>
+<text x="1353.00" y="515">0.533</text>
+<text x="242" y="166.50" text-anchor="end">M</text>
+<rect x="250" y="101.30" width="1049.74" height="60.20" class="real" opacity="0.78"/>
+<rect x="250" y="163.50" width="975.90" height="60.20" class="synthetic" opacity="0.78"/>
+<text x="242" y="381.50" text-anchor="end">F</text>
+<rect x="250" y="316.30" width="1041.17" height="60.20" class="real" opacity="0.78"/>
+<rect x="250" y="378.50" width="1115.00" height="60.20" class="synthetic" opacity="0.78"/>
+<rect x="1150" y="35" width="13" height="13" class="real"/><text x="1170" y="47">Real</text>
+<rect x="1230" y="35" width="13" height="13" class="synthetic"/><text x="1250" y="47">Synthetic</text>
+<text x="250" y="542">Real top 20 categories; proportions use full data</text>
+</svg>

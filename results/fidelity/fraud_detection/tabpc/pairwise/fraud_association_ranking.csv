@@ -1,0 +1,17 @@
+rank_by_absolute_difference,target,feature,association_definition,real_association,synthetic_association,absolute_difference,association_type
+1,is_fraud,city,Cramer's V,0.2809305351151329,0.15212309222338916,0.12880744289174373,categorical
+2,is_fraud,job,Cramer's V,0.17175195147285263,0.07666239052358811,0.09508956094926452,categorical
+3,is_fraud,transaction_hour,Cramer's V,0.1188644978910107,0.08188336827036866,0.03698112962064204,categorical
+4,is_fraud,transaction_month,Cramer's V,0.01914807642506931,0.002806566387926004,0.016341510037143306,categorical
+5,is_fraud,state,Cramer's V,0.0413203652355888,0.029736433648741446,0.011583931586847358,categorical
+6,is_fraud,transaction_weekday,Cramer's V,0.011783676176194887,0.0009311287494786795,0.010852547426716208,categorical
+7,is_fraud,age,Pearson correlation with binary target (point-biserial equivalent),0.012066674028478707,0.004054005204061708,0.008012668824416999,numerical
+8,is_fraud,amt,Pearson correlation with binary target (point-biserial equivalent),0.2222963515391689,0.21557065850740564,0.0067256930317632635,numerical
+9,is_fraud,gender,Cramer's V,0.007557368887858366,0.00207651317056891,0.005480855717289456,categorical
+10,is_fraud,city_pop,Pearson correlation with binary target (point-biserial equivalent),0.0026537386210510206,-1.613830052103689e-05,0.0026698769215720577,numerical
+11,is_fraud,merch_long,Pearson correlation with binary target (point-biserial equivalent),0.0021616810573676804,0.00038487124651565935,0.001776809810852021,numerical
+12,is_fraud,long,Pearson correlation with binary target (point-biserial equivalent),0.002158152404179567,0.0004435864847915319,0.001714565919388035,numerical
+13,is_fraud,category,Cramer's V,0.07056186356538129,0.06967790555926381,0.0008839580061174718,categorical
+14,is_fraud,lat,Pearson correlation with binary target (point-biserial equivalent),0.001735722702542164,0.0010378117481981836,0.0006979109543439805,numerical
+15,is_fraud,merch_lat,Pearson correlation with binary target (point-biserial equivalent),0.001588215500767581,0.0012540769651620044,0.0003341385356055767,numerical
+16,is_fraud,merchant,Cramer's V,0.07400177270470606,0.07388568864585073,0.00011608405885533968,categorical

@@ -1,0 +1,162 @@
+{
+  "analysis": "fraud_detection DCR Baseline Protection",
+  "started_at_utc": "2026-09-30T11:31:40.600838+00:00",
+  "finished_at_utc": "2026-09-30T11:35:09.425928+00:00",
+  "total_runtime_seconds": 208.8250478412956,
+  "official_main_runtime_seconds": 94.84178459923714,
+  "stability_runtime_seconds": 109.75986079312861,
+  "peak_rss_gib_observed": 1.5445556640625,
+  "real_path": "TabDiff/data/fraud_detection/train.csv",
+  "synthetic_path": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabsyn_main_1167007.csv",
+  "privacy_holdout_used": false,
+  "external_real_test_used": false,
+  "real_summary": {
+    "rows": 1050306,
+    "normal_count": 1044207,
+    "fraud_count": 6099,
+    "fraud_ratio": 0.0058068791380797595
+  },
+  "synthetic_summary": {
+    "rows": 1167007,
+    "normal_count": 1163249,
+    "fraud_count": 3758,
+    "fraud_ratio": 0.0032202034777854805
+  },
+  "schema_validation": {
+    "column_order_match": true,
+    "exact_pandas_dtype_match": true,
+    "logical_metadata_type_match": true,
+    "real_dtypes": {
+      "amt": "float64",
+      "lat": "float64",
+      "long": "float64",
+      "city_pop": "float64",
+      "merch_lat": "float64",
+      "merch_long": "float64",
+      "age": "float64",
+      "transaction_hour": "int64",
+      "transaction_weekday": "int64",
+      "transaction_month": "int64",
+      "merchant": "object",
+      "category": "object",
+      "gender": "object",
+      "city": "object",
+      "state": "object",
+      "job": "object",
+      "is_fraud": "int64"
+    },
+    "synthetic_dtypes": {
+      "amt": "float64",
+      "lat": "float64",
+      "long": "float64",
+      "city_pop": "float64",
+      "merch_lat": "float64",
+      "merch_long": "float64",
+      "age": "float64",
+      "transaction_hour": "int64",
+      "transaction_weekday": "int64",
+      "transaction_month": "int64",
+      "merchant": "object",
+      "category": "object",
+      "gender": "object",
+      "city": "object",
+      "state": "object",
+      "job": "object",
+      "is_fraud": "int64"
+    }
+  },
+  "metadata": {
+    "tables": {
+      "fraud_detection": {
+        "columns": {
+          "amt": {
+            "sdtype": "numerical"
+          },
+          "lat": {
+            "sdtype": "numerical"
+          },
+          "long": {
+            "sdtype": "numerical"
+          },
+          "city_pop": {
+            "sdtype": "numerical"
+          },
+          "merch_lat": {
+            "sdtype": "numerical"
+          },
+          "merch_long": {
+            "sdtype": "numerical"
+          },
+          "age": {
+            "sdtype": "numerical"
+          },
+          "transaction_hour": {
+            "sdtype": "categorical"
+          },
+          "transaction_weekday": {
+            "sdtype": "categorical"
+          },
+          "transaction_month": {
+            "sdtype": "categorical"
+          },
+          "merchant": {
+            "sdtype": "categorical"
+          },
+          "category": {
+            "sdtype": "categorical"
+          },
+          "gender": {
+            "sdtype": "categorical"
+          },
+          "city": {
+            "sdtype": "categorical"
+          },
+          "state": {
+            "sdtype": "categorical"
+          },
+          "job": {
+            "sdtype": "categorical"
+          },
+          "is_fraud": {
+            "sdtype": "categorical"
+          }
+        }
+      }
+    }
+  },
+  "sdmetrics_version": "0.31.1",
+  "compute_breakdown_signature": "(real_data, synthetic_data, metadata, table_name, num_rows_subsample=None, num_iterations=1)",
+  "num_rows_subsample": 1000,
+  "num_iterations": 20,
+  "seed": 42,
+  "public_seed_argument": false,
+  "runtime_class_seed_attribute": "DCRBaselineProtection._seed",
+  "runtime_class_seed_value": 42,
+  "official_api_warnings": [],
+  "stability_warnings": [],
+  "official_subsample_behavior": "Each official iteration samples num_rows_subsample rows from real and synthetic inputs and from an internally generated random table.",
+  "previous_overfitting_result": {
+    "score": 0.9684,
+    "closer_to_training": 0.49715,
+    "closer_to_holdout": 0.50285
+  },
+  "interpretation": {
+    "higher_score": "synthetic is less close to real than random baseline",
+    "lower_score": "synthetic is closer to real than random baseline",
+    "distance_based_indicator_only": true,
+    "formal_privacy_guarantee": false,
+    "fraud_only_dcr": false
+  },
+  "not_performed": [
+    "Privacy Holdout",
+    "External Real Test",
+    "Singling-Out",
+    "Linkability",
+    "Inference",
+    "fraud-only DCR",
+    "additional synthetic generation",
+    "hyperparameter tuning",
+    "aggregate privacy score"
+  ],
+  "python_version": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]"
+}

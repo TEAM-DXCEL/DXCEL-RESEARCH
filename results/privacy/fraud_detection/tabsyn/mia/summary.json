@@ -1,0 +1,35 @@
+{
+  "model": "tabsyn",
+  "attack": "negative nearest-synthetic full-reference mixed-type DCR",
+  "roc_auc": 0.4964223888888889,
+  "bootstrap_95pct_ci": [
+    0.4816941138888889,
+    0.5116746652777777
+  ],
+  "tpr_at_fpr_le_1pct": 0.012666666666666666,
+  "tpr_at_fpr_le_5pct": 0.049666666666666665,
+  "member_rows": 3000,
+  "nonmember_rows": 3000,
+  "synthetic_reference_rows": 1167007,
+  "member_control_class_counts": {
+    "0": 2984,
+    "1": 16
+  },
+  "excluded_exposed_control_rows": 0,
+  "query_indices_sha256": "59aac13b5d9a1020d3c35ddcc76b2b650db5e4b30b430794d3d1335830f53b38",
+  "distance_uses_target_column": true,
+  "seed": 42,
+  "bootstrap_replicates": 1000,
+  "official_small_case_max_abs_error": 3.4730719744580085e-08,
+  "gpu_float32_distance": true,
+  "full_reference": true,
+  "threshold_tuning": false,
+  "seconds": 3.8538331585004926,
+  "input_sha256": {
+    "train": "32479f10ef93ac5ba8fd044d2584bc39ef39d1979e561f8f4613ca3429a0bab9",
+    "validation": "bcb0d5b3387f031d8700637f017d31c1c6363175dcd009182e3bff4793326842",
+    "holdout": "b8548c4973b0c8588f37c85d082cc7aac4b127a225f7024924e4a36362963b81",
+    "synthetic": "d36ca029f3a14c421ecce53b879f46520b3c396d3d07793d559fe33257317d38"
+  },
+  "completed_at_utc": "2026-10-01T00:45:11.259691+00:00"
+}

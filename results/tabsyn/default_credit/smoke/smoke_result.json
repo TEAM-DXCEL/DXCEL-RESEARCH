@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "purpose": "integration smoke only; not full training or final synthetic data",
+  "source_modified": false,
+  "python": "3.10.21",
+  "torch": "2.0.1+cu117",
+  "torch_cuda": "11.7",
+  "cuda_available": true,
+  "visible_gpu": "NVIDIA RTX 6000 Ada Generation",
+  "seed": 42,
+  "preprocess_train_num": [
+    24300,
+    14
+  ],
+  "preprocess_train_cat_plus_target": [
+    24300,
+    10
+  ],
+  "category_cardinalities_with_target": [
+    2,
+    2,
+    7,
+    4,
+    11,
+    11,
+    11,
+    11,
+    10,
+    10
+  ],
+  "vae_params": 8375,
+  "diffusion_params": 10690656,
+  "vae_losses_two_steps": [
+    5.922603130340576,
+    6.156131744384766
+  ],
+  "diffusion_losses_two_steps": [
+    0.6867135167121887,
+    0.705975353717804
+  ],
+  "vae_checkpoint": "/home/youngseok3/Dxcel/results/tabsyn/default_credit/smoke/vae_smoke.pt",
+  "diffusion_checkpoint": "/home/youngseok3/Dxcel/results/tabsyn/default_credit/smoke/diffusion_smoke.pt",
+  "synthetic_sample": "/home/youngseok3/Dxcel/results/tabsyn/default_credit/smoke/synthetic_smoke_100.csv",
+  "synthetic_shape": [
+    100,
+    24
+  ],
+  "synthetic_target_counts": {
+    "0": 38,
+    "1": 62
+  },
+  "elapsed_seconds": 1.5696312999352813
+}

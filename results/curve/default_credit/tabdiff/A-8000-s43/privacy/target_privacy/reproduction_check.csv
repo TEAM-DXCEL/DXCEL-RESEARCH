@@ -1,0 +1,2 @@
+model,labels_equal,target_equal,max_abs_distance_diff,auc_recomputed,auc_saved
+A-8000-s43,True,True,9.996344030316351e-17,0.5276814484011443,0.5276814484011443

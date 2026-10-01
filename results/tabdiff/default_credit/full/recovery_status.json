@@ -1,0 +1,6 @@
+{
+  "stage": "failed",
+  "time": "2026-09-27T08:46:22.364139+00:00",
+  "error": "Parallel job failed for a different reason: tabdiff sampling_and_official_internal_diagnostics exited 1; see /home/youngseok3/Dxcel/logs/tabdiff_default_full.log",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/youngseok3/Dxcel/scripts/recover_tabdiff_default_postprocess.py\", line 79, in <module>\n    main()\n  File \"/home/youngseok3/Dxcel/scripts/recover_tabdiff_default_postprocess.py\", line 49, in main\n    raise RuntimeError(f\"Parallel job failed for a different reason: {parallel.get('error')}\")\nRuntimeError: Parallel job failed for a different reason: tabdiff sampling_and_official_internal_diagnostics exited 1; see /home/youngseok3/Dxcel/logs/tabdiff_default_full.log\n"
+}

@@ -1,0 +1,12 @@
+{
+  "pid": 197906,
+  "gpu_physical": 2,
+  "command": [
+    "/home/youngseok3/.conda/envs/tabdiff/bin/python",
+    "-u",
+    "scripts/run_tabdiff_best_ema_fraud.py"
+  ],
+  "log": "/home/youngseok3/Dxcel/logs/tabdiff_fraud_best_ema_background.log",
+  "seed": 42,
+  "previous_incomplete_pid": 195561
+}

@@ -1,0 +1,81 @@
+{
+  "created_at_utc": "2026-09-29T05:48:01.259464+00:00",
+  "project_root": "/home/youngseok3/Dxcel",
+  "real_reference": "/home/youngseok3/Dxcel/TabDiff/data/fraud_detection/train.csv",
+  "synthetic": "/home/youngseok3/Dxcel/data/synthetic/fraud_detection/tabpc_main_best_1167007.csv",
+  "real_reference_role": "Actual TabDiff Train subset only",
+  "real_rows": 1050306,
+  "synthetic_rows": 1167007,
+  "columns": [
+    "amt",
+    "lat",
+    "long",
+    "city_pop",
+    "merch_lat",
+    "merch_long",
+    "age",
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "merchant",
+    "category",
+    "gender",
+    "city",
+    "state",
+    "job",
+    "is_fraud"
+  ],
+  "numerical_columns": [
+    "amt",
+    "lat",
+    "long",
+    "city_pop",
+    "merch_lat",
+    "merch_long",
+    "age"
+  ],
+  "categorical_feature_columns": [
+    "transaction_hour",
+    "transaction_weekday",
+    "transaction_month",
+    "merchant",
+    "category",
+    "gender",
+    "city",
+    "state",
+    "job"
+  ],
+  "target": "is_fraud",
+  "random_seed": 42,
+  "metrics_use_full_data": true,
+  "plots_use_sample": true,
+  "privacy_holdout_loaded": false,
+  "external_real_test_loaded": false,
+  "restricted_followup_evaluations_run": false,
+  "evaluation_scope": "marginal fidelity only",
+  "packages": {
+    "python": "3.10.19",
+    "pandas": "2.3.3",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3"
+  },
+  "plot_info": {
+    "plot_sample_size_per_dataset": 100000,
+    "plot_random_seed": 42,
+    "numerical_plot_count": 14,
+    "categorical_plot_count": 10,
+    "plot_format": "SVG generated without matplotlib; metrics use full data"
+  },
+  "output_files": [
+    "numerical_marginal.csv",
+    "categorical_marginal.csv",
+    "categorical_distributions.csv",
+    "target_distribution.csv",
+    "marginal_summary.csv",
+    "numerical_ranking.csv",
+    "categorical_ranking.csv",
+    "range_diagnostics.csv",
+    "run_metadata.json",
+    "plots/"
+  ]
+}

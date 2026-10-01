@@ -1,0 +1,3 @@
+model,target,synthetic_rows,exact_match_rows,exact_match_rate
+B-q05,0,19272,0,0.0
+B-q05,1,5028,0,0.0

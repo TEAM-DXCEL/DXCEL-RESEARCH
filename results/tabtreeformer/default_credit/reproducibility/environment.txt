@@ -1,0 +1,20 @@
+Audit date: 2026-09-27 UTC
+Repository: https://github.com/li-jiayu-ljy/tabtreeformer
+Local worktree content: c080cf03a72ae3a4c18dd1d6510f0bd4893b349f
+Local .git/HEAD: c080cf03a72ae3a4c18dd1d6510f0bd4893b349f (detached checkout)
+Local main ref: 8c4933482dd8338b91d6baaa94b3cf0b00411f28
+origin/main packed ref: 8c4933482dd8338b91d6baaa94b3cf0b00411f28
+git binary: unavailable; official GitHub commits/compare API used for history/diff inspection
+Python: 3.10.21 (/home/youngseok3/.conda/envs/tabtreeformer/bin/python)
+PyTorch: 2.5.1+cu124; PyTorch CUDA: 12.4; cuda available: True
+GPU name visible in environment: NVIDIA RTX 6000 Ada Generation
+Transformers: 4.46.3
+LightGBM: 4.7.0
+Optuna: 5.0.0
+scikit-learn: 1.7.2 (actually loaded from /home/youngseok3/.local/lib/python3.10/site-packages, not the conda env)
+Pandas: 2.3.3
+Audit computation: CPU only; no GPU allocation, no full training
+Input inspected: fixed Train and reversible TabTreeFormer Train serialization, 24,300 rows
+External Test read: no
+Original official source modified: no
+Patch applied: none; therefore no patch.diff

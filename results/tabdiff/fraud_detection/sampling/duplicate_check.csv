@@ -1,0 +1,4 @@
+check,count,denominator,interpretation
+synthetic_exact_duplicate_rows_after_first,0,1167007,sanity check only; not a privacy metric
+synthetic_unique_rows,1167007,1167007,sanity check only
+synthetic_rows_exactly_matching_actual_train_hash,0,1167007,hash-based exact-row sanity check only; not DCR/privacy evaluation

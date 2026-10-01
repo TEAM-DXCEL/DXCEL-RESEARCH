@@ -1,0 +1,7 @@
+array,shape,dtype,nan_count,inf_count,rows,columns
+X_num_train.npy,"[1050306, 7]",float32,0,0,1050306,7
+X_cat_train.npy,"[1050306, 9]",object,0,0,1050306,9
+y_train.npy,"[1050306, 1]",int64,0,0,1050306,1
+X_num_test.npy,"[116701, 7]",float32,0,0,116701,7
+X_cat_test.npy,"[116701, 9]",object,0,0,116701,9
+y_test.npy,"[116701, 1]",int64,0,0,116701,1

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<style>text{font-family:Arial,sans-serif;font-size:13px}.title{font-size:18px;font-weight:600}.axis{stroke:#444;stroke-width:1}.grid{stroke:#dddddd;stroke-width:1}.real{fill:#4C78A8;stroke:#315f8a}.synthetic{fill:#F58518;stroke:#bd5d00}.line-real{fill:none;stroke:#4C78A8;stroke-width:2}.line-synthetic{fill:none;stroke:#F58518;stroke-width:2}</style>
+<text x="60" y="28" class="title">amt: Real vs Synthetic histogram (plot sample)</text>
+<line x1="70" y1="55.00" x2="1170" y2="55.00" class="grid"/>
+<text x="8" y="59.00">0.9927</text>
+<line x1="70" y1="155.00" x2="1170" y2="155.00" class="grid"/>
+<text x="8" y="159.00">0.7445</text>
+<line x1="70" y1="255.00" x2="1170" y2="255.00" class="grid"/>
+<text x="8" y="259.00">0.4963</text>
+<line x1="70" y1="355.00" x2="1170" y2="355.00" class="grid"/>
+<text x="8" y="359.00">0.2482</text>
+<line x1="70" y1="455.00" x2="1170" y2="455.00" class="grid"/>
+<text x="8" y="459.00">0</text>
+<rect x="70.00" y="55.00" width="13.75" height="400.00" class="real" opacity="0.72"/>
+<rect x="83.75" y="55.52" width="13.75" height="399.48" class="synthetic" opacity="0.72"/>
+<rect x="97.50" y="452.61" width="13.75" height="2.39" class="real" opacity="0.72"/>
+<rect x="111.25" y="452.43" width="13.75" height="2.57" class="synthetic" opacity="0.72"/>
+<rect x="125.00" y="454.73" width="13.75" height="0.27" class="real" opacity="0.72"/>
+<rect x="138.75" y="454.80" width="13.75" height="0.20" class="synthetic" opacity="0.72"/>
+<rect x="152.50" y="454.87" width="13.75" height="0.13" class="real" opacity="0.72"/>
+<rect x="166.25" y="455.00" width="13.75" height="0.00" class="synthetic" opacity="0.72"/>
+<rect x="180.00" y="454.94" width="13.75" height="0.06" class="real" opacity="0.72"/>
+<rect x="193.75" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="207.50" y="454.94" width="13.75" height="0.06" class="real" opacity="0.72"/>
+<rect x="221.25" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="235.00" y="454.99" width="13.75" height="0.01" class="real" opacity="0.72"/>
+<rect x="248.75" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="262.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="276.25" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="290.00" y="454.99" width="13.75" height="0.01" class="real" opacity="0.72"/>
+<rect x="303.75" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="317.50" y="454.99" width="13.75" height="0.01" class="real" opacity="0.72"/>
+<rect x="331.25" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="345.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="358.75" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="372.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="386.25" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="400.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="413.75" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="427.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="441.25" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="455.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="468.75" y="455.00" width="13.75" height="0.00" class="synthetic" opacity="0.72"/>
+<rect x="482.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="496.25" y="455.00" width="13.75" height="0.00" class="synthetic" opacity="0.72"/>
+<rect x="510.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="523.75" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="537.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="551.25" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="565.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="578.75" y="455.00" width="13.75" height="0.00" class="synthetic" opacity="0.72"/>
+<rect x="592.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="606.25" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="620.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="633.75" y="454.97" width="13.75" height="0.03" class="synthetic" opacity="0.72"/>
+<rect x="647.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="661.25" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="675.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="688.75" y="455.00" width="13.75" height="0.00" class="synthetic" opacity="0.72"/>
+<rect x="702.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="716.25" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="730.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="743.75" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="757.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="771.25" y="455.00" width="13.75" height="0.00" class="synthetic" opacity="0.72"/>
+<rect x="785.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="798.75" y="455.00" width="13.75" height="0.00" class="synthetic" opacity="0.72"/>
+<rect x="812.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="826.25" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="840.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="853.75" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="867.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="881.25" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="895.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="908.75" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="922.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="936.25" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="950.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="963.75" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="977.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="991.25" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="1005.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="1018.75" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="1032.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="1046.25" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="1060.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="1073.75" y="454.98" width="13.75" height="0.02" class="synthetic" opacity="0.72"/>
+<rect x="1087.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="1101.25" y="454.99" width="13.75" height="0.01" class="synthetic" opacity="0.72"/>
+<rect x="1115.00" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="1128.75" y="454.97" width="13.75" height="0.03" class="synthetic" opacity="0.72"/>
+<rect x="1142.50" y="455.00" width="13.75" height="0.00" class="real" opacity="0.72"/>
+<rect x="1156.25" y="454.78" width="13.75" height="0.22" class="synthetic" opacity="0.72"/>
+<line x1="70" y1="455" x2="1170" y2="455" class="axis"/>
+<line x1="70" y1="55" x2="70" y2="455" class="axis"/>
+<text x="70" y="492">1</text>
+<text x="1110" y="492">27390</text>
+<rect x="950" y="35" width="13" height="13" class="real"/><text x="970" y="47">Real</text>
+<rect x="1030" y="35" width="13" height="13" class="synthetic"/><text x="1050" y="47">Synthetic</text>
+</svg>
