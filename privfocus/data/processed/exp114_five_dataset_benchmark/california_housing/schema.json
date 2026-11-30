@@ -1,0 +1,92 @@
+{
+  "dataset": "california_housing",
+  "columns": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude",
+    "MedHouseVal"
+  ],
+  "fields": {
+    "MedInc": {
+      "type": "float",
+      "min": 0,
+      "max": 20,
+      "c0_log": false,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "HouseAge": {
+      "type": "float",
+      "min": 0,
+      "max": 100,
+      "c0_log": false,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "AveRooms": {
+      "type": "float",
+      "min": 0,
+      "max": 1000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "AveBedrms": {
+      "type": "float",
+      "min": 0,
+      "max": 1000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "Population": {
+      "type": "float",
+      "min": 0,
+      "max": 100000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "AveOccup": {
+      "type": "float",
+      "min": 0,
+      "max": 10000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "Latitude": {
+      "type": "float",
+      "min": 32,
+      "max": 42,
+      "c0_log": false,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "Longitude": {
+      "type": "float",
+      "min": -125,
+      "max": -114,
+      "c0_log": false,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "MedHouseVal": {
+      "type": "float",
+      "min": 0,
+      "max": 6,
+      "c0_log": false,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    }
+  },
+  "target": "MedHouseVal",
+  "task": "regression",
+  "dropped": [],
+  "domain_selection": "Public codebooks + fixed clipping constants, no private min/max fit"
+}

@@ -1,0 +1,15 @@
+{
+ "age": 32,
+ "workclass": 10,
+ "education": 18,
+ "marital-status": 9,
+ "occupation": 16,
+ "relationship": 8,
+ "race": 7,
+ "sex": 4,
+ "capital-gain": 23,
+ "capital-loss": 30,
+ "hours-per-week": 32,
+ "native-country": 43,
+ "income": 2
+}

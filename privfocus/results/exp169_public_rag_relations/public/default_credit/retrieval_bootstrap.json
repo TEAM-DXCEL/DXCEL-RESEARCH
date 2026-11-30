@@ -1,0 +1,235 @@
+{
+  "method": "BM25 only; BGE-M3/RRF pending",
+  "queries": [
+    {
+      "column": "LIMIT_BAL",
+      "query": "LIMIT_BAL X1 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.386104530904035
+        ]
+      ]
+    },
+    {
+      "column": "SEX",
+      "query": "SEX X2 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          0.9340327027655222
+        ]
+      ]
+    },
+    {
+      "column": "EDUCATION",
+      "query": "EDUCATION X3 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.046116627097385
+        ]
+      ]
+    },
+    {
+      "column": "MARRIAGE",
+      "query": "MARRIAGE X4 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          0.9340327027655222
+        ]
+      ]
+    },
+    {
+      "column": "AGE",
+      "query": "AGE X5 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.046116627097385
+        ]
+      ]
+    },
+    {
+      "column": "PAY_0",
+      "query": "PAY_0 X6 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.992121017838138
+        ]
+      ]
+    },
+    {
+      "column": "PAY_2",
+      "query": "PAY_2 X7 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          2.0768066495555457
+        ]
+      ]
+    },
+    {
+      "column": "PAY_3",
+      "query": "PAY_3 X8 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.9014958961134014
+        ]
+      ]
+    },
+    {
+      "column": "PAY_4",
+      "query": "PAY_4 X9 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.8277312621514064
+        ]
+      ]
+    },
+    {
+      "column": "PAY_5",
+      "query": "PAY_5 X10 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.635943213850219
+        ]
+      ]
+    },
+    {
+      "column": "PAY_6",
+      "query": "PAY_6 X11 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.8003329695369512
+        ]
+      ]
+    },
+    {
+      "column": "BILL_AMT1",
+      "query": "BILL_AMT1 X12 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.9014958961134014
+        ]
+      ]
+    },
+    {
+      "column": "BILL_AMT2",
+      "query": "BILL_AMT2 X13 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.8713194549471308
+        ]
+      ]
+    },
+    {
+      "column": "BILL_AMT3",
+      "query": "BILL_AMT3 X14 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.759235530615268
+        ]
+      ]
+    },
+    {
+      "column": "BILL_AMT4",
+      "query": "BILL_AMT4 X15 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.759235530615268
+        ]
+      ]
+    },
+    {
+      "column": "BILL_AMT5",
+      "query": "BILL_AMT5 X16 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.759235530615268
+        ]
+      ]
+    },
+    {
+      "column": "BILL_AMT6",
+      "query": "BILL_AMT6 X17 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.9014958961134014
+        ]
+      ]
+    },
+    {
+      "column": "PAY_AMT1",
+      "query": "PAY_AMT1 X18 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.9014958961134014
+        ]
+      ]
+    },
+    {
+      "column": "PAY_AMT2",
+      "query": "PAY_AMT2 X19 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.8713194549471308
+        ]
+      ]
+    },
+    {
+      "column": "PAY_AMT3",
+      "query": "PAY_AMT3 X20 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.759235530615268
+        ]
+      ]
+    },
+    {
+      "column": "PAY_AMT4",
+      "query": "PAY_AMT4 X21 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.759235530615268
+        ]
+      ]
+    },
+    {
+      "column": "PAY_AMT5",
+      "query": "PAY_AMT5 X22 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.759235530615268
+        ]
+      ]
+    },
+    {
+      "column": "PAY_AMT6",
+      "query": "PAY_AMT6 X23 definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci350_variables:000",
+          1.9014958961134014
+        ]
+      ]
+    }
+  ]
+}

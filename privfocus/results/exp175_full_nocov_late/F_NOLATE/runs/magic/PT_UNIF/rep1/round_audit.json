@@ -1,0 +1,629 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "fConc",
+   "fConc1"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.0013575685751538147,
+  "dp_model_change": 19115.86328125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "fSize",
+   "fConc"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.0014821161508559995,
+  "dp_model_change": 15139.509765625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "fWidth",
+   "fConc"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.0016066637265581842,
+  "dp_model_change": 13016.36328125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "fLength",
+   "fConc"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.001731211302260369,
+  "dp_model_change": 12402.248046875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 5,
+  "clique": [
+   "fLength",
+   "fM3Long"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.0018557588779625537,
+  "dp_model_change": 11460.3125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 6,
+  "clique": [
+   "fLength",
+   "fAsym"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.0019803064536647384,
+  "dp_model_change": 9135.728515625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 7,
+  "clique": [
+   "fWidth",
+   "fM3Trans"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.002104854029366923,
+  "dp_model_change": 9032.103515625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 8,
+  "clique": [
+   "fLength",
+   "fDist"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.002229401605069108,
+  "dp_model_change": 7080.310546875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 9,
+  "clique": [
+   "fAlpha",
+   "class"
+  ],
+  "level": null,
+  "cells": 62,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.0023539491807712926,
+  "dp_model_change": 6987.8046875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 10,
+  "clique": [
+   "fLength",
+   "fAlpha"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.0024784967564734773,
+  "dp_model_change": 6707.5439453125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 11,
+  "clique": [
+   "fAsym",
+   "fM3Long"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.002603044332175662,
+  "dp_model_change": 5877.314453125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 12,
+  "clique": [
+   "fWidth",
+   "fM3Long"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.002727591907877847,
+  "dp_model_change": 4177.83984375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 13,
+  "clique": [
+   "fAsym",
+   "class"
+  ],
+  "level": null,
+  "cells": 48,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.0028521394835800316,
+  "dp_model_change": 3377.595703125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 14,
+  "clique": [
+   "fDist"
+  ],
+  "level": null,
+  "cells": 32,
+  "sigma": 66.78764163740922,
+  "selection_rho": 1.2454757570218484e-05,
+  "measurement_rho": 0.00011209281813196636,
+  "rho_used": 0.0029766870592822163,
+  "dp_model_change": 861.3287353515625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 15,
+  "clique": [
+   "fConc",
+   "fConc1"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.0034748773620909557,
+  "dp_model_change": 9710.779296875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 16,
+  "clique": [
+   "fLength",
+   "fSize"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.003973067664899695,
+  "dp_model_change": 3715.76416015625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 17,
+  "clique": [
+   "fWidth",
+   "class"
+  ],
+  "level": null,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.0044712579677084335,
+  "dp_model_change": 3175.580810546875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 18,
+  "clique": [
+   "fSize",
+   "class"
+  ],
+  "level": null,
+  "cells": 56,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.0049694482705171725,
+  "dp_model_change": 3195.55810546875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 19,
+  "clique": [
+   "fLength",
+   "fAlpha"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.005467638573325911,
+  "dp_model_change": 2174.343505859375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 20,
+  "clique": [
+   "fLength",
+   "fDist"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.00596582887613465,
+  "dp_model_change": 2426.86962890625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 21,
+  "clique": [
+   "fM3Trans",
+   "class"
+  ],
+  "level": null,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.006464019178943389,
+  "dp_model_change": 2682.70361328125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 22,
+  "clique": [
+   "fSize",
+   "fConc1"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.006962209481752128,
+  "dp_model_change": 2485.30029296875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 23,
+  "clique": [
+   "fLength",
+   "fM3Long"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.007460399784560867,
+  "dp_model_change": 7505.3896484375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 24,
+  "clique": [
+   "fWidth",
+   "fSize"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.007958590087369606,
+  "dp_model_change": 2534.2314453125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 25,
+  "clique": [
+   "fM3Long",
+   "class"
+  ],
+  "level": null,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.008456780390178345,
+  "dp_model_change": 2269.519287109375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 26,
+  "clique": [
+   "fAsym",
+   "fDist"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.008954970692987084,
+  "dp_model_change": 2749.8466796875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 27,
+  "clique": [
+   "fLength",
+   "fConc"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.009453160995795823,
+  "dp_model_change": 1710.5718994140625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 28,
+  "clique": [
+   "fLength",
+   "fWidth"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.009951351298604562,
+  "dp_model_change": 2515.23291015625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 29,
+  "clique": [
+   "fConc"
+  ],
+  "level": null,
+  "cells": 26,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.0104495416014133,
+  "dp_model_change": 758.5348510742188,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 30,
+  "clique": [
+   "fAlpha",
+   "fDist"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.01094773190422204,
+  "dp_model_change": 2635.809326171875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 31,
+  "clique": [
+   "fAsym",
+   "class"
+  ],
+  "level": null,
+  "cells": 48,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.011445922207030779,
+  "dp_model_change": 1322.0517578125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 32,
+  "clique": [
+   "fLength",
+   "fAsym"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 33.39382081870461,
+  "selection_rho": 4.981903028087394e-05,
+  "measurement_rho": 0.00044837127252786543,
+  "rho_used": 0.011944112509839518,
+  "dp_model_change": 1604.61328125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 33,
+  "clique": [
+   "fWidth",
+   "fM3Trans"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 16.696910409352306,
+  "selection_rho": 0.00019927612112349575,
+  "measurement_rho": 0.0017934850901114617,
+  "rho_used": 0.013936873721074475,
+  "dp_model_change": 6255.49462890625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 34,
+  "clique": [
+   "fWidth",
+   "fConc"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 16.696910409352306,
+  "selection_rho": 0.00019927612112349575,
+  "measurement_rho": 0.0017934850901114617,
+  "rho_used": 0.015929634932309433,
+  "dp_model_change": 5436.48974609375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 35,
+  "clique": [
+   "fAsym",
+   "fM3Long"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 16.696910409352306,
+  "selection_rho": 0.00019927612112349575,
+  "measurement_rho": 0.0017934850901114617,
+  "rho_used": 0.017922396143544392,
+  "dp_model_change": 1841.649169921875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 36,
+  "clique": [
+   "fAlpha",
+   "class"
+  ],
+  "level": null,
+  "cells": 62,
+  "sigma": 16.696910409352306,
+  "selection_rho": 0.00019927612112349575,
+  "measurement_rho": 0.0017934850901114617,
+  "rho_used": 0.019915157354779348,
+  "dp_model_change": 1846.3924560546875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 37,
+  "clique": [
+   "fLength",
+   "class"
+  ],
+  "level": null,
+  "cells": 52,
+  "sigma": 16.64497588102597,
+  "selection_rho": 0.00020052159688051864,
+  "measurement_rho": 0.0018046943719246678,
+  "rho_used": 0.021920373323584534,
+  "dp_model_change": 1811.5859375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

@@ -1,0 +1,287 @@
+{
+  "dataset": "default_credit",
+  "columns": [
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "default payment next month"
+  ],
+  "target": "default payment next month",
+  "dropped": [
+    "ID"
+  ],
+  "fields": {
+    "LIMIT_BAL": {
+      "type": "int",
+      "min": 0,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "SEX": {
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "source": "official dataset dictionary / fixed public code domain with reserved missing/unknown"
+    },
+    "EDUCATION": {
+      "type": "cat",
+      "categories": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "source": "official dataset dictionary / fixed public code domain with reserved missing/unknown"
+    },
+    "MARRIAGE": {
+      "type": "cat",
+      "categories": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "source": "official dataset dictionary / fixed public code domain with reserved missing/unknown"
+    },
+    "AGE": {
+      "type": "int",
+      "min": 0,
+      "max": 120,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "PAY_0": {
+      "type": "cat",
+      "categories": [
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "source": "official dataset dictionary / fixed public code domain with reserved missing/unknown"
+    },
+    "PAY_2": {
+      "type": "cat",
+      "categories": [
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "source": "official dataset dictionary / fixed public code domain with reserved missing/unknown"
+    },
+    "PAY_3": {
+      "type": "cat",
+      "categories": [
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "source": "official dataset dictionary / fixed public code domain with reserved missing/unknown"
+    },
+    "PAY_4": {
+      "type": "cat",
+      "categories": [
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "source": "official dataset dictionary / fixed public code domain with reserved missing/unknown"
+    },
+    "PAY_5": {
+      "type": "cat",
+      "categories": [
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "source": "official dataset dictionary / fixed public code domain with reserved missing/unknown"
+    },
+    "PAY_6": {
+      "type": "cat",
+      "categories": [
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "source": "official dataset dictionary / fixed public code domain with reserved missing/unknown"
+    },
+    "BILL_AMT1": {
+      "type": "int",
+      "min": -2000000,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "BILL_AMT2": {
+      "type": "int",
+      "min": -2000000,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "BILL_AMT3": {
+      "type": "int",
+      "min": -2000000,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "BILL_AMT4": {
+      "type": "int",
+      "min": -2000000,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "BILL_AMT5": {
+      "type": "int",
+      "min": -2000000,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "BILL_AMT6": {
+      "type": "int",
+      "min": -2000000,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "PAY_AMT1": {
+      "type": "int",
+      "min": 0,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "PAY_AMT2": {
+      "type": "int",
+      "min": 0,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "PAY_AMT3": {
+      "type": "int",
+      "min": 0,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "PAY_AMT4": {
+      "type": "int",
+      "min": 0,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "PAY_AMT5": {
+      "type": "int",
+      "min": 0,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "PAY_AMT6": {
+      "type": "int",
+      "min": 0,
+      "max": 2000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max"
+    },
+    "default payment next month": {
+      "type": "cat",
+      "categories": [
+        "0",
+        "1"
+      ],
+      "source": "UCI binary default target"
+    }
+  },
+  "missing_value": "__MISSING__",
+  "unknown_value": "__UNKNOWN__",
+  "domain_selection": "Codebooks and explicit fixed policy constants; no observed min/max/category fitting"
+}

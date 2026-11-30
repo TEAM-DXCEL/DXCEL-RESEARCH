@@ -14,3 +14,7 @@ results/**/*.log
 # Python 캐시
 __pycache__/
 *.pyc
+
+# PrivFocus publication bundle
+!/README.md
+!/privfocus/

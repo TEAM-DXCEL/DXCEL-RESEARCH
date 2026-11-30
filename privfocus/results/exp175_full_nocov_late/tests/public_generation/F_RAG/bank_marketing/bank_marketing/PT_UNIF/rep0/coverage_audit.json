@@ -1,0 +1,33 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "campaign",
+   "pdays"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [],
+  "strength": 0.0,
+  "candidates": 153,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "pdays",
+   "previous"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "campaign",
+   "pdays"
+  ],
+  "strength": 0.0,
+  "candidates": 153,
+  "cliques": 136,
+  "exact_scores_saved": false
+ }
+]

@@ -1,0 +1,32 @@
+{
+ "passed": true,
+ "condition": "F_RAG",
+ "rounds": 2,
+ "measurements": 22,
+ "gaussian_rho": 0.02159156772373077,
+ "selection_rho": 0.00032880559985376794,
+ "rho_tree": 0.002435597035953837,
+ "rho_used": 0.024355970359538372,
+ "rho_unspent": 0.0,
+ "epsilon_upper": 1.0,
+ "candidates": 5,
+ "late_pairs": [
+  [
+   "day",
+   "month"
+  ],
+  [
+   "campaign",
+   "previous"
+  ],
+  [
+   "housing",
+   "loan"
+  ],
+  [
+   "poutcome",
+   "previous"
+  ]
+ ],
+ "skipped_model_size": []
+}

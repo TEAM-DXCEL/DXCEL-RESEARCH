@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "checked_kst": "2026-11-19T19:23:41+09:00",
+  "source_and_input_hashes_passed": true,
+  "requests": [
+    {
+      "dataset": "adult",
+      "condition": "RAG",
+      "candidates": 0,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "adult",
+      "condition": "FULLDOC",
+      "candidates": 0,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "default_credit",
+      "condition": "RAG",
+      "candidates": 12,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "default_credit",
+      "condition": "FULLDOC",
+      "candidates": 12,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "bank_marketing",
+      "condition": "RAG",
+      "candidates": 5,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "bank_marketing",
+      "condition": "FULLDOC",
+      "candidates": 5,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "shoppers",
+      "condition": "RAG",
+      "candidates": 5,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "shoppers",
+      "condition": "FULLDOC",
+      "candidates": 5,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "magic",
+      "condition": "RAG",
+      "candidates": 8,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "magic",
+      "condition": "FULLDOC",
+      "candidates": 9,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "acs_mobility_ca",
+      "condition": "RAG",
+      "candidates": 12,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "acs_mobility_ca",
+      "condition": "FULLDOC",
+      "candidates": 12,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "california_housing",
+      "condition": "RAG",
+      "candidates": 5,
+      "revalidation_passed": true
+    },
+    {
+      "dataset": "california_housing",
+      "condition": "FULLDOC",
+      "candidates": 5,
+      "revalidation_passed": true
+    }
+  ],
+  "private_generation_started": false,
+  "new_private_queries": 0
+}

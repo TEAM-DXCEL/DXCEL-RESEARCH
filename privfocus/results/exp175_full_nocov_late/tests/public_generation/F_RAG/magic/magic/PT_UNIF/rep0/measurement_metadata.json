@@ -1,0 +1,191 @@
+[
+ {
+  "clique": [
+   "fConc"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 11,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "fDist"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 26,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "fLength"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 23,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "fAlpha"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 30,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "fWidth"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "fAsym"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 25,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "fM3Trans"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 23,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "fConc1"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 22,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "class"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "fSize"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 26,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "fM3Long"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 19,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "fLength",
+   "fAsym"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "fAlpha",
+   "fDist"
+  ],
+  "stddev": 15.073963152754713,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "fLength",
+   "fWidth"
+  ],
+  "stddev": 56.5099661117481,
+  "cells": 256,
+  "level": 16,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "fConc",
+   "fConc1"
+  ],
+  "stddev": 56.5099661117481,
+  "cells": 176,
+  "level": 16,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "fM3Long",
+   "fM3Trans"
+  ],
+  "stddev": 56.5099661117481,
+  "cells": 256,
+  "level": 16,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "fLength",
+   "fM3Long"
+  ],
+  "stddev": 56.5099661117481,
+  "cells": 256,
+  "level": 16,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "fWidth",
+   "fM3Trans"
+  ],
+  "stddev": 56.5099661117481,
+  "cells": 256,
+  "level": 16,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "fLength",
+   "fAlpha"
+  ],
+  "stddev": 56.5099661117481,
+  "cells": 256,
+  "level": 16,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "fAsym",
+   "fDist"
+  ],
+  "stddev": 56.5099661117481,
+  "cells": 256,
+  "level": 16,
+  "aggregated": true
+ }
+]

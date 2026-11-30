@@ -1,0 +1,28 @@
+{
+  "version": "evidence_ids_v2",
+  "registered_kst": "2026-11-19T19:07:41+09:00",
+  "files": {
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/adult/RAG/prepared.json": "1d2b0a6b6f553436070f7d3db5e7e4f5b45767d2604bd0d7091d3959dd14dbd0",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/adult/FULLDOC/prepared.json": "68cb982a961253874ef7fc29b38b954f732032b3250d27272d5cdd25eb49ee7e",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/default_credit/RAG/prepared.json": "64cd85ec35636e91bfbb44590c8e5321b1b2160cdbefbb67602bd0dfe87703c6",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/default_credit/FULLDOC/prepared.json": "cb07ef3dd14d938d2061664bf9558990b9bc8105d76aab33b457a862a0a714bd",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/bank_marketing/RAG/prepared.json": "8cc32bf88036c5b9b46e15a0ba9bf7028ef5364a485e1934ae9d623eb95b16bc",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/bank_marketing/FULLDOC/prepared.json": "a8cf6dacb00def2b33da68b4fb90776d54ae7345b00d71085512581d149658d9",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/shoppers/RAG/prepared.json": "b0333510db7f8226b2ec0a0be695f62718218b341a8c3048188b09be6d710010",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/shoppers/FULLDOC/prepared.json": "8b5566fcefa64ffcb507f2fea5270a09f43eb5da5b989a8c50269584c4f5d62a",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/magic/RAG/prepared.json": "e6f4731cd47a7198f31e4ba387afe402474630284eb29cb4e5adffba37685079",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/magic/FULLDOC/prepared.json": "0953f66d8f8c76d4b28575eb67bb216fb7b175ffc4b5c72e6536b160745a2086",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/acs_mobility_ca/RAG/prepared.json": "eb3652fdc10bbb887f6ebb745c393e44a97a42a6dfbea75c84ae794601a9e2a0",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/acs_mobility_ca/FULLDOC/prepared.json": "58c1b065cdd6cd8dafba7441f9ff592bd105d6885c6a014389c398356f6a6660",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/california_housing/RAG/prepared.json": "27b8c78d40a9dbea443aa91a5bd400bb971db4694ab38778bb17685864deb80e",
+    "results/exp169_public_rag_relations/evidence_ids_v2/inputs/california_housing/FULLDOC/prepared.json": "99de744426c4fea71d53131511ab3472e0c4576106e6987f8f4802dded67b31a",
+    "results/exp169_public_rag_relations/evidence_ids_v2/preparation.json": "17cc0d2c905890b515caa426fac2e8e64abe00915d734dece98b392203e5f155",
+    "results/exp169_public_rag_relations/evidence_ids_v2/tests/cpu_validation.json": "f651c51a58ea328fbf96b77a1e3fb4c2c1918cf5964d9da2908f540e441de2b9",
+    "results/exp169_public_rag_relations/evidence_ids_v2/tests/cpu_worker_flow.json": "71bf212e141dbb960f37d46fd029765a30447b502393d624d3a9e9efc6e9826d",
+    "scripts/exp169_evidence_ids_v2.py": "a4cc73da36be61580e86c66c9c554fe41454d1f5df4e5b9120d426e908ec0833",
+    "scripts/exp169_evidence_ids_v2_tests.py": "bd2da327f78319b2082ea279376bde6f5b884061ef5b268614b3be25265b7ca2"
+  },
+  "parent_protocol_sha256": "5122bae91f423b68d7fddec47f479bdb43b9a3f95312f77a6ff41cb189f1e173",
+  "source_policy": "Same fixed official corpus/retrieval; exact paragraph spans selected by hash ID; no raw/private rows",
+  "new_private_queries": 0
+}

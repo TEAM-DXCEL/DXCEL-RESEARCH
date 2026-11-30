@@ -1,0 +1,575 @@
+{
+ "stage": "생성·평가·요약 완료",
+ "started_kst": "2026-11-21T21:26:27+09:00",
+ "pid": 2509261,
+ "jobs": [
+  {
+   "condition": "F_RAG",
+   "dataset": "california_housing",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "california_housing",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "acs_mobility_ca",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "acs_mobility_ca",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "acs_mobility_ca",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "acs_mobility_ca",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "acs_mobility_ca",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "acs_mobility_ca",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "acs_mobility_ca",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "acs_mobility_ca",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "acs_mobility_ca",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "acs_mobility_ca",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "default_credit",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "default_credit",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "default_credit",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "default_credit",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "default_credit",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "default_credit",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "default_credit",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "default_credit",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "default_credit",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "default_credit",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "bank_marketing",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "bank_marketing",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "bank_marketing",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "bank_marketing",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "bank_marketing",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "bank_marketing",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "bank_marketing",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "bank_marketing",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "bank_marketing",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "bank_marketing",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "adult",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "adult",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "adult",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "adult",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "adult",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "adult",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "adult",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "adult",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "adult",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "adult",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "shoppers",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "shoppers",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "shoppers",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "shoppers",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "shoppers",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "shoppers",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "shoppers",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "shoppers",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "shoppers",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "shoppers",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "magic",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "magic",
+   "rep": 0,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "magic",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "magic",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "magic",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "magic",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "magic",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "magic",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "magic",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "magic",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "california_housing",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "california_housing",
+   "rep": 1,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "california_housing",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "california_housing",
+   "rep": 2,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "california_housing",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "california_housing",
+   "rep": 3,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_RAG",
+   "dataset": "california_housing",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  },
+  {
+   "condition": "F_NOLATE",
+   "dataset": "california_housing",
+   "rep": 4,
+   "generation": "passed",
+   "PT_UNIF": "passed",
+   "PT_MID": "passed"
+  }
+ ],
+ "active": [],
+ "updated_kst": "2026-11-22T07:49:20+09:00",
+ "generation_passed": 70,
+ "evaluation_passed": 140,
+ "generation_failed": 0,
+ "evaluation_failed": 0,
+ "generation_evaluation_finished_kst": "2026-11-22T07:48:41+09:00",
+ "finished_kst": "2026-11-22T07:49:20+09:00"
+}

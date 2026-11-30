@@ -1,0 +1,33 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "AveRooms",
+   "Population"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [],
+  "strength": 0.0,
+  "candidates": 116,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "AveBedrms",
+   "Population"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveRooms",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 116,
+  "cliques": 45,
+  "exact_scores_saved": false
+ }
+]

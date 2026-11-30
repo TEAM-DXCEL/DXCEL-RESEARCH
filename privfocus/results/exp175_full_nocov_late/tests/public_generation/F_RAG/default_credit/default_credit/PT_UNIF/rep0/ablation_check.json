@@ -1,0 +1,64 @@
+{
+ "passed": true,
+ "condition": "F_RAG",
+ "rounds": 3,
+ "measurements": 39,
+ "gaussian_rho": 0.02165901502626485,
+ "selection_rho": 0.0002613582973196616,
+ "rho_tree": 0.002435597035953836,
+ "rho_used": 0.02435597035953835,
+ "rho_unspent": 4.336808689942018e-19,
+ "epsilon_upper": 0.9999999999999997,
+ "candidates": 12,
+ "late_pairs": [
+  [
+   "PAY_0",
+   "PAY_2"
+  ],
+  [
+   "PAY_2",
+   "PAY_3"
+  ],
+  [
+   "PAY_3",
+   "PAY_4"
+  ],
+  [
+   "PAY_4",
+   "PAY_5"
+  ],
+  [
+   "PAY_5",
+   "PAY_6"
+  ],
+  [
+   "BILL_AMT1",
+   "BILL_AMT2"
+  ],
+  [
+   "BILL_AMT2",
+   "BILL_AMT3"
+  ],
+  [
+   "BILL_AMT3",
+   "BILL_AMT4"
+  ],
+  [
+   "BILL_AMT4",
+   "BILL_AMT5"
+  ],
+  [
+   "BILL_AMT5",
+   "BILL_AMT6"
+  ],
+  [
+   "PAY_AMT1",
+   "PAY_AMT2"
+  ],
+  [
+   "PAY_AMT2",
+   "PAY_AMT3"
+  ]
+ ],
+ "skipped_model_size": []
+}

@@ -1,0 +1,64 @@
+{
+ "passed": true,
+ "condition": "F_RAG",
+ "rounds": 2,
+ "measurements": 35,
+ "gaussian_rho": 0.02163922070921681,
+ "selection_rho": 0.0002811526143677146,
+ "rho_tree": 0.002435597035953837,
+ "rho_used": 0.024355970359538362,
+ "rho_unspent": 4.336808689942018e-19,
+ "epsilon_upper": 0.9999999999999999,
+ "candidates": 12,
+ "late_pairs": [
+  [
+   "DEAR",
+   "DIS"
+  ],
+  [
+   "DEYE",
+   "DIS"
+  ],
+  [
+   "DIS",
+   "DREM"
+  ],
+  [
+   "COW",
+   "ESR"
+  ],
+  [
+   "ESR",
+   "WKHP"
+  ],
+  [
+   "ESR",
+   "JWMNP"
+  ],
+  [
+   "AGEP",
+   "SCHL"
+  ],
+  [
+   "AGEP",
+   "ESR"
+  ],
+  [
+   "AGEP",
+   "WKHP"
+  ],
+  [
+   "AGEP",
+   "MIL"
+  ],
+  [
+   "AGEP",
+   "DREM"
+  ],
+  [
+   "AGEP",
+   "GCL"
+  ]
+ ],
+ "skipped_model_size": []
+}

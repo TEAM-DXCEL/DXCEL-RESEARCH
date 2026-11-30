@@ -1,0 +1,113 @@
+{
+  "dataset": "california_housing",
+  "candidates": [
+    {
+      "columns": [
+        "AveRooms",
+        "AveBedrms"
+      ],
+      "relation_type": "D",
+      "reason": "Both columns represent average counts of housing units (rooms and bedrooms) per household, as defined in the attribute information.",
+      "support_kind": "direct",
+      "rank": 1,
+      "evidence": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "quote": ":Attribute Information:\n    - MedInc        median income in block group\n    - HouseAge      median house age in block group\n    - AveRooms      average number of rooms per household\n    - AveBedrms     average number of bedrooms per household\n    - Population    block group population\n    - AveOccup      average number of household members\n    - Latitude      block group latitude\n    - Longitude     block group longitude"
+        },
+        {
+          "chunk_id": "sklearn_housing:000",
+          "quote": "A household is a group of people residing within a home. Since the average\nnumber of rooms and bedrooms in this dataset are provided per household, these\ncolumns may take surprisingly large values for block groups with few households\nand many empty houses, such as vacation resorts."
+        }
+      ],
+      "semantic_review": "pending"
+    },
+    {
+      "columns": [
+        "AveRooms",
+        "AveOccup"
+      ],
+      "relation_type": "D",
+      "reason": "Both columns are defined as averages per household (rooms and members), sharing the same aggregation unit.",
+      "support_kind": "direct",
+      "rank": 2,
+      "evidence": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "quote": ":Attribute Information:\n    - MedInc        median income in block group\n    - HouseAge      median house age in block group\n    - AveRooms      average number of rooms per household\n    - AveBedrms     average number of bedrooms per household\n    - Population    block group population\n    - AveOccup      average number of household members\n    - Latitude      block group latitude\n    - Longitude     block group longitude"
+        },
+        {
+          "chunk_id": "sklearn_housing:000",
+          "quote": "A household is a group of people residing within a home. Since the average\nnumber of rooms and bedrooms in this dataset are provided per household, these\ncolumns may take surprisingly large values for block groups with few households\nand many empty houses, such as vacation resorts."
+        }
+      ],
+      "semantic_review": "pending"
+    },
+    {
+      "columns": [
+        "AveBedrms",
+        "AveOccup"
+      ],
+      "relation_type": "D",
+      "reason": "Both columns are defined as averages per household (bedrooms and members), sharing the same aggregation unit.",
+      "support_kind": "direct",
+      "rank": 3,
+      "evidence": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "quote": ":Attribute Information:\n    - MedInc        median income in block group\n    - HouseAge      median house age in block group\n    - AveRooms      average number of rooms per household\n    - AveBedrms     average number of bedrooms per household\n    - Population    block group population\n    - AveOccup      average number of household members\n    - Latitude      block group latitude\n    - Longitude     block group longitude"
+        },
+        {
+          "chunk_id": "sklearn_housing:000",
+          "quote": "A household is a group of people residing within a home. Since the average\nnumber of rooms and bedrooms in this dataset are provided per household, these\ncolumns may take surprisingly large values for block groups with few households\nand many empty houses, such as vacation resorts."
+        }
+      ],
+      "semantic_review": "pending"
+    },
+    {
+      "columns": [
+        "Latitude",
+        "Longitude"
+      ],
+      "relation_type": "D",
+      "reason": "Both columns define the geographical coordinates of the same block group unit.",
+      "support_kind": "direct",
+      "rank": 4,
+      "evidence": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "quote": ":Attribute Information:\n    - MedInc        median income in block group\n    - HouseAge      median house age in block group\n    - AveRooms      average number of rooms per household\n    - AveBedrms     average number of bedrooms per household\n    - Population    block group population\n    - AveOccup      average number of household members\n    - Latitude      block group latitude\n    - Longitude     block group longitude"
+        },
+        {
+          "chunk_id": "sklearn_housing:000",
+          "quote": "This dataset was derived from the 1990 U.S. census, using one row per census\nblock group. A block group is the smallest geographical unit for which the U.S.\nCensus Bureau publishes sample data (a block group typically has a population\nof 600 to 3,000 people)."
+        }
+      ],
+      "semantic_review": "pending"
+    },
+    {
+      "columns": [
+        "MedInc",
+        "HouseAge"
+      ],
+      "relation_type": "D",
+      "reason": "Both columns are defined as median values calculated at the block group level.",
+      "support_kind": "direct",
+      "rank": 5,
+      "evidence": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "quote": ":Attribute Information:\n    - MedInc        median income in block group\n    - HouseAge      median house age in block group\n    - AveRooms      average number of rooms per household\n    - AveBedrms     average number of bedrooms per household\n    - Population    block group population\n    - AveOccup      average number of household members\n    - Latitude      block group latitude\n    - Longitude     block group longitude"
+        },
+        {
+          "chunk_id": "sklearn_housing:000",
+          "quote": "This dataset was derived from the 1990 U.S. census, using one row per census\nblock group. A block group is the smallest geographical unit for which the U.S.\nCensus Bureau publishes sample data (a block group typically has a population\nof 600 to 3,000 people)."
+        }
+      ],
+      "semantic_review": "pending"
+    }
+  ],
+  "structure_passed": true,
+  "semantic_review_passed": false,
+  "approved_for_private_use": false
+}

@@ -1,0 +1,103 @@
+[
+ {
+  "clique": [
+   "HouseAge"
+  ],
+  "stddev": 16.696910409352306,
+  "cells": 24,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "MedHouseVal"
+  ],
+  "stddev": 16.696910409352306,
+  "cells": 26,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "Population"
+  ],
+  "stddev": 16.696910409352306,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "Latitude"
+  ],
+  "stddev": 16.696910409352306,
+  "cells": 26,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "MedInc"
+  ],
+  "stddev": 16.696910409352306,
+  "cells": 15,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "AveBedrms"
+  ],
+  "stddev": 16.696910409352306,
+  "cells": 24,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "AveRooms"
+  ],
+  "stddev": 16.696910409352306,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "AveOccup"
+  ],
+  "stddev": 16.696910409352306,
+  "cells": 21,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "Longitude"
+  ],
+  "stddev": 16.696910409352306,
+  "cells": 16,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "AveRooms",
+   "Population"
+  ],
+  "stddev": 16.696910409352306,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "AveBedrms",
+   "Population"
+  ],
+  "stddev": 12.113211952199729,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ }
+]

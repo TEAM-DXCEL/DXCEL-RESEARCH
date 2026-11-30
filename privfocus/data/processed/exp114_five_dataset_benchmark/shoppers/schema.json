@@ -1,0 +1,226 @@
+{
+  "dataset": "shoppers",
+  "columns": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "PageValues",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend",
+    "Revenue"
+  ],
+  "fields": {
+    "Administrative": {
+      "type": "int",
+      "min": 0,
+      "max": 1000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "Administrative_Duration": {
+      "type": "float",
+      "min": 0,
+      "max": 86400,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "Informational": {
+      "type": "int",
+      "min": 0,
+      "max": 1000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "Informational_Duration": {
+      "type": "float",
+      "min": 0,
+      "max": 86400,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "ProductRelated": {
+      "type": "int",
+      "min": 0,
+      "max": 10000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "ProductRelated_Duration": {
+      "type": "float",
+      "min": 0,
+      "max": 86400,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "BounceRates": {
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "c0_log": false,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "ExitRates": {
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "c0_log": false,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "PageValues": {
+      "type": "float",
+      "min": 0,
+      "max": 100000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "SpecialDay": {
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "c0_log": false,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "Month": {
+      "type": "cat",
+      "categories": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "June",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "source": "Fixed public codebook; no Train category fit"
+    },
+    "OperatingSystems": {
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "source": "Fixed public codebook; no Train category fit"
+    },
+    "Browser": {
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "source": "Fixed public codebook; no Train category fit"
+    },
+    "Region": {
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "source": "Fixed public codebook; no Train category fit"
+    },
+    "TrafficType": {
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "source": "Fixed public codebook; no Train category fit"
+    },
+    "VisitorType": {
+      "type": "cat",
+      "categories": [
+        "Returning_Visitor",
+        "New_Visitor",
+        "Other"
+      ],
+      "source": "Fixed public codebook; no Train category fit"
+    },
+    "Weekend": {
+      "type": "cat",
+      "categories": [
+        "False",
+        "True"
+      ],
+      "source": "Fixed public codebook; no Train category fit"
+    },
+    "Revenue": {
+      "type": "cat",
+      "categories": [
+        "False",
+        "True"
+      ],
+      "source": "Fixed public codebook; no Train category fit"
+    }
+  },
+  "target": "Revenue",
+  "task": "classification",
+  "dropped": [],
+  "domain_selection": "Public codebooks + fixed clipping constants, no private min/max fit"
+}

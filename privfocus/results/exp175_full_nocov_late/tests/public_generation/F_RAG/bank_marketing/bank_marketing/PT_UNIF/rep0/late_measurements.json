@@ -1,0 +1,42 @@
+[
+ {
+  "clique": [
+   "day",
+   "month"
+  ],
+  "level": null,
+  "cells": 372,
+  "sigma": 42.71751912239232,
+  "rho": 0.0002740046665448067
+ },
+ {
+  "clique": [
+   "campaign",
+   "previous"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 42.71751912239232,
+  "rho": 0.0002740046665448067
+ },
+ {
+  "clique": [
+   "housing",
+   "loan"
+  ],
+  "level": null,
+  "cells": 4,
+  "sigma": 42.71751912239232,
+  "rho": 0.0002740046665448067
+ },
+ {
+  "clique": [
+   "previous",
+   "poutcome"
+  ],
+  "level": null,
+  "cells": 64,
+  "sigma": 42.71751912239232,
+  "rho": 0.0002740046665448067
+ }
+]

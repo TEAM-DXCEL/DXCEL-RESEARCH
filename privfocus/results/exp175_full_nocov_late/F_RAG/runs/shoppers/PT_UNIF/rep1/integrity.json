@@ -1,0 +1,63 @@
+{
+ "passed": true,
+ "rows": 10000,
+ "columns": 18,
+ "special_cells": {
+  "Administrative": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 4642,
+   "collisions_moved": 556,
+   "collisions_left": 0
+  },
+  "Administrative_Duration": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 4767,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "Informational": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 7785,
+   "collisions_moved": 429,
+   "collisions_left": 0
+  },
+  "Informational_Duration": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 8115,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "BounceRates": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 4472,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "PageValues": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 7765,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "SpecialDay": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 8872,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  }
+ }
+}

@@ -1,0 +1,886 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "Administrative",
+   "Administrative_Duration"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "ProductRelated",
+   "ProductRelated_Duration"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "BounceRates",
+   "ExitRates"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "ProductRelated",
+   "ProductRelated_Duration"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "Informational",
+   "Informational_Duration"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "ExitRates",
+   "ProductRelated",
+   "ProductRelated_Duration"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 5,
+  "clique": [
+   "ProductRelated_Duration",
+   "BounceRates"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "ProductRelated",
+   "ProductRelated_Duration"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 6,
+  "clique": [
+   "Region",
+   "Weekend"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "ProductRelated",
+   "ProductRelated_Duration"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 7,
+  "clique": [
+   "OperatingSystems",
+   "Browser"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 8,
+  "clique": [
+   "Administrative_Duration",
+   "ExitRates"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "OperatingSystems",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 9,
+  "clique": [
+   "PageValues",
+   "Revenue"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "OperatingSystems",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 10,
+  "clique": [
+   "ProductRelated",
+   "ExitRates"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 11,
+  "clique": [
+   "ProductRelated_Duration",
+   "PageValues"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 12,
+  "clique": [
+   "TrafficType",
+   "VisitorType"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 13,
+  "clique": [
+   "OperatingSystems",
+   "Revenue"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 14,
+  "clique": [
+   "Administrative",
+   "PageValues"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 15,
+  "clique": [
+   "Informational_Duration",
+   "ProductRelated"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 16,
+  "clique": [
+   "OperatingSystems",
+   "Weekend"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 17,
+  "clique": [
+   "Month",
+   "Revenue"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 18,
+  "clique": [
+   "ProductRelated_Duration"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 19,
+  "clique": [
+   "Administrative",
+   "Informational_Duration"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 20,
+  "clique": [
+   "VisitorType",
+   "Revenue"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 21,
+  "clique": [
+   "Region",
+   "Weekend"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 22,
+  "clique": [
+   "ProductRelated",
+   "BounceRates"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 23,
+  "clique": [
+   "BounceRates",
+   "VisitorType"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 24,
+  "clique": [
+   "ExitRates",
+   "Weekend"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 254,
+  "cliques": 169,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 25,
+  "clique": [
+   "Administrative_Duration",
+   "ProductRelated"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 26,
+  "clique": [
+   "ProductRelated_Duration",
+   "ExitRates"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 260,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 27,
+  "clique": [
+   "TrafficType",
+   "Revenue"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 222,
+  "cliques": 153,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 28,
+  "clique": [
+   "Administrative",
+   "Weekend"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 219,
+  "cliques": 150,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 29,
+  "clique": [
+   "Month",
+   "TrafficType"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 207,
+  "cliques": 132,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 30,
+  "clique": [
+   "Informational_Duration"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 209,
+  "cliques": 128,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 31,
+  "clique": [
+   "ProductRelated",
+   "ProductRelated_Duration"
+  ],
+  "level": 16,
+  "bonus": 0.0,
+  "covered_before": [
+   "Administrative",
+   "Administrative_Duration",
+   "BounceRates",
+   "Browser",
+   "ExitRates",
+   "Informational",
+   "Informational_Duration",
+   "Month",
+   "OperatingSystems",
+   "PageValues",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "Region",
+   "Revenue",
+   "TrafficType",
+   "VisitorType",
+   "Weekend"
+  ],
+  "strength": 0.0,
+  "candidates": 209,
+  "cliques": 128,
+  "exact_scores_saved": false
+ }
+]

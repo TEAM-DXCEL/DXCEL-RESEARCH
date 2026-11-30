@@ -1,0 +1,36 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "fLength",
+   "fAsym"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 18.151455298112616,
+  "selection_rho": 0.0001686182563352657,
+  "measurement_rho": 0.0015175643070173904,
+  "rho_used": 0.01837938994054395,
+  "dp_model_change": 863.6893310546875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "fAlpha",
+   "fDist"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 12.525694153169812,
+  "selection_rho": 0.00035409833830405833,
+  "measurement_rho": 0.0031868850447365244,
+  "rho_used": 0.021920373323584534,
+  "dp_model_change": 1451.443603515625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

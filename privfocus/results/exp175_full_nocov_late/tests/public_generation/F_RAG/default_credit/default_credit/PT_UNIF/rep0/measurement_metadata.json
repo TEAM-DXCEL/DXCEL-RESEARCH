@@ -1,0 +1,368 @@
+[
+ {
+  "clique": [
+   "AGE"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 12,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_AMT3"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 16,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_AMT6"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 13,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BILL_AMT2"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 15,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_AMT1"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 20,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_3"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 14,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "LIMIT_BAL"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 19,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "MARRIAGE"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 6,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BILL_AMT5"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 16,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_AMT2"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 24,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BILL_AMT3"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 14,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_0"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 14,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BILL_AMT4"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 16,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_AMT4"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 19,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_4"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 14,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_2"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 14,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "EDUCATION"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 9,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "SEX"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 4,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "default payment next month"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_6"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 14,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BILL_AMT1"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 15,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BILL_AMT6"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 16,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_AMT5"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 15,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_5"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 14,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_AMT3",
+   "PAY_AMT5"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "BILL_AMT3",
+   "PAY_AMT5"
+  ],
+  "stddev": 25.670034259399827,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "BILL_AMT6",
+   "PAY_AMT3"
+  ],
+  "stddev": 24.475417330990446,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "PAY_0",
+   "PAY_2"
+  ],
+  "stddev": 73.98891349327857,
+  "cells": 196,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_2",
+   "PAY_3"
+  ],
+  "stddev": 73.98891349327857,
+  "cells": 196,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_3",
+   "PAY_4"
+  ],
+  "stddev": 73.98891349327857,
+  "cells": 196,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_4",
+   "PAY_5"
+  ],
+  "stddev": 73.98891349327857,
+  "cells": 196,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_5",
+   "PAY_6"
+  ],
+  "stddev": 73.98891349327857,
+  "cells": 196,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BILL_AMT1",
+   "BILL_AMT2"
+  ],
+  "stddev": 73.98891349327857,
+  "cells": 225,
+  "level": 32,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BILL_AMT2",
+   "BILL_AMT3"
+  ],
+  "stddev": 73.98891349327857,
+  "cells": 210,
+  "level": 32,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BILL_AMT3",
+   "BILL_AMT4"
+  ],
+  "stddev": 73.98891349327857,
+  "cells": 224,
+  "level": 32,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BILL_AMT4",
+   "BILL_AMT5"
+  ],
+  "stddev": 73.98891349327857,
+  "cells": 256,
+  "level": 32,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BILL_AMT5",
+   "BILL_AMT6"
+  ],
+  "stddev": 73.98891349327857,
+  "cells": 256,
+  "level": 32,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PAY_AMT1",
+   "PAY_AMT2"
+  ],
+  "stddev": 73.98891349327857,
+  "cells": 256,
+  "level": 16,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "PAY_AMT2",
+   "PAY_AMT3"
+  ],
+  "stddev": 73.98891349327857,
+  "cells": 256,
+  "level": 16,
+  "aggregated": true
+ }
+]

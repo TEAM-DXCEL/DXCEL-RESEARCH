@@ -1,0 +1,876 @@
+{
+ "columns": {
+  "LIMIT_BAL": {
+   "edges": [
+    0.0,
+    488.281494140625,
+    976.56298828125,
+    1953.1259765625,
+    3906.251953125,
+    7812.50390625,
+    15625.0078125,
+    23437.51171875,
+    31250.015625,
+    62500.03125,
+    125000.0625,
+    187500.09375,
+    250000.125,
+    500000.25,
+    750000.375,
+    1000000.5,
+    1250000.625,
+    1500000.75,
+    2000001.0
+   ],
+   "n_bins": 18,
+   "tree_bins": 18,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    1953.3884822146576
+   ],
+   "states": 19,
+   "tree_public_n": 24000.0,
+   "lower": 0.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 774.1935483870968
+  },
+  "AGE": {
+   "edges": [
+    0.0,
+    1.890625,
+    3.78125,
+    5.671875,
+    7.5625,
+    15.125,
+    30.25,
+    45.375,
+    52.9375,
+    60.5,
+    90.75,
+    121.0
+   ],
+   "n_bins": 11,
+   "tree_bins": 16,
+   "code_only_bins_merged": 5,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    2157.0338103562804
+   ],
+   "states": 12,
+   "tree_public_n": 24000.0,
+   "lower": 0.0,
+   "upper": 121.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 774.1935483870968
+  },
+  "BILL_AMT1": {
+   "edges": [
+    -2000000.0,
+    -1998046.875,
+    -1996093.75,
+    -1992187.5,
+    -1984375.0,
+    -1976562.5,
+    -1968750.0,
+    -1937500.0,
+    -1875000.0,
+    -1750000.0,
+    -1499999.875,
+    -999999.75,
+    -499999.625,
+    0.5,
+    1000000.75,
+    2000001.0
+   ],
+   "n_bins": 15,
+   "tree_bins": 15,
+   "code_only_bins_merged": 0,
+   "atoms": [],
+   "atom_noisy_counts": [],
+   "states": 15,
+   "tree_public_n": 24000.0,
+   "lower": -2000000.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 750.0
+  },
+  "BILL_AMT2": {
+   "edges": [
+    -2000000.0,
+    -1968750.0,
+    -1953125.0,
+    -1945312.5,
+    -1937500.0,
+    -1875000.0,
+    -1750000.0,
+    -1718750.0,
+    -1687500.0,
+    -1656250.0,
+    -1625000.0,
+    -1499999.875,
+    -999999.75,
+    0.5,
+    1000000.75,
+    2000001.0
+   ],
+   "n_bins": 15,
+   "tree_bins": 15,
+   "code_only_bins_merged": 0,
+   "atoms": [],
+   "atom_noisy_counts": [],
+   "states": 15,
+   "tree_public_n": 24000.0,
+   "lower": -2000000.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 750.0
+  },
+  "BILL_AMT3": {
+   "edges": [
+    -2000000.0,
+    -1998046.875,
+    -1996093.75,
+    -1994140.625,
+    -1992187.5,
+    -1984375.0,
+    -1968750.0,
+    -1937500.0,
+    -1875000.0,
+    -1750000.0,
+    -1499999.875,
+    -999999.75,
+    0.5,
+    1000000.75,
+    2000001.0
+   ],
+   "n_bins": 14,
+   "tree_bins": 14,
+   "code_only_bins_merged": 0,
+   "atoms": [],
+   "atom_noisy_counts": [],
+   "states": 14,
+   "tree_public_n": 24000.0,
+   "lower": -2000000.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 750.0
+  },
+  "BILL_AMT4": {
+   "edges": [
+    -2000000.0,
+    -1992187.5,
+    -1984375.0,
+    -1968750.0,
+    -1953125.0,
+    -1937500.0,
+    -1875000.0,
+    -1750000.0,
+    -1499999.875,
+    -999999.75,
+    -499999.625,
+    -249999.5625,
+    -124999.53125,
+    0.5,
+    1000000.75,
+    1500000.875,
+    2000001.0
+   ],
+   "n_bins": 16,
+   "tree_bins": 16,
+   "code_only_bins_merged": 0,
+   "atoms": [],
+   "atom_noisy_counts": [],
+   "states": 16,
+   "tree_public_n": 24000.0,
+   "lower": -2000000.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 750.0
+  },
+  "BILL_AMT5": {
+   "edges": [
+    -2000000.0,
+    -1998046.875,
+    -1996093.75,
+    -1992187.5,
+    -1984375.0,
+    -1980468.75,
+    -1976562.5,
+    -1968750.0,
+    -1937500.0,
+    -1875000.0,
+    -1812500.0,
+    -1750000.0,
+    -1625000.0,
+    -1499999.875,
+    -999999.75,
+    0.5,
+    2000001.0
+   ],
+   "n_bins": 16,
+   "tree_bins": 16,
+   "code_only_bins_merged": 0,
+   "atoms": [],
+   "atom_noisy_counts": [],
+   "states": 16,
+   "tree_public_n": 24000.0,
+   "lower": -2000000.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 750.0
+  },
+  "BILL_AMT6": {
+   "edges": [
+    -2000000.0,
+    -1984375.0,
+    -1976562.5,
+    -1968750.0,
+    -1964843.75,
+    -1960937.5,
+    -1953125.0,
+    -1937500.0,
+    -1875000.0,
+    -1843750.0,
+    -1812500.0,
+    -1750000.0,
+    -1499999.875,
+    -999999.75,
+    0.5,
+    1000000.75,
+    2000001.0
+   ],
+   "n_bins": 16,
+   "tree_bins": 16,
+   "code_only_bins_merged": 0,
+   "atoms": [],
+   "atom_noisy_counts": [],
+   "states": 16,
+   "tree_public_n": 24000.0,
+   "lower": -2000000.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 750.0
+  },
+  "PAY_AMT1": {
+   "edges": [
+    0.0,
+    7812.50390625,
+    15625.0078125,
+    31250.015625,
+    62500.03125,
+    125000.0625,
+    250000.125,
+    500000.25,
+    562500.25,
+    625000.3125,
+    750000.375,
+    1000000.5,
+    1031250.5,
+    1062500.5,
+    1125000.5,
+    1156250.5,
+    1187500.5,
+    1250000.625,
+    1500000.75,
+    2000001.0
+   ],
+   "n_bins": 19,
+   "tree_bins": 19,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    2218.5434643476783
+   ],
+   "states": 20,
+   "tree_public_n": 24000.0,
+   "lower": 0.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 774.1935483870968
+  },
+  "PAY_AMT2": {
+   "edges": [
+    0.0,
+    244.1407470703125,
+    488.281494140625,
+    732.4222412109375,
+    976.56298828125,
+    1464.844482421875,
+    1953.1259765625,
+    3906.251953125,
+    7812.50390625,
+    15625.0078125,
+    23437.51171875,
+    31250.015625,
+    62500.03125,
+    125000.0625,
+    187500.09375,
+    250000.125,
+    500000.25,
+    1000000.5,
+    1250000.625,
+    1375000.75,
+    1406250.75,
+    1437500.75,
+    1500000.75,
+    2000001.0
+   ],
+   "n_bins": 23,
+   "tree_bins": 23,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    1679.6100787265132
+   ],
+   "states": 24,
+   "tree_public_n": 24000.0,
+   "lower": 0.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 774.1935483870968
+  },
+  "PAY_AMT3": {
+   "edges": [
+    0.0,
+    976.56298828125,
+    1953.1259765625,
+    3906.251953125,
+    7812.50390625,
+    15625.0078125,
+    31250.015625,
+    62500.03125,
+    78125.0390625,
+    93750.046875,
+    125000.0625,
+    250000.125,
+    375000.1875,
+    500000.25,
+    1000000.5,
+    2000001.0
+   ],
+   "n_bins": 15,
+   "tree_bins": 15,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    2141.0021289835713
+   ],
+   "states": 16,
+   "tree_public_n": 24000.0,
+   "lower": 0.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 774.1935483870968
+  },
+  "PAY_AMT4": {
+   "edges": [
+    0.0,
+    976.56298828125,
+    1953.1259765625,
+    3906.251953125,
+    5859.3779296875,
+    7812.50390625,
+    9765.6298828125,
+    11718.755859375,
+    15625.0078125,
+    31250.015625,
+    62500.03125,
+    93750.046875,
+    109375.0546875,
+    125000.0625,
+    250000.125,
+    500000.25,
+    1000000.5,
+    1500000.75,
+    2000001.0
+   ],
+   "n_bins": 18,
+   "tree_bins": 18,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    2261.1814422627217
+   ],
+   "states": 19,
+   "tree_public_n": 24000.0,
+   "lower": 0.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 774.1935483870968
+  },
+  "PAY_AMT5": {
+   "edges": [
+    0.0,
+    1953.1259765625,
+    3906.251953125,
+    7812.50390625,
+    15625.0078125,
+    23437.51171875,
+    31250.015625,
+    62500.03125,
+    125000.0625,
+    187500.09375,
+    250000.125,
+    500000.25,
+    1000000.5,
+    1500000.75,
+    2000001.0
+   ],
+   "n_bins": 14,
+   "tree_bins": 14,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    1807.3422622798805
+   ],
+   "states": 15,
+   "tree_public_n": 24000.0,
+   "lower": 0.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 774.1935483870968
+  },
+  "PAY_AMT6": {
+   "edges": [
+    0.0,
+    1953.1259765625,
+    3906.251953125,
+    7812.50390625,
+    15625.0078125,
+    23437.51171875,
+    31250.015625,
+    62500.03125,
+    125000.0625,
+    250000.125,
+    500000.25,
+    1000000.5,
+    2000001.0
+   ],
+   "n_bins": 12,
+   "tree_bins": 12,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    1937.4726132280061
+   ],
+   "states": 13,
+   "tree_public_n": 24000.0,
+   "lower": 0.0,
+   "upper": 2000001.0,
+   "integer": true,
+   "epsilon": 0.0176959936238947,
+   "laplace_scale": 169.5298983352443,
+   "depth_bias": 117.50917105168875,
+   "theta": 774.1935483870968
+  }
+ },
+ "eligible": [
+  "LIMIT_BAL",
+  "AGE",
+  "BILL_AMT1",
+  "BILL_AMT2",
+  "BILL_AMT3",
+  "BILL_AMT4",
+  "BILL_AMT5",
+  "BILL_AMT6",
+  "PAY_AMT1",
+  "PAY_AMT2",
+  "PAY_AMT3",
+  "PAY_AMT4",
+  "PAY_AMT5",
+  "PAY_AMT6"
+ ],
+ "k": 14,
+ "rho_total": 0.024355970359538372,
+ "rho_atom_selection": 0.00024355970359538374,
+ "rho_privtree": 0.0021920373323584524,
+ "rho_privtree_target": 0.0021920373323584532,
+ "rho_tree_recomputed": 0.002435597035953836,
+ "epsilon_per_column": 0.0176959936238947,
+ "public_n": 24000.0,
+ "max_states": 32,
+ "fanout": 2,
+ "atom_selection": {
+  "columns_with_candidates": 14,
+  "candidates": 20,
+  "sigma": 169.5298983352443,
+  "z": 3.8989492070408103,
+  "threshold": 660.9884626839099,
+  "l2_sensitivity_sq": 14,
+  "alpha": 0.01,
+  "rows": [
+   {
+    "column": "LIMIT_BAL",
+    "code": 0.0,
+    "noisy_count": 1953.3884822146576,
+    "kept": true
+   },
+   {
+    "column": "AGE",
+    "code": 0.0,
+    "noisy_count": 2157.0338103562804,
+    "kept": true
+   },
+   {
+    "column": "BILL_AMT1",
+    "code": -1.0,
+    "noisy_count": -58.93877025831914,
+    "kept": false
+   },
+   {
+    "column": "BILL_AMT1",
+    "code": 0.0,
+    "noisy_count": -117.79562712177199,
+    "kept": false
+   },
+   {
+    "column": "BILL_AMT2",
+    "code": -1.0,
+    "noisy_count": 135.43042956928664,
+    "kept": false
+   },
+   {
+    "column": "BILL_AMT2",
+    "code": 0.0,
+    "noisy_count": 77.57822426294189,
+    "kept": false
+   },
+   {
+    "column": "BILL_AMT3",
+    "code": -1.0,
+    "noisy_count": 106.34066681653707,
+    "kept": false
+   },
+   {
+    "column": "BILL_AMT3",
+    "code": 0.0,
+    "noisy_count": -283.7518023627866,
+    "kept": false
+   },
+   {
+    "column": "BILL_AMT4",
+    "code": -1.0,
+    "noisy_count": -379.52730095576595,
+    "kept": false
+   },
+   {
+    "column": "BILL_AMT4",
+    "code": 0.0,
+    "noisy_count": 123.20502158834091,
+    "kept": false
+   },
+   {
+    "column": "BILL_AMT5",
+    "code": -1.0,
+    "noisy_count": -187.64592995504114,
+    "kept": false
+   },
+   {
+    "column": "BILL_AMT5",
+    "code": 0.0,
+    "noisy_count": -75.22842789504816,
+    "kept": false
+   },
+   {
+    "column": "BILL_AMT6",
+    "code": -1.0,
+    "noisy_count": 115.34318797103016,
+    "kept": false
+   },
+   {
+    "column": "BILL_AMT6",
+    "code": 0.0,
+    "noisy_count": -23.505403102567456,
+    "kept": false
+   },
+   {
+    "column": "PAY_AMT1",
+    "code": 0.0,
+    "noisy_count": 2218.5434643476783,
+    "kept": true
+   },
+   {
+    "column": "PAY_AMT2",
+    "code": 0.0,
+    "noisy_count": 1679.6100787265132,
+    "kept": true
+   },
+   {
+    "column": "PAY_AMT3",
+    "code": 0.0,
+    "noisy_count": 2141.0021289835713,
+    "kept": true
+   },
+   {
+    "column": "PAY_AMT4",
+    "code": 0.0,
+    "noisy_count": 2261.1814422627217,
+    "kept": true
+   },
+   {
+    "column": "PAY_AMT5",
+    "code": 0.0,
+    "noisy_count": 1807.3422622798805,
+    "kept": true
+   },
+   {
+    "column": "PAY_AMT6",
+    "code": 0.0,
+    "noisy_count": 1937.4726132280061,
+    "kept": true
+   }
+  ],
+  "rho": 0.00024355970359538374,
+  "exact_counts_saved": false,
+  "noise": "one Gaussian draw per candidate from the private RNG (secret, not stored)"
+ },
+ "atoms": {
+  "LIMIT_BAL": [
+   0.0
+  ],
+  "AGE": [
+   0.0
+  ],
+  "PAY_AMT1": [
+   0.0
+  ],
+  "PAY_AMT2": [
+   0.0
+  ],
+  "PAY_AMT3": [
+   0.0
+  ],
+  "PAY_AMT4": [
+   0.0
+  ],
+  "PAY_AMT5": [
+   0.0
+  ],
+  "PAY_AMT6": [
+   0.0
+  ]
+ },
+ "composition": "Gaussian special-value counts (rho_sel-zCDP) then per column pure eps_c-DP PrivTree on all rows (eps_c^2/2-zCDP); rho_tree_recomputed = rho_sel + sum over k columns (= 10% of rho)",
+ "theta_rule": "public_n / (32 - #kept) on all rows of the column; code-only integer bins merged afterwards (post-processing)",
+ "code": "exp170_atoms.release (via exp168_entry.release)",
+ "experiment": "EXP-170",
+ "dataset": "default_credit",
+ "rep": 0,
+ "public_fixture": true,
+ "journal": [
+  {
+   "operation": "special_value_counts",
+   "candidates": 20,
+   "l2_sensitivity_sq": 14,
+   "sigma": 169.5298983352443,
+   "rho": 0.00024355970359538374,
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "LIMIT_BAL",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "AGE",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "BILL_AMT1",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "BILL_AMT2",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "BILL_AMT3",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "BILL_AMT4",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "BILL_AMT5",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "BILL_AMT6",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "PAY_AMT1",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "PAY_AMT2",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "PAY_AMT3",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "PAY_AMT4",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "PAY_AMT5",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:03+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "PAY_AMT6",
+   "epsilon": 0.0176959936238947,
+   "rho": 0.00015657409516846093,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:29:04+09:00"
+  }
+ ],
+ "train_sha256": null,
+ "protocol_sha256": "87cc712f5fc52728a19a8df2b0e3a0c3774800eb9893c20031ea89c4b056ae90",
+ "private_rng": "Gaussian counts: SecretRNG (OS entropy); PrivTree: OpenDP Laplace (OS entropy); not stored",
+ "finished_kst": "2026-11-19T20:29:04+09:00",
+ "seconds": 2.5553850098513067,
+ "status": "passed",
+ "code_entry": "exp170_entry (exp168_entry unchanged + exp170_atoms.release)"
+}

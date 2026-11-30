@@ -1,0 +1,145 @@
+{
+  "method": "BM25 only; BGE-M3/RRF pending",
+  "queries": [
+    {
+      "column": "fLength",
+      "query": "fLength  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "magic_names:000",
+          0.30804264065731635
+        ],
+        [
+          "uci159_variables:000",
+          0.3018246922169821
+        ]
+      ]
+    },
+    {
+      "column": "fWidth",
+      "query": "fWidth  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "magic_names:000",
+          0.30804264065731635
+        ],
+        [
+          "uci159_variables:000",
+          0.3018246922169821
+        ]
+      ]
+    },
+    {
+      "column": "fSize",
+      "query": "fSize  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "magic_names:000",
+          0.39297076042862283
+        ],
+        [
+          "uci159_variables:000",
+          0.3895581026696982
+        ]
+      ]
+    },
+    {
+      "column": "fConc",
+      "query": "fConc  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "magic_names:000",
+          0.30804264065731635
+        ],
+        [
+          "uci159_variables:000",
+          0.3018246922169821
+        ]
+      ]
+    },
+    {
+      "column": "fConc1",
+      "query": "fConc1  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "magic_names:000",
+          0.30804264065731635
+        ],
+        [
+          "uci159_variables:000",
+          0.3018246922169821
+        ]
+      ]
+    },
+    {
+      "column": "fAsym",
+      "query": "fAsym  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "magic_names:000",
+          0.30804264065731635
+        ],
+        [
+          "uci159_variables:000",
+          0.3018246922169821
+        ]
+      ]
+    },
+    {
+      "column": "fM3Long",
+      "query": "fM3Long  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "magic_names:000",
+          0.30804264065731635
+        ],
+        [
+          "uci159_variables:000",
+          0.3018246922169821
+        ]
+      ]
+    },
+    {
+      "column": "fM3Trans",
+      "query": "fM3Trans  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "magic_names:000",
+          0.30804264065731635
+        ],
+        [
+          "uci159_variables:000",
+          0.3018246922169821
+        ]
+      ]
+    },
+    {
+      "column": "fAlpha",
+      "query": "fAlpha  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "magic_names:000",
+          0.30804264065731635
+        ],
+        [
+          "uci159_variables:000",
+          0.3018246922169821
+        ]
+      ]
+    },
+    {
+      "column": "fDist",
+      "query": "fDist  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "magic_names:000",
+          0.30804264065731635
+        ],
+        [
+          "uci159_variables:000",
+          0.3018246922169821
+        ]
+      ]
+    }
+  ]
+}

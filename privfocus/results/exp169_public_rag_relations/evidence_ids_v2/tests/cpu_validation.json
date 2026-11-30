@@ -1,0 +1,248 @@
+{
+  "passed": true,
+  "checked_kst": "2026-11-19T19:04:19+09:00",
+  "public_adversarial_checks": [
+    {
+      "name": "exact multiline quotation with punctuation preserved",
+      "passed": true
+    },
+    {
+      "name": "empty candidates remain valid",
+      "passed": true
+    },
+    {
+      "name": "unknown ID rejected",
+      "passed": true
+    },
+    {
+      "name": "foreign dataset ID rejected",
+      "passed": true
+    },
+    {
+      "name": "empty ID list rejected",
+      "passed": true
+    },
+    {
+      "name": "non-string ID rejected",
+      "passed": true
+    },
+    {
+      "name": "duplicate ID rejected",
+      "passed": true
+    },
+    {
+      "name": "unknown column rejected",
+      "passed": true
+    },
+    {
+      "name": "self pair rejected",
+      "passed": true
+    },
+    {
+      "name": "target pair rejected",
+      "passed": true
+    },
+    {
+      "name": "ineligible pair rejected",
+      "passed": true
+    },
+    {
+      "name": "boolean rank rejected",
+      "passed": true
+    },
+    {
+      "name": "noncontiguous rank rejected",
+      "passed": true
+    },
+    {
+      "name": "invalid type rejected",
+      "passed": true
+    },
+    {
+      "name": "empty reason rejected",
+      "passed": true
+    },
+    {
+      "name": "free quotation/extra output key rejected",
+      "passed": true
+    },
+    {
+      "name": "dataset mismatch rejected",
+      "passed": true
+    },
+    {
+      "name": "reversed duplicate pair rejected",
+      "passed": true
+    },
+    {
+      "name": "more than twelve rejected",
+      "passed": true
+    },
+    {
+      "name": "source mutation rejected: start",
+      "passed": true
+    },
+    {
+      "name": "source mutation rejected: start",
+      "passed": true
+    },
+    {
+      "name": "source mutation rejected: end",
+      "passed": true
+    },
+    {
+      "name": "source mutation rejected: text",
+      "passed": true
+    },
+    {
+      "name": "source mutation rejected: text_sha256",
+      "passed": true
+    },
+    {
+      "name": "source mutation rejected: dataset",
+      "passed": true
+    },
+    {
+      "name": "source mutation rejected: id",
+      "passed": true
+    },
+    {
+      "name": "missing source coverage rejected",
+      "passed": true
+    },
+    {
+      "name": "overlapping/duplicate units rejected",
+      "passed": true
+    },
+    {
+      "name": "unit IDs and offsets deterministic",
+      "passed": true
+    }
+  ],
+  "schemas": [
+    {
+      "input": "adult/RAG",
+      "input_tokens": 3123,
+      "units": 6,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "adult/FULLDOC",
+      "input_tokens": 3123,
+      "units": 6,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "default_credit/RAG",
+      "input_tokens": 2545,
+      "units": 2,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "default_credit/FULLDOC",
+      "input_tokens": 2545,
+      "units": 2,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "bank_marketing/RAG",
+      "input_tokens": 1559,
+      "units": 4,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "bank_marketing/FULLDOC",
+      "input_tokens": 1559,
+      "units": 4,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "shoppers/RAG",
+      "input_tokens": 2081,
+      "units": 3,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "shoppers/FULLDOC",
+      "input_tokens": 2081,
+      "units": 3,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "magic/RAG",
+      "input_tokens": 2005,
+      "units": 6,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "magic/FULLDOC",
+      "input_tokens": 2005,
+      "units": 6,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "acs_mobility_ca/RAG",
+      "input_tokens": 3783,
+      "units": 22,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "acs_mobility_ca/FULLDOC",
+      "input_tokens": 3783,
+      "units": 22,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "california_housing/RAG",
+      "input_tokens": 1215,
+      "units": 7,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "california_housing/FULLDOC",
+      "input_tokens": 1215,
+      "units": 7,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "fixture_positive",
+      "input_tokens": 510,
+      "units": 2,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    },
+    {
+      "input": "fixture_empty",
+      "input_tokens": 451,
+      "units": 1,
+      "compiled_grammar_cases": 1,
+      "passed": true
+    },
+    {
+      "input": "fixture_injection",
+      "input_tokens": 527,
+      "units": 2,
+      "compiled_grammar_cases": 4,
+      "passed": true
+    }
+  ],
+  "original_validator_unchanged": true,
+  "real_candidate_semantics_verified": false,
+  "new_private_queries": 0,
+  "gpu_execution": false,
+  "elapsed_seconds": 57.30115155503154
+}

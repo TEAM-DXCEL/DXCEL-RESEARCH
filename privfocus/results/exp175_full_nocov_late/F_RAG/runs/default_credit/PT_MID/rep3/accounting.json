@@ -1,0 +1,243 @@
+{
+ "rho_recomputed": 0.020824354657405324,
+ "rho_budget": 0.021920373323584538,
+ "rho_unspent_reserve": 0.0010960186661792268,
+ "phase_rho": {
+  "initial_1way": 0.0012330209994516302,
+  "aim": 0.019591333657953697
+ },
+ "initial_queries": 24,
+ "selection_queries": 57,
+ "late_queries": 0,
+ "initial_rho": 0.00123302099945163,
+ "passed": true,
+ "formal_dp": true,
+ "rho_total_target": 0.024355970359538372,
+ "rho_tree": 0.002435597035953836,
+ "rho_aim": 0.020824354657405324,
+ "rho_used": 0.02325995169335916,
+ "epsilon_upper_bound": 0.9756511741968378,
+ "delta": 1e-06,
+ "adjacency": "row add/remove",
+ "audit": {
+  "adjacency": "add/remove",
+  "bounded": false,
+  "rho_budget": 0.021920373323584538,
+  "rho_used": 0.02082435465740531,
+  "rho_used_aim": 0.02082435465740531,
+  "rho_late": 0.0,
+  "rho_reserve": 0.0010960186661792268,
+  "rho_unspent_reserve": 0.0010960186661792268,
+  "reserve_fraction_of_rho": 0.05,
+  "aim_last_sigma": 19.273240502971507,
+  "initial_rho": 0.00123302099945163,
+  "initial_cliques": [
+   [
+    "AGE"
+   ],
+   [
+    "PAY_AMT3"
+   ],
+   [
+    "PAY_AMT6"
+   ],
+   [
+    "BILL_AMT2"
+   ],
+   [
+    "PAY_AMT1"
+   ],
+   [
+    "PAY_3"
+   ],
+   [
+    "LIMIT_BAL"
+   ],
+   [
+    "MARRIAGE"
+   ],
+   [
+    "BILL_AMT5"
+   ],
+   [
+    "PAY_AMT2"
+   ],
+   [
+    "BILL_AMT3"
+   ],
+   [
+    "PAY_0"
+   ],
+   [
+    "BILL_AMT4"
+   ],
+   [
+    "PAY_AMT4"
+   ],
+   [
+    "PAY_4"
+   ],
+   [
+    "PAY_2"
+   ],
+   [
+    "EDUCATION"
+   ],
+   [
+    "SEX"
+   ],
+   [
+    "default payment next month"
+   ],
+   [
+    "PAY_6"
+   ],
+   [
+    "BILL_AMT1"
+   ],
+   [
+    "BILL_AMT6"
+   ],
+   [
+    "PAY_AMT5"
+   ],
+   [
+    "PAY_5"
+   ]
+  ],
+  "rounds": 57,
+  "documentation_pairs": [
+   [
+    "PAY_0",
+    "PAY_2"
+   ],
+   [
+    "PAY_2",
+    "PAY_3"
+   ],
+   [
+    "PAY_3",
+    "PAY_4"
+   ],
+   [
+    "PAY_4",
+    "PAY_5"
+   ],
+   [
+    "PAY_5",
+    "PAY_6"
+   ],
+   [
+    "BILL_AMT1",
+    "BILL_AMT2"
+   ],
+   [
+    "BILL_AMT2",
+    "BILL_AMT3"
+   ],
+   [
+    "BILL_AMT3",
+    "BILL_AMT4"
+   ],
+   [
+    "BILL_AMT4",
+    "BILL_AMT5"
+   ],
+   [
+    "BILL_AMT5",
+    "BILL_AMT6"
+   ],
+   [
+    "PAY_AMT1",
+    "PAY_AMT2"
+   ],
+   [
+    "PAY_AMT2",
+    "PAY_AMT3"
+   ]
+  ],
+  "aim_selected_documentation_pairs": [
+   [
+    "PAY_0",
+    "PAY_2"
+   ],
+   [
+    "PAY_2",
+    "PAY_3"
+   ],
+   [
+    "PAY_3",
+    "PAY_4"
+   ],
+   [
+    "PAY_4",
+    "PAY_5"
+   ],
+   [
+    "PAY_5",
+    "PAY_6"
+   ],
+   [
+    "BILL_AMT1",
+    "BILL_AMT2"
+   ],
+   [
+    "BILL_AMT2",
+    "BILL_AMT3"
+   ],
+   [
+    "BILL_AMT3",
+    "BILL_AMT4"
+   ],
+   [
+    "BILL_AMT4",
+    "BILL_AMT5"
+   ],
+   [
+    "BILL_AMT5",
+    "BILL_AMT6"
+   ],
+   [
+    "PAY_AMT2",
+    "PAY_AMT3"
+   ]
+  ],
+  "late_pairs": [],
+  "late_skipped_model_size": [
+   [
+    "PAY_AMT1",
+    "PAY_AMT2"
+   ]
+  ],
+  "late_sigma": null,
+  "late_decided_from": "DP selection transcript (round_audit) and public domain only",
+  "coverage_strength": 0.0,
+  "defer_coverage_annealing": false,
+  "coverage_rounds_positive": 0,
+  "deferred_rounds": 0,
+  "coverage_uses": "public weights, public domain sizes, DP transcript (measured cliques); no extra private query",
+  "resolution_levels": [
+   32,
+   16,
+   8
+  ],
+  "late_level": 16,
+  "resolution_uses": "public domain sizes and representation; the level is chosen by the same exponential mechanism as the clique",
+  "private_rng": "fresh OS-entropy Generator; seed/state not saved",
+  "histogram_l2_sensitivity": 1,
+  "max_model_size": 80,
+  "pair_weights_unchanged": true,
+  "all_measurements_jointly_fitted": true
+ },
+ "late_audit": [],
+ "dp_rng_calls": {
+  "normal": 81,
+  "choice": 57,
+  "laplace": 0
+ },
+ "tree_columns": 14,
+ "epsilon_per_tree_column": 0.0176959936238947,
+ "rho_atom_selection": 0.00024355970359538374,
+ "rho_privtree": 0.0021920373323584524,
+ "decodings": "PT_UNIF and PT_MID are post-processing of the same DP synthetic table (one DP release)"
+}

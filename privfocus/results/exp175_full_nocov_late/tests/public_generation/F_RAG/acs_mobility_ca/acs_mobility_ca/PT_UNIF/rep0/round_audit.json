@@ -1,0 +1,36 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "WKHP",
+   "PINCP"
+  ],
+  "level": 8,
+  "cells": 56,
+  "sigma": 24.143692562377367,
+  "selection_rho": 9.530597097210668e-05,
+  "measurement_rho": 0.0008577537387489601,
+  "rho_used": 0.018965888223449228,
+  "dp_model_change": 1535.7161865234375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "WKHP",
+   "JWMNP"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 17.289657358153665,
+  "selection_rho": 0.0001858466433956079,
+  "measurement_rho": 0.0016726197905604714,
+  "rho_used": 0.020824354657405307,
+  "dp_model_change": 2232.84423828125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

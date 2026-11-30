@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checked_kst": "2026-11-19T19:06:12+09:00",
+  "mock_only": true,
+  "gpu_execution": false,
+  "real_llm_requests": 0,
+  "fixture_and_dataset_mock_calls": 18,
+  "real_dataset_conditions_exercised": 14,
+  "invalid_mock_requests": 0,
+  "semantic_approval_false": true,
+  "new_private_queries": 0
+}

@@ -1,0 +1,803 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "marital-status",
+   "relationship"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "relationship",
+   "sex"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "marital-status",
+   "relationship"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "marital-status",
+   "income"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "marital-status",
+   "relationship",
+   "sex"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "occupation",
+   "sex"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "income",
+   "marital-status",
+   "relationship",
+   "sex"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 5,
+  "clique": [
+   "workclass",
+   "occupation"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "income",
+   "marital-status",
+   "occupation",
+   "relationship",
+   "sex"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 6,
+  "clique": [
+   "occupation",
+   "income"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "income",
+   "marital-status",
+   "occupation",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 7,
+  "clique": [
+   "education",
+   "income"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "income",
+   "marital-status",
+   "occupation",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 8,
+  "clique": [
+   "age",
+   "hours-per-week"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "education",
+   "income",
+   "marital-status",
+   "occupation",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 9,
+  "clique": [
+   "age",
+   "income"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 10,
+  "clique": [
+   "hours-per-week",
+   "income"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 11,
+  "clique": [
+   "capital-gain",
+   "income"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 12,
+  "clique": [
+   "race",
+   "income"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 13,
+  "clique": [
+   "relationship",
+   "income"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 14,
+  "clique": [
+   "age",
+   "marital-status"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 15,
+  "clique": [
+   "marital-status",
+   "sex"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 16,
+  "clique": [
+   "education",
+   "occupation"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 17,
+  "clique": [
+   "workclass",
+   "relationship"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 18,
+  "clique": [
+   "sex",
+   "hours-per-week"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 19,
+  "clique": [
+   "occupation",
+   "relationship"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 20,
+  "clique": [
+   "age",
+   "relationship"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 21,
+  "clique": [
+   "age",
+   "hours-per-week"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 22,
+  "clique": [
+   "education",
+   "relationship"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 23,
+  "clique": [
+   "race",
+   "sex"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 24,
+  "clique": [
+   "age",
+   "income"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 25,
+  "clique": [
+   "occupation",
+   "hours-per-week"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 26,
+  "clique": [
+   "age",
+   "marital-status"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 27,
+  "clique": [
+   "relationship",
+   "race"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 28,
+  "clique": [
+   "native-country",
+   "income"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 29,
+  "clique": [
+   "education",
+   "marital-status"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "native-country",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 30,
+  "clique": [
+   "age",
+   "workclass"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "native-country",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 31,
+  "clique": [
+   "workclass",
+   "occupation"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "native-country",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 32,
+  "clique": [
+   "capital-loss",
+   "income"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "native-country",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 33,
+  "clique": [
+   "hours-per-week",
+   "income"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "capital-gain",
+   "capital-loss",
+   "education",
+   "hours-per-week",
+   "income",
+   "marital-status",
+   "native-country",
+   "occupation",
+   "race",
+   "relationship",
+   "sex",
+   "workclass"
+  ],
+  "strength": 0.0,
+  "candidates": 103,
+  "cliques": 91,
+  "exact_scores_saved": false
+ }
+]

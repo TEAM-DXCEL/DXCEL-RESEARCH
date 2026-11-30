@@ -1,0 +1,248 @@
+{
+  "experiment": "EXP-114",
+  "created_kst": "2026-10-27T14:58:17+09:00",
+  "datasets": [
+    "bank_marketing",
+    "shoppers",
+    "magic",
+    "acs_mobility_ca",
+    "california_housing"
+  ],
+  "models": [
+    "tabpe",
+    "aim",
+    "privpgd",
+    "c0",
+    "tabdiff"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "synthetic_n": {
+    "bank_marketing": 36000,
+    "shoppers": 10000,
+    "magic": 15000,
+    "acs_mobility_ca": 64000,
+    "california_housing": 16000
+  },
+  "epsilon": 1.0,
+  "delta": 1e-06,
+  "common_n": 2000,
+  "common_n_draws": 5,
+  "split_seed": 42,
+  "source_profile": "paper_aligned",
+  "aim": {
+    "max_model_size": 80,
+    "max_iters": 1000,
+    "max_cells": 10000,
+    "degree": 2,
+    "rounds": null
+  },
+  "privpgd": {
+    "iters": 1000,
+    "n_particles": 100000,
+    "lr": 0.1,
+    "scheduler_step": 50,
+    "scheduler_gamma": 0.75,
+    "num_projections": 10,
+    "scale_reg": 0.0,
+    "p_mask": 80,
+    "batch_size": 5,
+    "iters_proj": 1750,
+    "num_projections_proj": 200,
+    "scheduler_step_proj": 100,
+    "scheduler_gamma_proj": 0.8
+  },
+  "tabpe": {
+    "iterations": 15,
+    "sampling_iterations": 5,
+    "variation_degree": 3,
+    "mutation_rate_init": 0.5,
+    "mutation_rate_final": 0.02,
+    "gamma": 0.2,
+    "cat_weight": 0.3333333333333333,
+    "count_epsilon_fraction": 0.02,
+    "count_delta_fraction": 0.1,
+    "count_smoothing": 1.0,
+    "count_algorithm": "analytic Gaussian, full public class vector, add/remove L2 sensitivity 1",
+    "class_allocation": "clip noisy counts at 0; add public smoothing 1; reserve one row/class; largest-remainder allocation",
+    "nearest_neighbor_backend": "official torch L2 with private-query batching only; exact candidate search"
+  },
+  "tabdiff": {
+    "data": {
+      "dequant_dist": "none",
+      "int_dequant_factor": 0
+    },
+    "unimodmlp_params": {
+      "num_layers": 2,
+      "d_token": 4,
+      "n_head": 1,
+      "factor": 32,
+      "bias": true,
+      "dim_t": 1024,
+      "use_mlp": true
+    },
+    "diffusion_params": {
+      "num_timesteps": 50,
+      "scheduler": "power_mean",
+      "cat_scheduler": "log_linear",
+      "noise_dist": "uniform_t",
+      "sampler_params": {
+        "stochastic_sampler": true,
+        "second_order_correction": true
+      },
+      "edm_params": {
+        "precond": true,
+        "sigma_data": 1.0,
+        "net_conditioning": "sigma"
+      },
+      "noise_dist_params": {
+        "P_mean": -1.2,
+        "P_std": 1.2
+      },
+      "noise_schedule_params": {
+        "sigma_min": 0.002,
+        "sigma_max": 80,
+        "rho": 7,
+        "eps_max": 0.001,
+        "eps_min": 1e-05,
+        "rho_init": 7.0,
+        "rho_offset": 5.0,
+        "k_init": -6.0,
+        "k_offset": 1.0
+      }
+    },
+    "train": {
+      "main": {
+        "steps": 8000,
+        "lr": 0.001,
+        "weight_decay": 0,
+        "ema_decay": 0.997,
+        "batch_size": 4096,
+        "check_val_every": 8001,
+        "lr_scheduler": "reduce_lr_on_plateau",
+        "factor": 0.9,
+        "reduce_lr_patience": 50,
+        "closs_weight_schedule": "anneal",
+        "c_lambda": 1.0,
+        "d_lambda": 1.0
+      }
+    },
+    "sample": {
+      "batch_size": 10000
+    }
+  },
+  "tabpe_iterations": {
+    "bank_marketing": 15,
+    "shoppers": 15,
+    "magic": 15,
+    "acs_mobility_ca": 15,
+    "california_housing": 15
+  },
+  "c0_forced_pairs": {
+    "bank_marketing": [],
+    "shoppers": [],
+    "magic": [],
+    "acs_mobility_ca": [],
+    "california_housing": []
+  },
+  "execution": {
+    "gpu": 2,
+    "max_gpu_workers": 24,
+    "max_cpu_generators": 2,
+    "max_evaluators": 2,
+    "min_gpu_free_mib": 4096,
+    "min_ram_free_gib": 24,
+    "torch_memory_fraction": 0.22,
+    "gpu_worker_reservation_mib": 11000,
+    "poll_seconds": 15,
+    "dispatch_seconds": 15,
+    "no_automatic_private_retry": true,
+    "do_not_terminate_existing": true,
+    "gpu_worker_reservation_rule": "max(2048 MiB, 1.5 * full-shape public peak allocation + 1400 MiB); account pending peak reservations and cgroup RAM"
+  },
+  "extensions": [
+    "public codebook domains without artificial reserved categories",
+    "Tab-PE real-valued predictors; regression joint synthesis with one public population and all epsilon/delta in evolution (no class-count query)",
+    "C0 signed-log/atoms continuous extension, public 32 states; no new forced pairs",
+    "classification v3.4 rules; continuous-target regression extension and numerical-only MIA support"
+  ],
+  "report_destination": "/home/youngseok3/Dxcel/김영석/결과표",
+  "scope": "75 generation jobs; TabDiff non-DP; new runs only",
+  "evaluation_seeds": {
+    "members": 990001,
+    "folds": 990002,
+    "bootstrap": 990003,
+    "common_n": 990004,
+    "real_baseline": 990005,
+    "wd_repeats": [
+      990100,
+      990101,
+      990102,
+      990103,
+      990104,
+      990105,
+      990106,
+      990107,
+      990108,
+      990109,
+      990110,
+      990111,
+      990112,
+      990113,
+      990114
+    ],
+    "rf_cv": [
+      990200,
+      990201,
+      990202,
+      990203,
+      990204,
+      990205,
+      990206,
+      990207,
+      990208,
+      990209
+    ],
+    "pilot_leak": 990300,
+    "pilot_label_shuffle": 990400,
+    "c2st": [
+      990500,
+      990501,
+      990502,
+      990503,
+      990504
+    ],
+    "paired_ci": 990006
+  },
+  "rf_leaf_candidates": [
+    1,
+    2,
+    5,
+    10,
+    20
+  ],
+  "xgboost": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "n_jobs": 4
+  },
+  "evaluation_extensions": {
+    "common_n": 2000,
+    "common_n_draws": 5,
+    "regression_rf": "GroupKFold3, RMSE CV, same leaf candidates, ties larger leaf; continuous target excluded from predictors",
+    "regression_xgb": "same 300-tree depth4/lr.05 config, squared error objective",
+    "numeric_only_mia": "identical A1-A3 equations; empty categorical embedding supported",
+    "official_wsd_regression": "unchanged official function, target a numerical feature and no categorical label columns",
+    "rank_wd": "same v3 n2000 x15 seeds; all 1-way and public random20 views per higher order, seed990700",
+    "unsupported_columns": "categorical-only C2ST is N/A if no categorical inputs",
+    "uncertainty": "generator mean/sample SD n3; no bootstrap CI/significance claim",
+    "raw_internal_diagnostics": "preparation/Train summaries and evaluation are not DP artifact releases"
+  }
+}

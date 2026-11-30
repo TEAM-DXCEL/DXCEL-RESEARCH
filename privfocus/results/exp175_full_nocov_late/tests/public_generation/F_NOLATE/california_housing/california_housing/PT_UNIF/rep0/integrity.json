@@ -1,0 +1,63 @@
+{
+ "passed": true,
+ "rows": 64,
+ "columns": 9,
+ "special_cells": {
+  "MedInc": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 32,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "HouseAge": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 32,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "AveRooms": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 35,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "AveBedrms": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 34,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "Population": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 36,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "AveOccup": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 31,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "MedHouseVal": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 32,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  }
+ }
+}

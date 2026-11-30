@@ -1,0 +1,655 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "Latitude",
+   "Longitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "MedInc",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Latitude",
+   "Longitude"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "MedInc",
+   "AveRooms"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "Longitude",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveRooms",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 5,
+  "clique": [
+   "HouseAge",
+   "Longitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveRooms",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 6,
+  "clique": [
+   "Latitude",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 7,
+  "clique": [
+   "AveRooms",
+   "Longitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 8,
+  "clique": [
+   "HouseAge",
+   "Population"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 9,
+  "clique": [
+   "AveBedrms",
+   "Population"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 10,
+  "clique": [
+   "AveRooms",
+   "AveOccup"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 11,
+  "clique": [
+   "HouseAge",
+   "Latitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 12,
+  "clique": [
+   "AveOccup",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 90,
+  "cliques": 36,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 13,
+  "clique": [
+   "MedHouseVal"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 84,
+  "cliques": 34,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 14,
+  "clique": [
+   "Latitude",
+   "Longitude"
+  ],
+  "level": 16,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 84,
+  "cliques": 34,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 15,
+  "clique": [
+   "AveOccup",
+   "Longitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 84,
+  "cliques": 34,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 16,
+  "clique": [
+   "AveRooms",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 87,
+  "cliques": 35,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 17,
+  "clique": [
+   "HouseAge",
+   "Latitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 87,
+  "cliques": 35,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 18,
+  "clique": [
+   "Longitude",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 87,
+  "cliques": 35,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 19,
+  "clique": [
+   "Population",
+   "AveOccup"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 108,
+  "cliques": 42,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 20,
+  "clique": [
+   "MedInc",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 69,
+  "cliques": 29,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 21,
+  "clique": [
+   "Latitude",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 69,
+  "cliques": 29,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 22,
+  "clique": [
+   "HouseAge",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 69,
+  "cliques": 29,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 23,
+  "clique": [
+   "MedInc",
+   "AveOccup"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 84,
+  "cliques": 34,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 24,
+  "clique": [
+   "HouseAge",
+   "Longitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 69,
+  "cliques": 29,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 25,
+  "clique": [
+   "HouseAge",
+   "Population"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 69,
+  "cliques": 29,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 26,
+  "clique": [
+   "Longitude",
+   "MedHouseVal"
+  ],
+  "level": 16,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 81,
+  "cliques": 33,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 27,
+  "clique": [
+   "Latitude",
+   "MedHouseVal"
+  ],
+  "level": 16,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 81,
+  "cliques": 33,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 28,
+  "clique": [
+   "MedInc",
+   "AveRooms"
+  ],
+  "level": 16,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 81,
+  "cliques": 33,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 29,
+  "clique": [
+   "AveRooms",
+   "AveOccup"
+  ],
+  "level": 16,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 81,
+  "cliques": 33,
+  "exact_scores_saved": false
+ }
+]

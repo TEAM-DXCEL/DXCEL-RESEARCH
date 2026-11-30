@@ -1,0 +1,110 @@
+{
+  "dataset": "magic",
+  "columns": [
+    "fLength",
+    "fWidth",
+    "fSize",
+    "fConc",
+    "fConc1",
+    "fAsym",
+    "fM3Long",
+    "fM3Trans",
+    "fAlpha",
+    "fDist",
+    "class"
+  ],
+  "fields": {
+    "fLength": {
+      "type": "float",
+      "min": 0,
+      "max": 1000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "fWidth": {
+      "type": "float",
+      "min": 0,
+      "max": 1000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "fSize": {
+      "type": "float",
+      "min": 0,
+      "max": 10,
+      "c0_log": false,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "fConc": {
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "c0_log": false,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "fConc1": {
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "c0_log": false,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "fAsym": {
+      "type": "float",
+      "min": -1000,
+      "max": 1000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "fM3Long": {
+      "type": "float",
+      "min": -1000,
+      "max": 1000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "fM3Trans": {
+      "type": "float",
+      "min": -1000,
+      "max": 1000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "fAlpha": {
+      "type": "float",
+      "min": 0,
+      "max": 180,
+      "c0_log": false,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "fDist": {
+      "type": "float",
+      "min": 0,
+      "max": 1000,
+      "c0_log": true,
+      "missing_value": 0,
+      "source": "Explicit researcher clipping policy fixed before synthetic results; not claimed official extrema"
+    },
+    "class": {
+      "type": "cat",
+      "categories": [
+        "h",
+        "g"
+      ],
+      "source": "Fixed public codebook; no Train category fit"
+    }
+  },
+  "target": "class",
+  "task": "classification",
+  "dropped": [],
+  "domain_selection": "Public codebooks + fixed clipping constants, no private min/max fit"
+}

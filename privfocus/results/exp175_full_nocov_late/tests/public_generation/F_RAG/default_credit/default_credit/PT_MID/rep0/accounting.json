@@ -1,0 +1,360 @@
+{
+ "rho_recomputed": 0.021920373323584517,
+ "rho_budget": 0.021920373323584538,
+ "rho_unspent_reserve": 4.336808689942018e-19,
+ "phase_rho": {
+  "initial_1way": 0.018210771684208687,
+  "aim": 0.0026135829731966163,
+  "late_pairs": 0.0010960186661792264
+ },
+ "initial_queries": 24,
+ "selection_queries": 3,
+ "late_queries": 12,
+ "initial_rho": 0.018210771684208694,
+ "passed": true,
+ "formal_dp": false,
+ "rho_total_target": 0.024355970359538372,
+ "rho_tree": 0.002435597035953836,
+ "rho_aim": 0.021920373323584517,
+ "rho_used": 0.02435597035953835,
+ "epsilon_upper_bound": 0.9999999999999997,
+ "delta": 1e-06,
+ "adjacency": "row add/remove",
+ "audit": {
+  "adjacency": "add/remove",
+  "bounded": false,
+  "rho_budget": 0.021920373323584538,
+  "rho_used": 0.021920373323584538,
+  "rho_used_aim": 0.02082435465740531,
+  "rho_late": 0.0010960186661792264,
+  "rho_reserve": 0.0010960186661792268,
+  "rho_unspent_reserve": 4.336808689942018e-19,
+  "reserve_fraction_of_rho": 0.05,
+  "aim_last_sigma": 24.475417330990446,
+  "initial_rho": 0.018210771684208694,
+  "initial_cliques": [
+   [
+    "AGE"
+   ],
+   [
+    "PAY_AMT3"
+   ],
+   [
+    "PAY_AMT6"
+   ],
+   [
+    "BILL_AMT2"
+   ],
+   [
+    "PAY_AMT1"
+   ],
+   [
+    "PAY_3"
+   ],
+   [
+    "LIMIT_BAL"
+   ],
+   [
+    "MARRIAGE"
+   ],
+   [
+    "BILL_AMT5"
+   ],
+   [
+    "PAY_AMT2"
+   ],
+   [
+    "BILL_AMT3"
+   ],
+   [
+    "PAY_0"
+   ],
+   [
+    "BILL_AMT4"
+   ],
+   [
+    "PAY_AMT4"
+   ],
+   [
+    "PAY_4"
+   ],
+   [
+    "PAY_2"
+   ],
+   [
+    "EDUCATION"
+   ],
+   [
+    "SEX"
+   ],
+   [
+    "default payment next month"
+   ],
+   [
+    "PAY_6"
+   ],
+   [
+    "BILL_AMT1"
+   ],
+   [
+    "BILL_AMT6"
+   ],
+   [
+    "PAY_AMT5"
+   ],
+   [
+    "PAY_5"
+   ]
+  ],
+  "rounds": 3,
+  "documentation_pairs": [
+   [
+    "PAY_0",
+    "PAY_2"
+   ],
+   [
+    "PAY_2",
+    "PAY_3"
+   ],
+   [
+    "PAY_3",
+    "PAY_4"
+   ],
+   [
+    "PAY_4",
+    "PAY_5"
+   ],
+   [
+    "PAY_5",
+    "PAY_6"
+   ],
+   [
+    "BILL_AMT1",
+    "BILL_AMT2"
+   ],
+   [
+    "BILL_AMT2",
+    "BILL_AMT3"
+   ],
+   [
+    "BILL_AMT3",
+    "BILL_AMT4"
+   ],
+   [
+    "BILL_AMT4",
+    "BILL_AMT5"
+   ],
+   [
+    "BILL_AMT5",
+    "BILL_AMT6"
+   ],
+   [
+    "PAY_AMT1",
+    "PAY_AMT2"
+   ],
+   [
+    "PAY_AMT2",
+    "PAY_AMT3"
+   ]
+  ],
+  "aim_selected_documentation_pairs": [],
+  "late_pairs": [
+   [
+    "PAY_0",
+    "PAY_2"
+   ],
+   [
+    "PAY_2",
+    "PAY_3"
+   ],
+   [
+    "PAY_3",
+    "PAY_4"
+   ],
+   [
+    "PAY_4",
+    "PAY_5"
+   ],
+   [
+    "PAY_5",
+    "PAY_6"
+   ],
+   [
+    "BILL_AMT1",
+    "BILL_AMT2"
+   ],
+   [
+    "BILL_AMT2",
+    "BILL_AMT3"
+   ],
+   [
+    "BILL_AMT3",
+    "BILL_AMT4"
+   ],
+   [
+    "BILL_AMT4",
+    "BILL_AMT5"
+   ],
+   [
+    "BILL_AMT5",
+    "BILL_AMT6"
+   ],
+   [
+    "PAY_AMT1",
+    "PAY_AMT2"
+   ],
+   [
+    "PAY_AMT2",
+    "PAY_AMT3"
+   ]
+  ],
+  "late_skipped_model_size": [],
+  "late_sigma": 73.98891349327857,
+  "late_decided_from": "DP selection transcript (round_audit) and public domain only",
+  "coverage_strength": 0.0,
+  "defer_coverage_annealing": false,
+  "coverage_rounds_positive": 0,
+  "deferred_rounds": 0,
+  "coverage_uses": "public weights, public domain sizes, DP transcript (measured cliques); no extra private query",
+  "resolution_levels": [
+   32,
+   16,
+   8
+  ],
+  "late_level": 16,
+  "resolution_uses": "public domain sizes and representation; the level is chosen by the same exponential mechanism as the clique",
+  "private_rng": "fresh OS-entropy Generator; seed/state not saved",
+  "histogram_l2_sensitivity": 1,
+  "max_model_size": 80,
+  "pair_weights_unchanged": true,
+  "all_measurements_jointly_fitted": true
+ },
+ "late_audit": [
+  {
+   "clique": [
+    "PAY_0",
+    "PAY_2"
+   ],
+   "level": null,
+   "cells": 196,
+   "sigma": 73.98891349327857,
+   "rho": 9.133488884826889e-05
+  },
+  {
+   "clique": [
+    "PAY_2",
+    "PAY_3"
+   ],
+   "level": null,
+   "cells": 196,
+   "sigma": 73.98891349327857,
+   "rho": 9.133488884826889e-05
+  },
+  {
+   "clique": [
+    "PAY_3",
+    "PAY_4"
+   ],
+   "level": null,
+   "cells": 196,
+   "sigma": 73.98891349327857,
+   "rho": 9.133488884826889e-05
+  },
+  {
+   "clique": [
+    "PAY_4",
+    "PAY_5"
+   ],
+   "level": null,
+   "cells": 196,
+   "sigma": 73.98891349327857,
+   "rho": 9.133488884826889e-05
+  },
+  {
+   "clique": [
+    "PAY_5",
+    "PAY_6"
+   ],
+   "level": null,
+   "cells": 196,
+   "sigma": 73.98891349327857,
+   "rho": 9.133488884826889e-05
+  },
+  {
+   "clique": [
+    "BILL_AMT1",
+    "BILL_AMT2"
+   ],
+   "level": 32,
+   "cells": 225,
+   "sigma": 73.98891349327857,
+   "rho": 9.133488884826889e-05
+  },
+  {
+   "clique": [
+    "BILL_AMT2",
+    "BILL_AMT3"
+   ],
+   "level": 32,
+   "cells": 210,
+   "sigma": 73.98891349327857,
+   "rho": 9.133488884826889e-05
+  },
+  {
+   "clique": [
+    "BILL_AMT3",
+    "BILL_AMT4"
+   ],
+   "level": 32,
+   "cells": 224,
+   "sigma": 73.98891349327857,
+   "rho": 9.133488884826889e-05
+  },
+  {
+   "clique": [
+    "BILL_AMT4",
+    "BILL_AMT5"
+   ],
+   "level": 32,
+   "cells": 256,
+   "sigma": 73.98891349327857,
+   "rho": 9.133488884826889e-05
+  },
+  {
+   "clique": [
+    "BILL_AMT5",
+    "BILL_AMT6"
+   ],
+   "level": 32,
+   "cells": 256,
+   "sigma": 73.98891349327857,
+   "rho": 9.133488884826889e-05
+  },
+  {
+   "clique": [
+    "PAY_AMT1",
+    "PAY_AMT2"
+   ],
+   "level": 16,
+   "cells": 256,
+   "sigma": 73.98891349327857,
+   "rho": 9.133488884826889e-05
+  },
+  {
+   "clique": [
+    "PAY_AMT2",
+    "PAY_AMT3"
+   ],
+   "level": 16,
+   "cells": 256,
+   "sigma": 73.98891349327857,
+   "rho": 9.133488884826889e-05
+  }
+ ],
+ "dp_rng_calls": null,
+ "tree_columns": 14,
+ "epsilon_per_tree_column": 0.0176959936238947,
+ "rho_atom_selection": 0.00024355970359538374,
+ "rho_privtree": 0.0021920373323584524,
+ "decodings": "PT_UNIF and PT_MID are post-processing of the same DP synthetic table (one DP release)"
+}

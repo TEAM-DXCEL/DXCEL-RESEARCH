@@ -1,0 +1,167 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "magic",
+ "arm": "PT_MID",
+ "rep": 0,
+ "seed": 0,
+ "label": "EXP175 F_RAG: FULL, no Coverage/Defer, LATE = RAG47 (bin-midpoint decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-21T21:04:51+09:00",
+ "public_fixture": true,
+ "protocol_sha256": "8cd68900f7e32cd7d452697c87a2d57651a5733164433d7321508c90ba776f45",
+ "release_sha256": "3c5b8f6540d854ac0c5e175fcc148128dbe504f999cc865a6ee2d4e8dc80f871",
+ "train_sha256": null,
+ "native_output_n": 64,
+ "backend": "cpu",
+ "cores": [
+  32,
+  33,
+  34,
+  35
+ ],
+ "pid": 2505519,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700000,
+ "sampling_seed": 1700000,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 2,
+  "rounds": 13
+ },
+ "documentation_pairs": [
+  [
+   "fLength",
+   "fWidth"
+  ],
+  [
+   "fConc",
+   "fConc1"
+  ],
+  [
+   "fM3Long",
+   "fM3Trans"
+  ],
+  [
+   "fLength",
+   "fAsym"
+  ],
+  [
+   "fLength",
+   "fM3Long"
+  ],
+  [
+   "fWidth",
+   "fM3Trans"
+  ],
+  [
+   "fLength",
+   "fAlpha"
+  ],
+  [
+   "fAsym",
+   "fDist"
+  ]
+ ],
+ "reserve_fraction_of_rho": 0.05,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "fLength": [
+   0.0
+  ],
+  "fWidth": [
+   0.0
+  ],
+  "fSize": [
+   0.0
+  ],
+  "fConc": [
+   0.0
+  ],
+  "fConc1": [
+   0.0
+  ],
+  "fAlpha": [
+   0.0
+  ],
+  "fDist": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 64,
+ "synthetic_sha256": "821c0c3d0e9de1c56051844f8737ab98a04596e2e51e9e62828920f68ccd19aa",
+ "bins": {
+  "fLength": 22,
+  "fWidth": 31,
+  "fSize": 25,
+  "fConc": 10,
+  "fConc1": 21,
+  "fAsym": 25,
+  "fM3Long": 19,
+  "fM3Trans": 23,
+  "fAlpha": 29,
+  "fDist": 25
+ },
+ "states": {
+  "fLength": 23,
+  "fWidth": 32,
+  "fSize": 26,
+  "fConc": 11,
+  "fConc1": 22,
+  "fAsym": 25,
+  "fM3Long": 19,
+  "fM3Trans": 23,
+  "fAlpha": 30,
+  "fDist": 26
+ },
+ "aim_rounds": 2,
+ "late_pairs": [
+  [
+   "fLength",
+   "fWidth"
+  ],
+  [
+   "fConc",
+   "fConc1"
+  ],
+  [
+   "fM3Long",
+   "fM3Trans"
+  ],
+  [
+   "fLength",
+   "fM3Long"
+  ],
+  [
+   "fWidth",
+   "fM3Trans"
+  ],
+  [
+   "fLength",
+   "fAlpha"
+  ],
+  [
+   "fAsym",
+   "fDist"
+  ]
+ ],
+ "mixed_resolution_check_passed": true,
+ "same_dp_run_as": "/home/youngseok3/Dxcel/results/exp175_full_nocov_late/tests/public_generation/F_RAG/magic/magic/PT_UNIF/rep0",
+ "post_processing_only": true,
+ "finished_kst": "2026-11-21T21:05:59+09:00",
+ "elapsed_seconds": 68.11050412501208,
+ "condition": "F_RAG",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/tests/public_generation/magic/release",
+ "late_enabled": true,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

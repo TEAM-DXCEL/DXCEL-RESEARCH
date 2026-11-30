@@ -1,0 +1,33 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "fLength",
+   "fAsym"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 66,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "fAlpha",
+   "fDist"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "fAsym",
+   "fLength"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 66,
+  "exact_scores_saved": false
+ }
+]

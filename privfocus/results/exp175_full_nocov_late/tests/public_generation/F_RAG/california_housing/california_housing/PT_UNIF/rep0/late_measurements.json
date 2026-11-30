@@ -1,0 +1,52 @@
+[
+ {
+  "clique": [
+   "AveRooms",
+   "AveBedrms"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 47.75963829390819,
+  "rho": 0.00021920373323584537
+ },
+ {
+  "clique": [
+   "AveRooms",
+   "AveOccup"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 47.75963829390819,
+  "rho": 0.00021920373323584537
+ },
+ {
+  "clique": [
+   "AveBedrms",
+   "AveOccup"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 47.75963829390819,
+  "rho": 0.00021920373323584537
+ },
+ {
+  "clique": [
+   "Latitude",
+   "Longitude"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 47.75963829390819,
+  "rho": 0.00021920373323584537
+ },
+ {
+  "clique": [
+   "MedInc",
+   "HouseAge"
+  ],
+  "level": 16,
+  "cells": 240,
+  "sigma": 47.75963829390819,
+  "rho": 0.00021920373323584537
+ }
+]

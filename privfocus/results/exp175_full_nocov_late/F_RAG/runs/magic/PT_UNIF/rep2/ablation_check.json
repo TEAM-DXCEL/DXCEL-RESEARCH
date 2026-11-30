@@ -1,0 +1,20 @@
+{
+ "passed": true,
+ "condition": "F_RAG",
+ "rounds": 32,
+ "measurements": 44,
+ "gaussian_rho": 0.01996123995778917,
+ "selection_rho": 0.001959133365795369,
+ "rho_tree": 0.002435597035953837,
+ "rho_used": 0.024355970359538372,
+ "rho_unspent": 0.0,
+ "epsilon_upper": 1.0,
+ "candidates": 8,
+ "late_pairs": [
+  [
+   "fM3Long",
+   "fM3Trans"
+  ]
+ ],
+ "skipped_model_size": []
+}

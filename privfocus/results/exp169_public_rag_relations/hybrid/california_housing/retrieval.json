@@ -1,0 +1,136 @@
+{
+  "method": "BM25 + official BGE-M3 ONNX dense CLS L2 + RRF(k=60)",
+  "queries": [
+    {
+      "column": "MedInc",
+      "query": "MedInc  definition unit derived temporal relationship",
+      "bm25": [
+        "sklearn_housing:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "cosine": 0.3632264733314514
+        }
+      ],
+      "rrf": [
+        "sklearn_housing:000"
+      ]
+    },
+    {
+      "column": "HouseAge",
+      "query": "HouseAge  definition unit derived temporal relationship",
+      "bm25": [
+        "sklearn_housing:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "cosine": 0.3930492401123047
+        }
+      ],
+      "rrf": [
+        "sklearn_housing:000"
+      ]
+    },
+    {
+      "column": "AveRooms",
+      "query": "AveRooms  definition unit derived temporal relationship",
+      "bm25": [
+        "sklearn_housing:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "cosine": 0.3508330285549164
+        }
+      ],
+      "rrf": [
+        "sklearn_housing:000"
+      ]
+    },
+    {
+      "column": "AveBedrms",
+      "query": "AveBedrms  definition unit derived temporal relationship",
+      "bm25": [
+        "sklearn_housing:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "cosine": 0.3354458212852478
+        }
+      ],
+      "rrf": [
+        "sklearn_housing:000"
+      ]
+    },
+    {
+      "column": "Population",
+      "query": "Population  definition unit derived temporal relationship",
+      "bm25": [
+        "sklearn_housing:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "cosine": 0.3950965106487274
+        }
+      ],
+      "rrf": [
+        "sklearn_housing:000"
+      ]
+    },
+    {
+      "column": "AveOccup",
+      "query": "AveOccup  definition unit derived temporal relationship",
+      "bm25": [
+        "sklearn_housing:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "cosine": 0.32158586382865906
+        }
+      ],
+      "rrf": [
+        "sklearn_housing:000"
+      ]
+    },
+    {
+      "column": "Latitude",
+      "query": "Latitude  definition unit derived temporal relationship",
+      "bm25": [
+        "sklearn_housing:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "cosine": 0.29889941215515137
+        }
+      ],
+      "rrf": [
+        "sklearn_housing:000"
+      ]
+    },
+    {
+      "column": "Longitude",
+      "query": "Longitude  definition unit derived temporal relationship",
+      "bm25": [
+        "sklearn_housing:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "sklearn_housing:000",
+          "cosine": 0.280365526676178
+        }
+      ],
+      "rrf": [
+        "sklearn_housing:000"
+      ]
+    }
+  ],
+  "selected_chunk_ids": [
+    "sklearn_housing:000"
+  ]
+}

@@ -1,0 +1,1687 @@
+{
+  "degree": 2,
+  "pairs": [
+    {
+      "columns": [
+        "AGEP",
+        "SCHL"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "AGEP",
+        "MAR"
+      ],
+      "weight": 1.0,
+      "cells": 80
+    },
+    {
+      "columns": [
+        "AGEP",
+        "SEX"
+      ],
+      "weight": 1.0,
+      "cells": 32
+    },
+    {
+      "columns": [
+        "AGEP",
+        "DIS"
+      ],
+      "weight": 1.0,
+      "cells": 32
+    },
+    {
+      "columns": [
+        "AGEP",
+        "CIT"
+      ],
+      "weight": 1.0,
+      "cells": 80
+    },
+    {
+      "columns": [
+        "AGEP",
+        "MIL"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "AGEP",
+        "ANC"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "AGEP",
+        "NATIVITY"
+      ],
+      "weight": 1.0,
+      "cells": 32
+    },
+    {
+      "columns": [
+        "AGEP",
+        "RELP"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "AGEP",
+        "DEAR"
+      ],
+      "weight": 1.0,
+      "cells": 32
+    },
+    {
+      "columns": [
+        "AGEP",
+        "DEYE"
+      ],
+      "weight": 1.0,
+      "cells": 32
+    },
+    {
+      "columns": [
+        "AGEP",
+        "DREM"
+      ],
+      "weight": 1.0,
+      "cells": 32
+    },
+    {
+      "columns": [
+        "AGEP",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 144
+    },
+    {
+      "columns": [
+        "AGEP",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 48
+    },
+    {
+      "columns": [
+        "AGEP",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 160
+    },
+    {
+      "columns": [
+        "AGEP",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "AGEP",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 512
+    },
+    {
+      "columns": [
+        "AGEP",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 512
+    },
+    {
+      "columns": [
+        "AGEP",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 512
+    },
+    {
+      "columns": [
+        "AGEP",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 32
+    },
+    {
+      "columns": [
+        "SCHL",
+        "MAR"
+      ],
+      "weight": 1.0,
+      "cells": 120
+    },
+    {
+      "columns": [
+        "SCHL",
+        "SEX"
+      ],
+      "weight": 1.0,
+      "cells": 48
+    },
+    {
+      "columns": [
+        "SCHL",
+        "DIS"
+      ],
+      "weight": 1.0,
+      "cells": 48
+    },
+    {
+      "columns": [
+        "SCHL",
+        "CIT"
+      ],
+      "weight": 1.0,
+      "cells": 120
+    },
+    {
+      "columns": [
+        "SCHL",
+        "MIL"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "SCHL",
+        "ANC"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "SCHL",
+        "NATIVITY"
+      ],
+      "weight": 1.0,
+      "cells": 48
+    },
+    {
+      "columns": [
+        "SCHL",
+        "RELP"
+      ],
+      "weight": 1.0,
+      "cells": 432
+    },
+    {
+      "columns": [
+        "SCHL",
+        "DEAR"
+      ],
+      "weight": 1.0,
+      "cells": 48
+    },
+    {
+      "columns": [
+        "SCHL",
+        "DEYE"
+      ],
+      "weight": 1.0,
+      "cells": 48
+    },
+    {
+      "columns": [
+        "SCHL",
+        "DREM"
+      ],
+      "weight": 1.0,
+      "cells": 48
+    },
+    {
+      "columns": [
+        "SCHL",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 216
+    },
+    {
+      "columns": [
+        "SCHL",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 72
+    },
+    {
+      "columns": [
+        "SCHL",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 240
+    },
+    {
+      "columns": [
+        "SCHL",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 144
+    },
+    {
+      "columns": [
+        "SCHL",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 768
+    },
+    {
+      "columns": [
+        "SCHL",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 768
+    },
+    {
+      "columns": [
+        "SCHL",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 768
+    },
+    {
+      "columns": [
+        "SCHL",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 48
+    },
+    {
+      "columns": [
+        "MAR",
+        "SEX"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "MAR",
+        "DIS"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "MAR",
+        "CIT"
+      ],
+      "weight": 1.0,
+      "cells": 25
+    },
+    {
+      "columns": [
+        "MAR",
+        "MIL"
+      ],
+      "weight": 1.0,
+      "cells": 20
+    },
+    {
+      "columns": [
+        "MAR",
+        "ANC"
+      ],
+      "weight": 1.0,
+      "cells": 20
+    },
+    {
+      "columns": [
+        "MAR",
+        "NATIVITY"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "MAR",
+        "RELP"
+      ],
+      "weight": 1.0,
+      "cells": 90
+    },
+    {
+      "columns": [
+        "MAR",
+        "DEAR"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "MAR",
+        "DEYE"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "MAR",
+        "DREM"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "MAR",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 45
+    },
+    {
+      "columns": [
+        "MAR",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 15
+    },
+    {
+      "columns": [
+        "MAR",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 50
+    },
+    {
+      "columns": [
+        "MAR",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 30
+    },
+    {
+      "columns": [
+        "MAR",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 160
+    },
+    {
+      "columns": [
+        "MAR",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 160
+    },
+    {
+      "columns": [
+        "MAR",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 160
+    },
+    {
+      "columns": [
+        "MAR",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "SEX",
+        "DIS"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "SEX",
+        "CIT"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "SEX",
+        "MIL"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "SEX",
+        "ANC"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "SEX",
+        "NATIVITY"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "SEX",
+        "RELP"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "SEX",
+        "DEAR"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "SEX",
+        "DEYE"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "SEX",
+        "DREM"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "SEX",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 18
+    },
+    {
+      "columns": [
+        "SEX",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "SEX",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 20
+    },
+    {
+      "columns": [
+        "SEX",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "SEX",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "SEX",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "SEX",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "SEX",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "DIS",
+        "CIT"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "DIS",
+        "MIL"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "DIS",
+        "ANC"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "DIS",
+        "NATIVITY"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "DIS",
+        "RELP"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "DIS",
+        "DEAR"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "DIS",
+        "DEYE"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "DIS",
+        "DREM"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "DIS",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 18
+    },
+    {
+      "columns": [
+        "DIS",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "DIS",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 20
+    },
+    {
+      "columns": [
+        "DIS",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "DIS",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "DIS",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "DIS",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "DIS",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "CIT",
+        "MIL"
+      ],
+      "weight": 1.0,
+      "cells": 20
+    },
+    {
+      "columns": [
+        "CIT",
+        "ANC"
+      ],
+      "weight": 1.0,
+      "cells": 20
+    },
+    {
+      "columns": [
+        "CIT",
+        "NATIVITY"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "CIT",
+        "RELP"
+      ],
+      "weight": 1.0,
+      "cells": 90
+    },
+    {
+      "columns": [
+        "CIT",
+        "DEAR"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "CIT",
+        "DEYE"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "CIT",
+        "DREM"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "CIT",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 45
+    },
+    {
+      "columns": [
+        "CIT",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 15
+    },
+    {
+      "columns": [
+        "CIT",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 50
+    },
+    {
+      "columns": [
+        "CIT",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 30
+    },
+    {
+      "columns": [
+        "CIT",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 160
+    },
+    {
+      "columns": [
+        "CIT",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 160
+    },
+    {
+      "columns": [
+        "CIT",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 160
+    },
+    {
+      "columns": [
+        "CIT",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 10
+    },
+    {
+      "columns": [
+        "MIL",
+        "ANC"
+      ],
+      "weight": 1.0,
+      "cells": 16
+    },
+    {
+      "columns": [
+        "MIL",
+        "NATIVITY"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "MIL",
+        "RELP"
+      ],
+      "weight": 1.0,
+      "cells": 72
+    },
+    {
+      "columns": [
+        "MIL",
+        "DEAR"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "MIL",
+        "DEYE"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "MIL",
+        "DREM"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "MIL",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "MIL",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "MIL",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 40
+    },
+    {
+      "columns": [
+        "MIL",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "MIL",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "MIL",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "MIL",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "MIL",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "ANC",
+        "NATIVITY"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "ANC",
+        "RELP"
+      ],
+      "weight": 1.0,
+      "cells": 72
+    },
+    {
+      "columns": [
+        "ANC",
+        "DEAR"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "ANC",
+        "DEYE"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "ANC",
+        "DREM"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "ANC",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "ANC",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "ANC",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 40
+    },
+    {
+      "columns": [
+        "ANC",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "ANC",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "ANC",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "ANC",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "ANC",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "NATIVITY",
+        "RELP"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "NATIVITY",
+        "DEAR"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "NATIVITY",
+        "DEYE"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "NATIVITY",
+        "DREM"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "NATIVITY",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 18
+    },
+    {
+      "columns": [
+        "NATIVITY",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "NATIVITY",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 20
+    },
+    {
+      "columns": [
+        "NATIVITY",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "NATIVITY",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "NATIVITY",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "NATIVITY",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "NATIVITY",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "RELP",
+        "DEAR"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "RELP",
+        "DEYE"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "RELP",
+        "DREM"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "RELP",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 162
+    },
+    {
+      "columns": [
+        "RELP",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 54
+    },
+    {
+      "columns": [
+        "RELP",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 180
+    },
+    {
+      "columns": [
+        "RELP",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 108
+    },
+    {
+      "columns": [
+        "RELP",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 576
+    },
+    {
+      "columns": [
+        "RELP",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 576
+    },
+    {
+      "columns": [
+        "RELP",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 576
+    },
+    {
+      "columns": [
+        "RELP",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "DEAR",
+        "DEYE"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "DEAR",
+        "DREM"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "DEAR",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 18
+    },
+    {
+      "columns": [
+        "DEAR",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "DEAR",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 20
+    },
+    {
+      "columns": [
+        "DEAR",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "DEAR",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "DEAR",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "DEAR",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "DEAR",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "DEYE",
+        "DREM"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "DEYE",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 18
+    },
+    {
+      "columns": [
+        "DEYE",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "DEYE",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 20
+    },
+    {
+      "columns": [
+        "DEYE",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "DEYE",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "DEYE",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "DEYE",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "DEYE",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "DREM",
+        "RAC1P"
+      ],
+      "weight": 1.0,
+      "cells": 18
+    },
+    {
+      "columns": [
+        "DREM",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "DREM",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 20
+    },
+    {
+      "columns": [
+        "DREM",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "DREM",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "DREM",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "DREM",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "DREM",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "RAC1P",
+        "GCL"
+      ],
+      "weight": 1.0,
+      "cells": 27
+    },
+    {
+      "columns": [
+        "RAC1P",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 90
+    },
+    {
+      "columns": [
+        "RAC1P",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 54
+    },
+    {
+      "columns": [
+        "RAC1P",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "RAC1P",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "RAC1P",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "RAC1P",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 18
+    },
+    {
+      "columns": [
+        "GCL",
+        "COW"
+      ],
+      "weight": 1.0,
+      "cells": 30
+    },
+    {
+      "columns": [
+        "GCL",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 18
+    },
+    {
+      "columns": [
+        "GCL",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "GCL",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "GCL",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "GCL",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "COW",
+        "ESR"
+      ],
+      "weight": 1.0,
+      "cells": 60
+    },
+    {
+      "columns": [
+        "COW",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 320
+    },
+    {
+      "columns": [
+        "COW",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 320
+    },
+    {
+      "columns": [
+        "COW",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 320
+    },
+    {
+      "columns": [
+        "COW",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 20
+    },
+    {
+      "columns": [
+        "ESR",
+        "WKHP"
+      ],
+      "weight": 1.0,
+      "cells": 192
+    },
+    {
+      "columns": [
+        "ESR",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 192
+    },
+    {
+      "columns": [
+        "ESR",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 192
+    },
+    {
+      "columns": [
+        "ESR",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "WKHP",
+        "JWMNP"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "WKHP",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "WKHP",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "JWMNP",
+        "PINCP"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "JWMNP",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "PINCP",
+        "same_address_1year"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    }
+  ],
+  "excluded_pairs": [],
+  "max_cells": 10000
+}

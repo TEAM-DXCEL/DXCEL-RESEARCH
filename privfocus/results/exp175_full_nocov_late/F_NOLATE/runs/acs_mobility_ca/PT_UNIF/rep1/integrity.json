@@ -1,0 +1,31 @@
+{
+ "passed": true,
+ "rows": 64000,
+ "columns": 21,
+ "special_cells": {
+  "WKHP": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 13082,
+   "collisions_moved": 37,
+   "collisions_left": 0
+  },
+  "JWMNP": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 21430,
+   "collisions_moved": 66,
+   "collisions_left": 0
+  },
+  "PINCP": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 10149,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  }
+ }
+}

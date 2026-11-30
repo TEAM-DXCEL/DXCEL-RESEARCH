@@ -1,0 +1,18 @@
+{
+ "age": 8,
+ "job": 12,
+ "marital": 3,
+ "education": 4,
+ "default": 2,
+ "balance": 14,
+ "housing": 2,
+ "loan": 2,
+ "contact": 3,
+ "day": 31,
+ "month": 12,
+ "campaign": 18,
+ "pdays": 22,
+ "previous": 16,
+ "poutcome": 4,
+ "y": 2
+}

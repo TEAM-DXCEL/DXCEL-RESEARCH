@@ -1,0 +1,36 @@
+{
+ "passed": true,
+ "condition": "F_RAG",
+ "rounds": 2,
+ "measurements": 16,
+ "gaussian_rho": 0.02145207443894431,
+ "selection_rho": 0.00046829888464021505,
+ "rho_tree": 0.002435597035953837,
+ "rho_used": 0.024355970359538362,
+ "rho_unspent": 0.0,
+ "epsilon_upper": 0.9999999999999999,
+ "candidates": 5,
+ "late_pairs": [
+  [
+   "AveBedrms",
+   "AveRooms"
+  ],
+  [
+   "AveOccup",
+   "AveRooms"
+  ],
+  [
+   "AveBedrms",
+   "AveOccup"
+  ],
+  [
+   "Latitude",
+   "Longitude"
+  ],
+  [
+   "HouseAge",
+   "MedInc"
+  ]
+ ],
+ "skipped_model_size": []
+}

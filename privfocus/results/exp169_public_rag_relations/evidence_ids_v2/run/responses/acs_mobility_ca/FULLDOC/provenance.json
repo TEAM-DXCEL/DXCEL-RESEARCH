@@ -1,0 +1,206 @@
+[
+  {
+    "rank": 1,
+    "selected_units": [
+      {
+        "id": "ebbc8815882",
+        "chunk_id": "acs2018_dictionary:002",
+        "start": 548,
+        "end": 666
+      },
+      {
+        "id": "ed885ecd60a",
+        "chunk_id": "acs2018_dictionary:000",
+        "start": 1344,
+        "end": 1431
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "selected_units": [
+      {
+        "id": "ebbc8815882",
+        "chunk_id": "acs2018_dictionary:002",
+        "start": 548,
+        "end": 666
+      },
+      {
+        "id": "ef5e786c689",
+        "chunk_id": "acs2018_dictionary:000",
+        "start": 1435,
+        "end": 1521
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "selected_units": [
+      {
+        "id": "ebbc8815882",
+        "chunk_id": "acs2018_dictionary:002",
+        "start": 548,
+        "end": 666
+      },
+      {
+        "id": "e9a377c1577",
+        "chunk_id": "acs2018_dictionary:000",
+        "start": 1525,
+        "end": 1660
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "selected_units": [
+      {
+        "id": "e5b8ed375e5",
+        "chunk_id": "acs2018_dictionary:002",
+        "start": 670,
+        "end": 1041
+      },
+      {
+        "id": "e01ff36506c",
+        "chunk_id": "acs2018_dictionary:000",
+        "start": 478,
+        "end": 1340
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "selected_units": [
+      {
+        "id": "e5b8ed375e5",
+        "chunk_id": "acs2018_dictionary:002",
+        "start": 670,
+        "end": 1041
+      },
+      {
+        "id": "eadfba2d063",
+        "chunk_id": "acs2018_dictionary:002",
+        "start": 81,
+        "end": 320
+      }
+    ]
+  },
+  {
+    "rank": 6,
+    "selected_units": [
+      {
+        "id": "e5b8ed375e5",
+        "chunk_id": "acs2018_dictionary:002",
+        "start": 670,
+        "end": 1041
+      },
+      {
+        "id": "e611f878543",
+        "chunk_id": "acs2018_dictionary:000",
+        "start": 1835,
+        "end": 2016
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "selected_units": [
+      {
+        "id": "ec148217d4b",
+        "chunk_id": "acs2018_dictionary:000",
+        "start": 155,
+        "end": 474
+      },
+      {
+        "id": "ead35fca010",
+        "chunk_id": "acs2018_dictionary:002",
+        "start": 1045,
+        "end": 1135
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "selected_units": [
+      {
+        "id": "ea000b92b54",
+        "chunk_id": "acs2018_dictionary:000",
+        "start": 43,
+        "end": 151
+      },
+      {
+        "id": "e7a9063c965",
+        "chunk_id": "acs2018_dictionary:001",
+        "start": 1373,
+        "end": 2380
+      }
+    ]
+  },
+  {
+    "rank": 9,
+    "selected_units": [
+      {
+        "id": "ea000b92b54",
+        "chunk_id": "acs2018_dictionary:000",
+        "start": 43,
+        "end": 151
+      },
+      {
+        "id": "e5a8e55a1e4",
+        "chunk_id": "acs2018_dictionary:001",
+        "start": 268,
+        "end": 577
+      }
+    ]
+  },
+  {
+    "rank": 10,
+    "selected_units": [
+      {
+        "id": "ea000b92b54",
+        "chunk_id": "acs2018_dictionary:000",
+        "start": 43,
+        "end": 151
+      },
+      {
+        "id": "e5b8ed375e5",
+        "chunk_id": "acs2018_dictionary:002",
+        "start": 670,
+        "end": 1041
+      }
+    ]
+  },
+  {
+    "rank": 11,
+    "selected_units": [
+      {
+        "id": "ea000b92b54",
+        "chunk_id": "acs2018_dictionary:000",
+        "start": 43,
+        "end": 151
+      },
+      {
+        "id": "eadfba2d063",
+        "chunk_id": "acs2018_dictionary:002",
+        "start": 81,
+        "end": 320
+      }
+    ]
+  },
+  {
+    "rank": 12,
+    "selected_units": [
+      {
+        "id": "ea000b92b54",
+        "chunk_id": "acs2018_dictionary:000",
+        "start": 43,
+        "end": 151
+      },
+      {
+        "id": "ea3942d6841",
+        "chunk_id": "acs2018_dictionary:002",
+        "start": 1139,
+        "end": 1567
+      }
+    ]
+  }
+]

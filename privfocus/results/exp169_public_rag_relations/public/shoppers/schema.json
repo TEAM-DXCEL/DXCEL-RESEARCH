@@ -1,0 +1,204 @@
+{
+  "dataset": "shoppers",
+  "target": "Revenue",
+  "columns": [
+    {
+      "name": "Administrative",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1000
+      ]
+    },
+    {
+      "name": "Administrative_Duration",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        86400
+      ]
+    },
+    {
+      "name": "Informational",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1000
+      ]
+    },
+    {
+      "name": "Informational_Duration",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        86400
+      ]
+    },
+    {
+      "name": "ProductRelated",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        10000
+      ]
+    },
+    {
+      "name": "ProductRelated_Duration",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        86400
+      ]
+    },
+    {
+      "name": "BounceRates",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ExitRates",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "PageValues",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        100000
+      ]
+    },
+    {
+      "name": "SpecialDay",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "Month",
+      "type": "cat",
+      "categories": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "June",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ]
+    },
+    {
+      "name": "OperatingSystems",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "name": "Browser",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ]
+    },
+    {
+      "name": "Region",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "name": "TrafficType",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "name": "VisitorType",
+      "type": "cat",
+      "categories": [
+        "Returning_Visitor",
+        "New_Visitor",
+        "Other"
+      ]
+    },
+    {
+      "name": "Weekend",
+      "type": "cat",
+      "categories": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "name": "Revenue",
+      "type": "cat",
+      "categories": [
+        "False",
+        "True"
+      ]
+    }
+  ],
+  "policy": "Fixed clipping bounds are researcher policy, not population extrema. No target pairs in added LATE."
+}
