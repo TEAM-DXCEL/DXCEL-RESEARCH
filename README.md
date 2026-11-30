@@ -6,7 +6,6 @@
 
 - [방법과 코드 안내](privfocus/CODE_GUIDE.md)
 - [실행·재현 안내](privfocus/REPRODUCIBILITY.md)
-- [상세설계서 PDF](privfocus/results/exp175_full_nocov_late/toc_fix_20261130/PrivFocus_상세설계서_v0.3_목차수정.pdf)
 - [반복별 결과·통제 비교](privfocus/results/exp175_full_nocov_late/summary/report.md)
 
 `experiments/`, `scripts/`, `results/`, `결과표/`의 기존 내용은 과거 연구 기록입니다. 최종 방법의 활성 설정은 `privfocus/`의 F_RAG 프로토콜을 기준으로 읽어 주세요.

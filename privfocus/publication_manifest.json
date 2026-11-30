@@ -12722,11 +12722,6 @@
       "bytes": 416,
       "frozen_match": null
     },
-    "results/exp175_full_nocov_late/design_document_20261124/PrivFocus_EXP175_상세설계서.pdf": {
-      "sha256": "b6058f7061f49dca58ff63bc56ab0260b1791a7558dcda144847f46ac04f490b",
-      "bytes": 194804,
-      "frozen_match": null
-    },
     "results/exp175_full_nocov_late/design_document_20261124/PrivFocus_EXP175_상세설계서.doc": {
       "sha256": "3303bda48665c6878fce65da232c6ca3c7018ab6ce49637e5b5b1d78fcc72386",
       "bytes": 104448,
@@ -12740,11 +12735,6 @@
     "results/exp175_full_nocov_late/toc_fix_20261130/PrivFocus_상세설계서_v0.3_목차수정.docx": {
       "sha256": "e4f5858db936f69bdb7e1609dbd320bee594de2be900cc2f65019c6304e1f02f",
       "bytes": 51051,
-      "frozen_match": null
-    },
-    "results/exp175_full_nocov_late/toc_fix_20261130/PrivFocus_상세설계서_v0.3_목차수정.pdf": {
-      "sha256": "4c83fb61f777026637eed50bf1f7a5e739bc3d75cef19ba66e61fda65218676c",
-      "bytes": 223008,
       "frozen_match": null
     },
     "results/exp175_full_nocov_late/toc_fix_20261130/verification.json": {
@@ -12990,5 +12980,9 @@
       "reason": "raw input rows"
     }
   ],
-  "note": "Original absolute paths / historical execution configuration retained. Raw data, credentials, weights and environment binaries excluded. Large synthetic outputs are separately archived."
+  "note": "Original absolute paths / historical execution configuration retained. Raw data, credentials, weights and environment binaries excluded. Large synthetic outputs are separately archived.",
+  "excluded_by_user_request": [
+    "results/exp175_full_nocov_late/design_document_20261124/PrivFocus_EXP175_상세설계서.pdf",
+    "results/exp175_full_nocov_late/toc_fix_20261130/PrivFocus_상세설계서_v0.3_목차수정.pdf"
+  ]
 }

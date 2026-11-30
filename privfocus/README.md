@@ -19,7 +19,7 @@ LLM은 실제 행이나 비공개 통계를 읽지 않습니다. 관계를 통�
 
 | 목적 | 자료 |
 |---|---|
-| 전체 설계·입력·출력 | [상세설계서 Word](results/exp175_full_nocov_late/toc_fix_20261130/PrivFocus_상세설계서_v0.3_목차수정.docx) · [PDF](results/exp175_full_nocov_late/toc_fix_20261130/PrivFocus_상세설계서_v0.3_목차수정.pdf) |
+| 전체 설계·입력·출력 | [상세설계서 Word](results/exp175_full_nocov_late/toc_fix_20261130/PrivFocus_상세설계서_v0.3_목차수정.docx) |
 | 실험 번호와 실제 역할 | [코드·실험 안내](CODE_GUIDE.md) |
 | 실행·재현 범위 | [재현 안내](REPRODUCIBILITY.md) |
 | 원래 최종 실험 기록 | [EXP175 상세 기록](experiments/EXP-175_full_nocov_late.md) |
