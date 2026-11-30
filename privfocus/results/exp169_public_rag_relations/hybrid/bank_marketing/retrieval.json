@@ -1,0 +1,248 @@
+{
+  "method": "BM25 + official BGE-M3 ONNX dense CLS L2 + RRF(k=60)",
+  "queries": [
+    {
+      "column": "age",
+      "query": "age  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.3810317814350128
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "job",
+      "query": "job  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.3744940757751465
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "marital",
+      "query": "marital  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.3507372736930847
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "education",
+      "query": "education  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.3399830460548401
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "default",
+      "query": "default  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.3311336636543274
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "balance",
+      "query": "balance  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.33293813467025757
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "housing",
+      "query": "housing  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.35129547119140625
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "loan",
+      "query": "loan  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.3893212080001831
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "contact",
+      "query": "contact  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.3844826817512512
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "day",
+      "query": "day  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.33261987566947937
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "month",
+      "query": "month  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.35109370946884155
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "campaign",
+      "query": "campaign  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.3759790360927582
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "pdays",
+      "query": "pdays  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.3159848749637604
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "previous",
+      "query": "previous  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.35443657636642456
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    },
+    {
+      "column": "poutcome",
+      "query": "poutcome  definition unit derived temporal relationship",
+      "bm25": [
+        "bank_names:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "bank_names:000",
+          "cosine": 0.3266872763633728
+        }
+      ],
+      "rrf": [
+        "bank_names:000"
+      ]
+    }
+  ],
+  "selected_chunk_ids": [
+    "bank_names:000"
+  ]
+}

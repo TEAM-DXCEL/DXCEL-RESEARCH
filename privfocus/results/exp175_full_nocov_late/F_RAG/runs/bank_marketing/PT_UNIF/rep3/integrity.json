@@ -1,0 +1,31 @@
+{
+ "passed": true,
+ "rows": 36000,
+ "columns": 16,
+ "special_cells": {
+  "balance": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 2751,
+   "collisions_moved": 5,
+   "collisions_left": 0
+  },
+  "pdays": {
+   "atoms": [
+    -1.0
+   ],
+   "special_rows": 29404,
+   "collisions_moved": 21,
+   "collisions_left": 0
+  },
+  "previous": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 29384,
+   "collisions_moved": 1111,
+   "collisions_left": 0
+  }
+ }
+}

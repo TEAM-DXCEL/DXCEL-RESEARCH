@@ -1,0 +1,79 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "acs_mobility_ca",
+ "arm": "PT_MID",
+ "rep": 2,
+ "seed": 2,
+ "label": "EXP175 F_NOLATE: FULL, no Coverage/Defer/LATE (bin-midpoint decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-21T21:54:34+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "45e0b37d2032844247bf7b3460c811ac4e0db1cd63ada21aae579405a37cc5ab",
+ "release_sha256": "79c9f2648beeb22a69bf88fc63a16c012d3fcf10b6f1bcb3d48df048f205d999",
+ "train_sha256": "33054666c5847e7447e50226f1418cc0948b87e855aed67a91325d917ebf2d33",
+ "native_output_n": 64000,
+ "backend": "cpu",
+ "cores": [
+  40,
+  41,
+  42,
+  43
+ ],
+ "pid": 2514590,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700002,
+ "sampling_seed": 1700002,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [],
+ "reserve_fraction_of_rho": 0.0,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "WKHP": [
+   0.0
+  ],
+  "JWMNP": [
+   0.0
+  ],
+  "PINCP": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 64000,
+ "synthetic_sha256": "c1bbd7df279c74334e29018ccfaba401afab28b37b6a1031077b5259718a0405",
+ "bins": {
+  "WKHP": 30,
+  "JWMNP": 31,
+  "PINCP": 31
+ },
+ "states": {
+  "WKHP": 31,
+  "JWMNP": 32,
+  "PINCP": 32
+ },
+ "aim_rounds": 68,
+ "late_pairs": [],
+ "mixed_resolution_check_passed": true,
+ "same_dp_run_as": "/home/youngseok3/Dxcel/results/exp175_full_nocov_late/F_NOLATE/runs/acs_mobility_ca/PT_UNIF/rep2",
+ "post_processing_only": true,
+ "finished_kst": "2026-11-22T00:12:23+09:00",
+ "elapsed_seconds": 8269.05526987114,
+ "condition": "F_NOLATE",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/acs_mobility_ca/rep2",
+ "late_enabled": false,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

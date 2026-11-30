@@ -1,0 +1,165 @@
+{
+  "dataset": "magic",
+  "candidates": [
+    {
+      "columns": [
+        "fLength",
+        "fWidth"
+      ],
+      "relation_type": "D",
+      "reason": "Both columns define the major and minor axes of the same ellipse, respectively.",
+      "support_kind": "direct",
+      "rank": 1,
+      "evidence": [
+        {
+          "chunk_id": "magic_names:000",
+          "quote": "1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        },
+        {
+          "chunk_id": "uci159_variables:000",
+          "quote": "Dataset: MAGIC Gamma Telescope\nPublic variable definitions:\n    1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "fConc",
+        "fConc1"
+      ],
+      "relation_type": "D",
+      "reason": "Both columns are ratios normalized by fSize, differing only in the numerator (sum of two highest pixels vs. highest pixel).",
+      "support_kind": "direct",
+      "rank": 2,
+      "evidence": [
+        {
+          "chunk_id": "magic_names:000",
+          "quote": "1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        },
+        {
+          "chunk_id": "uci159_variables:000",
+          "quote": "Dataset: MAGIC Gamma Telescope\nPublic variable definitions:\n    1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "relation_type": "D",
+      "reason": "Both columns represent the 3rd root of the third moment, calculated along the major and minor axes respectively.",
+      "support_kind": "direct",
+      "rank": 3,
+      "evidence": [
+        {
+          "chunk_id": "magic_names:000",
+          "quote": "1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        },
+        {
+          "chunk_id": "uci159_variables:000",
+          "quote": "Dataset: MAGIC Gamma Telescope\nPublic variable definitions:\n    1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "fAsym",
+        "fLength"
+      ],
+      "relation_type": "D",
+      "reason": "fAsym is defined as a distance projected onto the major axis, which is defined by fLength.",
+      "support_kind": "inference",
+      "rank": 4,
+      "evidence": [
+        {
+          "chunk_id": "magic_names:000",
+          "quote": "1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        },
+        {
+          "chunk_id": "uci159_variables:000",
+          "quote": "Dataset: MAGIC Gamma Telescope\nPublic variable definitions:\n    1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "fM3Long",
+        "fLength"
+      ],
+      "relation_type": "D",
+      "reason": "fM3Long is the third moment calculated along the major axis, which is defined by fLength.",
+      "support_kind": "inference",
+      "rank": 5,
+      "evidence": [
+        {
+          "chunk_id": "magic_names:000",
+          "quote": "1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        },
+        {
+          "chunk_id": "uci159_variables:000",
+          "quote": "Dataset: MAGIC Gamma Telescope\nPublic variable definitions:\n    1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "fM3Trans",
+        "fWidth"
+      ],
+      "relation_type": "D",
+      "reason": "fM3Trans is the third moment calculated along the minor axis, which is defined by fWidth.",
+      "support_kind": "inference",
+      "rank": 6,
+      "evidence": [
+        {
+          "chunk_id": "magic_names:000",
+          "quote": "1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        },
+        {
+          "chunk_id": "uci159_variables:000",
+          "quote": "Dataset: MAGIC Gamma Telescope\nPublic variable definitions:\n    1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "fAlpha",
+        "fLength"
+      ],
+      "relation_type": "D",
+      "reason": "fAlpha is the angle of the major axis, which is the geometric entity defined by fLength.",
+      "support_kind": "inference",
+      "rank": 7,
+      "evidence": [
+        {
+          "chunk_id": "magic_names:000",
+          "quote": "1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        },
+        {
+          "chunk_id": "uci159_variables:000",
+          "quote": "Dataset: MAGIC Gamma Telescope\nPublic variable definitions:\n    1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "fDist",
+        "fAsym"
+      ],
+      "relation_type": "D",
+      "reason": "Both columns represent distances relative to the center of the ellipse, with fAsym being a projected distance and fDist being the distance from the origin.",
+      "support_kind": "inference",
+      "rank": 8,
+      "evidence": [
+        {
+          "chunk_id": "magic_names:000",
+          "quote": "1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        },
+        {
+          "chunk_id": "uci159_variables:000",
+          "quote": "Dataset: MAGIC Gamma Telescope\nPublic variable definitions:\n    1.  fLength:  continuous  # major axis of ellipse [mm]\n    2.  fWidth:   continuous  # minor axis of ellipse [mm] \n    3.  fSize:    continuous  # 10-log of sum of content of all pixels [in #phot]\n    4.  fConc:    continuous  # ratio of sum of two highest pixels over fSize  [ratio]\n    5.  fConc1:   continuous  # ratio of highest pixel over fSize  [ratio]\n    6.  fAsym:    continuous  # distance from highest pixel to center, projected onto major axis [mm]\n    7.  fM3Long:  continuous  # 3rd root of third moment along major axis  [mm] \n    8.  fM3Trans: continuous  # 3rd root of third moment along minor axis  [mm]\n    9.  fAlpha:   continuous  # angle of major axis with vector to origin [deg]\n   10.  fDist:    continuous  # distance from origin to center of ellipse [mm]\n   11.  class:    g,h         # gamma (signal), hadron (background)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "capital-gain",
+   "hours-per-week"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 19.49779068666047,
+  "selection_rho": 0.00014613582215723024,
+  "measurement_rho": 0.0013152223994150718,
+  "rho_used": 0.018559249413968235,
+  "dp_model_change": 1051.5338134765625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "age",
+   "capital-gain"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 19.49779068666047,
+  "selection_rho": 0.00014613582215723024,
+  "measurement_rho": 0.0013152223994150718,
+  "rho_used": 0.020020607635540536,
+  "dp_model_change": 1183.630126953125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "capital-gain",
+   "capital-loss"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 17.100693680505447,
+  "selection_rho": 0.00018997656880439983,
+  "measurement_rho": 0.0017097891192395982,
+  "rho_used": 0.021920373323584534,
+  "dp_model_change": 1552.39404296875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

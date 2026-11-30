@@ -1,0 +1,71 @@
+{
+ "passed": true,
+ "rows": 10000,
+ "columns": 18,
+ "special_cells": {
+  "Administrative": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 4618,
+   "collisions_moved": 525,
+   "collisions_left": 0
+  },
+  "Administrative_Duration": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 4745,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "Informational": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 7905,
+   "collisions_moved": 377,
+   "collisions_left": 0
+  },
+  "Informational_Duration": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 8047,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "ProductRelated_Duration": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 615,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "BounceRates": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 4399,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "PageValues": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 7766,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "SpecialDay": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 8871,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  }
+ }
+}

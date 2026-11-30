@@ -1,0 +1,24 @@
+{
+ "passed": true,
+ "condition": "F_RAG",
+ "rounds": 56,
+ "measurements": 74,
+ "gaussian_rho": 0.019961239957789163,
+ "selection_rho": 0.001959133365795368,
+ "rho_tree": 0.002435597035953837,
+ "rho_used": 0.024355970359538355,
+ "rho_unspent": 0.0,
+ "epsilon_upper": 0.9999999999999997,
+ "candidates": 5,
+ "late_pairs": [
+  [
+   "housing",
+   "loan"
+  ],
+  [
+   "poutcome",
+   "previous"
+  ]
+ ],
+ "skipped_model_size": []
+}

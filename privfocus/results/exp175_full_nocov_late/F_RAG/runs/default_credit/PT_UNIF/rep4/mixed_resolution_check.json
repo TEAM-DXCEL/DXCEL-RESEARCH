@@ -1,0 +1,12 @@
+{
+ "passed": true,
+ "measurements": 79,
+ "aggregated": 40,
+ "levels": {
+  "None": 15,
+  "32": 0,
+  "16": 14,
+  "8": 26
+ },
+ "mismatches": []
+}

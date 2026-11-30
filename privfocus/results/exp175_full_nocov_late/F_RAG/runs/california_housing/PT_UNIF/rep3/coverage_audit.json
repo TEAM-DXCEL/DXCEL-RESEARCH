@@ -1,0 +1,726 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "Latitude",
+   "Longitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "MedInc",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Latitude",
+   "Longitude"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "Longitude",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "Latitude",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 5,
+  "clique": [
+   "HouseAge",
+   "Longitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 6,
+  "clique": [
+   "HouseAge",
+   "Population"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 7,
+  "clique": [
+   "MedInc",
+   "AveRooms"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 8,
+  "clique": [
+   "AveOccup",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 9,
+  "clique": [
+   "AveBedrms",
+   "Population"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 10,
+  "clique": [
+   "MedInc",
+   "AveBedrms"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 11,
+  "clique": [
+   "AveOccup",
+   "Longitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 12,
+  "clique": [
+   "HouseAge",
+   "Latitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 117,
+  "cliques": 45,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 13,
+  "clique": [
+   "Longitude"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 75,
+  "cliques": 31,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 14,
+  "clique": [
+   "Latitude",
+   "Longitude"
+  ],
+  "level": 16,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 105,
+  "cliques": 41,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 15,
+  "clique": [
+   "MedInc",
+   "HouseAge"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 105,
+  "cliques": 41,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 16,
+  "clique": [
+   "Longitude",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 93,
+  "cliques": 37,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 17,
+  "clique": [
+   "MedInc",
+   "AveOccup"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 111,
+  "cliques": 43,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 18,
+  "clique": [
+   "AveRooms",
+   "Latitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 90,
+  "cliques": 36,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 19,
+  "clique": [
+   "MedInc",
+   "AveRooms"
+  ],
+  "level": 16,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 66,
+  "cliques": 28,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 20,
+  "clique": [
+   "HouseAge",
+   "Latitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 87,
+  "cliques": 35,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 21,
+  "clique": [
+   "HouseAge",
+   "Population"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 87,
+  "cliques": 35,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 22,
+  "clique": [
+   "HouseAge",
+   "Longitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 87,
+  "cliques": 35,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 23,
+  "clique": [
+   "MedInc",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 87,
+  "cliques": 35,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 24,
+  "clique": [
+   "Population",
+   "Latitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 93,
+  "cliques": 37,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 25,
+  "clique": [
+   "HouseAge",
+   "AveBedrms"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 84,
+  "cliques": 34,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 26,
+  "clique": [
+   "Latitude",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 72,
+  "cliques": 30,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 27,
+  "clique": [
+   "MedInc",
+   "Longitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 87,
+  "cliques": 35,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 28,
+  "clique": [
+   "MedInc"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 87,
+  "cliques": 35,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 29,
+  "clique": [
+   "AveRooms",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 87,
+  "cliques": 35,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 30,
+  "clique": [
+   "AveOccup",
+   "Longitude"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 75,
+  "cliques": 31,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 31,
+  "clique": [
+   "Latitude",
+   "MedHouseVal"
+  ],
+  "level": 16,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 75,
+  "cliques": 31,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 32,
+  "clique": [
+   "Longitude",
+   "MedHouseVal"
+  ],
+  "level": 16,
+  "bonus": 0.0,
+  "covered_before": [
+   "AveBedrms",
+   "AveOccup",
+   "AveRooms",
+   "HouseAge",
+   "Latitude",
+   "Longitude",
+   "MedHouseVal",
+   "MedInc",
+   "Population"
+  ],
+  "strength": 0.0,
+  "candidates": 75,
+  "cliques": 31,
+  "exact_scores_saved": false
+ }
+]

@@ -1,0 +1,528 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "Latitude",
+   "Longitude"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.0013852458141987445,
+  "dp_model_change": 18152.5078125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "MedInc",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.0015374706289458591,
+  "dp_model_change": 9825.345703125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "MedInc",
+   "AveRooms"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.0016896954436929738,
+  "dp_model_change": 10547.6982421875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "Longitude",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.0018419202584400885,
+  "dp_model_change": 7642.103515625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 5,
+  "clique": [
+   "HouseAge",
+   "Longitude"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.001994145073187203,
+  "dp_model_change": 5979.13134765625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 6,
+  "clique": [
+   "AveRooms",
+   "Longitude"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.0021463698879343176,
+  "dp_model_change": 5625.05908203125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 7,
+  "clique": [
+   "AveRooms",
+   "AveOccup"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.0022985947026814323,
+  "dp_model_change": 4614.046875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 8,
+  "clique": [
+   "Latitude",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.002450819517428547,
+  "dp_model_change": 4951.078125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 9,
+  "clique": [
+   "HouseAge",
+   "Population"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.0026030443321756616,
+  "dp_model_change": 5122.5791015625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 10,
+  "clique": [
+   "AveOccup",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.0027552691469227763,
+  "dp_model_change": 4291.9140625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 11,
+  "clique": [
+   "MedInc",
+   "AveBedrms"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.002907493961669891,
+  "dp_model_change": 4009.32568359375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 12,
+  "clique": [
+   "HouseAge",
+   "Latitude"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.0030597187764170057,
+  "dp_model_change": 3775.6123046875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 13,
+  "clique": [
+   "AveOccup",
+   "Longitude"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.0032119435911641203,
+  "dp_model_change": 3781.9658203125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 14,
+  "clique": [
+   "MedHouseVal"
+  ],
+  "level": null,
+  "cells": 32,
+  "sigma": 60.41169489381925,
+  "selection_rho": 1.5222481474711486e-05,
+  "measurement_rho": 0.00013700233327240333,
+  "rho_used": 0.003364168405911235,
+  "dp_model_change": 828.837646484375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 15,
+  "clique": [
+   "AveRooms",
+   "AveBedrms"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.003973067664899695,
+  "dp_model_change": 3109.310546875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 16,
+  "clique": [
+   "Latitude",
+   "Longitude"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.004581966923888154,
+  "dp_model_change": 8371.0087890625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 17,
+  "clique": [
+   "AveRooms",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.005190866182876614,
+  "dp_model_change": 2824.04248046875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 18,
+  "clique": [
+   "Population",
+   "AveOccup"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.005799765441865073,
+  "dp_model_change": 3305.081787109375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 19,
+  "clique": [
+   "Longitude",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.006408664700853533,
+  "dp_model_change": 2021.5443115234375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 20,
+  "clique": [
+   "HouseAge",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.007017563959841992,
+  "dp_model_change": 2392.630126953125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 21,
+  "clique": [
+   "HouseAge",
+   "Longitude"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.00762646321883045,
+  "dp_model_change": 1722.983154296875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 22,
+  "clique": [
+   "MedInc",
+   "AveOccup"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.008235362477818909,
+  "dp_model_change": 2452.89404296875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 23,
+  "clique": [
+   "Latitude",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.008844261736807368,
+  "dp_model_change": 1815.014892578125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 24,
+  "clique": [
+   "MedInc",
+   "MedHouseVal"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.009453160995795826,
+  "dp_model_change": 1808.517578125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 25,
+  "clique": [
+   "AveBedrms",
+   "AveOccup"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.010062060254784285,
+  "dp_model_change": 2260.5224609375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 26,
+  "clique": [
+   "HouseAge",
+   "Latitude"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.010670959513772744,
+  "dp_model_change": 1655.0313720703125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 27,
+  "clique": [
+   "AveRooms",
+   "Longitude"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.011279858772761202,
+  "dp_model_change": 1921.2591552734375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 28,
+  "clique": [
+   "MedInc",
+   "AveRooms"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 30.205847446909626,
+  "selection_rho": 6.088992589884594e-05,
+  "measurement_rho": 0.0005480093330896133,
+  "rho_used": 0.011888758031749661,
+  "dp_model_change": 1476.3743896484375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 29,
+  "clique": [
+   "Population",
+   "Longitude"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 15.102923723454813,
+  "selection_rho": 0.00024355970359538377,
+  "measurement_rho": 0.0021920373323584532,
+  "rho_used": 0.014324355067703498,
+  "dp_model_change": 2004.579345703125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 30,
+  "clique": [
+   "HouseAge",
+   "AveOccup"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 15.102923723454813,
+  "selection_rho": 0.00024355970359538377,
+  "measurement_rho": 0.0021920373323584532,
+  "rho_used": 0.016759952103657334,
+  "dp_model_change": 1875.9129638671875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 31,
+  "clique": [
+   "Longitude",
+   "MedHouseVal"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 11.691369588048307,
+  "selection_rho": 0.0004064402553747973,
+  "measurement_rho": 0.0036579622983731763,
+  "rho_used": 0.020824354657405307,
+  "dp_model_change": 4196.07666015625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

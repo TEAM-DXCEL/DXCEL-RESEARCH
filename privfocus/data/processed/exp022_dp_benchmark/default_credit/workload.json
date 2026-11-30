@@ -1,0 +1,3322 @@
+{
+  "degree": 2,
+  "max_cells": 10000,
+  "pairs": [
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "SEX"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        4
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "EDUCATION"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        9
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "MARRIAGE"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        6
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "AGE"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "PAY_0"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        14
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "PAY_2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        14
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "PAY_3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        14
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "PAY_4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        14
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "PAY_5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        14
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "PAY_6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        14
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "BILL_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "BILL_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "LIMIT_BAL",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "SEX",
+        "EDUCATION"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        9
+      ],
+      "cells": 36
+    },
+    {
+      "columns": [
+        "SEX",
+        "MARRIAGE"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        6
+      ],
+      "cells": 24
+    },
+    {
+      "columns": [
+        "SEX",
+        "AGE"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "PAY_0"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        14
+      ],
+      "cells": 56
+    },
+    {
+      "columns": [
+        "SEX",
+        "PAY_2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        14
+      ],
+      "cells": 56
+    },
+    {
+      "columns": [
+        "SEX",
+        "PAY_3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        14
+      ],
+      "cells": 56
+    },
+    {
+      "columns": [
+        "SEX",
+        "PAY_4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        14
+      ],
+      "cells": 56
+    },
+    {
+      "columns": [
+        "SEX",
+        "PAY_5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        14
+      ],
+      "cells": 56
+    },
+    {
+      "columns": [
+        "SEX",
+        "PAY_6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        14
+      ],
+      "cells": 56
+    },
+    {
+      "columns": [
+        "SEX",
+        "BILL_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "BILL_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "SEX",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        2
+      ],
+      "cells": 8
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "MARRIAGE"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        6
+      ],
+      "cells": 54
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "AGE"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "PAY_0"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        14
+      ],
+      "cells": 126
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "PAY_2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        14
+      ],
+      "cells": 126
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "PAY_3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        14
+      ],
+      "cells": 126
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "PAY_4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        14
+      ],
+      "cells": 126
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "PAY_5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        14
+      ],
+      "cells": 126
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "PAY_6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        14
+      ],
+      "cells": 126
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "BILL_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "BILL_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "EDUCATION",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        2
+      ],
+      "cells": 18
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "AGE"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "PAY_0"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        14
+      ],
+      "cells": 84
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "PAY_2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        14
+      ],
+      "cells": 84
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "PAY_3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        14
+      ],
+      "cells": 84
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "PAY_4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        14
+      ],
+      "cells": 84
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "PAY_5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        14
+      ],
+      "cells": 84
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "PAY_6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        14
+      ],
+      "cells": 84
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "BILL_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "BILL_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        32
+      ],
+      "cells": 192
+    },
+    {
+      "columns": [
+        "MARRIAGE",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        6,
+        2
+      ],
+      "cells": 12
+    },
+    {
+      "columns": [
+        "AGE",
+        "PAY_0"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        14
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "AGE",
+        "PAY_2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        14
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "AGE",
+        "PAY_3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        14
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "AGE",
+        "PAY_4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        14
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "AGE",
+        "PAY_5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        14
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "AGE",
+        "PAY_6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        14
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "AGE",
+        "BILL_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AGE",
+        "BILL_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AGE",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AGE",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AGE",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AGE",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AGE",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AGE",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AGE",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AGE",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AGE",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AGE",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AGE",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "PAY_2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "PAY_3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "PAY_4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "PAY_5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "PAY_6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "BILL_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "BILL_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_0",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        2
+      ],
+      "cells": 28
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "PAY_3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "PAY_4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "PAY_5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "PAY_6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "BILL_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "BILL_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_2",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        2
+      ],
+      "cells": 28
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "PAY_4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "PAY_5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "PAY_6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "BILL_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "BILL_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_3",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        2
+      ],
+      "cells": 28
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "PAY_5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "PAY_6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "BILL_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "BILL_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_4",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        2
+      ],
+      "cells": 28
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "PAY_6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        14
+      ],
+      "cells": 196
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "BILL_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "BILL_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_5",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        2
+      ],
+      "cells": 28
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "BILL_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "BILL_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        32
+      ],
+      "cells": 448
+    },
+    {
+      "columns": [
+        "PAY_6",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        14,
+        2
+      ],
+      "cells": 28
+    },
+    {
+      "columns": [
+        "BILL_AMT1",
+        "BILL_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT1",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT1",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT1",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT1",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT1",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT1",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT1",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT1",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT1",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT1",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT1",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "BILL_AMT2",
+        "BILL_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT2",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT2",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT2",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT2",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT2",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT2",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT2",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT2",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT2",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT2",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "BILL_AMT3",
+        "BILL_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT3",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT3",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT3",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT3",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT3",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT3",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT3",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT3",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT3",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "BILL_AMT4",
+        "BILL_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT4",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT4",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT4",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT4",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT4",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT4",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT4",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT4",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "BILL_AMT5",
+        "BILL_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT5",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT5",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT5",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT5",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT5",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT5",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT5",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "BILL_AMT6",
+        "PAY_AMT1"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT6",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT6",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT6",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT6",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT6",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BILL_AMT6",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "PAY_AMT1",
+        "PAY_AMT2"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT1",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT1",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT1",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT1",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT1",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "PAY_AMT2",
+        "PAY_AMT3"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT2",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT2",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT2",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT2",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "PAY_AMT3",
+        "PAY_AMT4"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT3",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT3",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT3",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "PAY_AMT4",
+        "PAY_AMT5"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT4",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT4",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "PAY_AMT5",
+        "PAY_AMT6"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PAY_AMT5",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "PAY_AMT6",
+        "default payment next month"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    }
+  ],
+  "excluded_pairs": [],
+  "candidate_column_pairs_identical_for_aim_and_privpgd": true,
+  "weights": "uniform 1",
+  "source": "public schema only"
+}

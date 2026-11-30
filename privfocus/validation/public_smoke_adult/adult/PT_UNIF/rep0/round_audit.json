@@ -1,0 +1,36 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "capital-gain",
+   "capital-loss"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 19.49779068666047,
+  "selection_rho": 0.00014613582215723024,
+  "measurement_rho": 0.0013152223994150718,
+  "rho_used": 0.018559249413968235,
+  "dp_model_change": 1135.00244140625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "capital-gain",
+   "hours-per-week"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 15.661002350420798,
+  "selection_rho": 0.00022651052434370726,
+  "measurement_rho": 0.0020385947190933655,
+  "rho_used": 0.020824354657405307,
+  "dp_model_change": 1391.7266845703125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

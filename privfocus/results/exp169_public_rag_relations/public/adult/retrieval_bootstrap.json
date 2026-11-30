@@ -1,0 +1,173 @@
+{
+  "method": "BM25 only; BGE-M3/RRF pending",
+  "queries": [
+    {
+      "column": "age",
+      "query": "age  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci2_variables:001",
+          2.043006150122875
+        ],
+        [
+          "adult_names:000",
+          1.8361051933297694
+        ]
+      ]
+    },
+    {
+      "column": "workclass",
+      "query": "workclass  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci2_variables:001",
+          2.043006150122875
+        ],
+        [
+          "adult_names:000",
+          1.8361051933297694
+        ]
+      ]
+    },
+    {
+      "column": "education",
+      "query": "education  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci2_variables:001",
+          2.204945688501721
+        ],
+        [
+          "adult_names:000",
+          2.006743752263035
+        ]
+      ]
+    },
+    {
+      "column": "marital-status",
+      "query": "marital-status  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci2_variables:001",
+          3.1941233601776315
+        ],
+        [
+          "adult_names:000",
+          2.791359124162856
+        ]
+      ]
+    },
+    {
+      "column": "occupation",
+      "query": "occupation  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci2_variables:001",
+          2.043006150122875
+        ],
+        [
+          "adult_names:000",
+          1.8361051933297694
+        ]
+      ]
+    },
+    {
+      "column": "relationship",
+      "query": "relationship  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci2_variables:001",
+          1.0215030750614376
+        ],
+        [
+          "adult_names:000",
+          0.9180525966648847
+        ]
+      ]
+    },
+    {
+      "column": "race",
+      "query": "race  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci2_variables:001",
+          2.043006150122875
+        ],
+        [
+          "adult_names:000",
+          1.8361051933297694
+        ]
+      ]
+    },
+    {
+      "column": "sex",
+      "query": "sex  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci2_variables:001",
+          2.043006150122875
+        ],
+        [
+          "adult_names:000",
+          1.8361051933297694
+        ]
+      ]
+    },
+    {
+      "column": "capital-gain",
+      "query": "capital-gain  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "adult_names:000",
+          2.033093356513551
+        ],
+        [
+          "uci2_variables:001",
+          1.86525958986533
+        ]
+      ]
+    },
+    {
+      "column": "capital-loss",
+      "query": "capital-loss  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "adult_names:000",
+          2.033093356513551
+        ],
+        [
+          "uci2_variables:001",
+          1.86525958986533
+        ]
+      ]
+    },
+    {
+      "column": "hours-per-week",
+      "query": "hours-per-week  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "adult_names:000",
+          2.2033236413813215
+        ],
+        [
+          "uci2_variables:001",
+          1.9637013623581994
+        ]
+      ]
+    },
+    {
+      "column": "native-country",
+      "query": "native-country  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "adult_names:000",
+          1.8820058802022124
+        ],
+        [
+          "uci2_variables:001",
+          1.728151790534009
+        ]
+      ]
+    }
+  ]
+}

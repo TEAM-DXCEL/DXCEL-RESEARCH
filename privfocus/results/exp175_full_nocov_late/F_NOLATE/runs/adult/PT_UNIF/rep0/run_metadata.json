@@ -1,0 +1,77 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "adult",
+ "arm": "PT_UNIF",
+ "rep": 0,
+ "seed": 0,
+ "label": "EXP175 F_NOLATE: FULL, no Coverage/Defer/LATE (uniform decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-22T04:19:27+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "45e0b37d2032844247bf7b3460c811ac4e0db1cd63ada21aae579405a37cc5ab",
+ "release_sha256": "a1303fe55d973bb38dd4834fd8fcf4e9b9fbdb71eaf5eccc90e42e9d3baad142",
+ "train_sha256": "2af45763d6fea7db763ff11f9bdd02148122fa0e85aafa14d4e1f361e7ef89e1",
+ "native_output_n": 40000,
+ "backend": "cpu",
+ "cores": [
+  60,
+  61,
+  62,
+  63
+ ],
+ "pid": 2568378,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700000,
+ "sampling_seed": 1700000,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [],
+ "reserve_fraction_of_rho": 0.0,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "capital-gain": [
+   0.0
+  ],
+  "capital-loss": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 40000,
+ "synthetic_sha256": "11df3ae6de6b4297235eb139733adaa7946f8b7b0c92faf3335828f3d8544cbe",
+ "bins": {
+  "age": 32,
+  "capital-gain": 19,
+  "capital-loss": 25,
+  "hours-per-week": 32
+ },
+ "states": {
+  "age": 32,
+  "capital-gain": 20,
+  "capital-loss": 26,
+  "hours-per-week": 32
+ },
+ "aim_rounds": 37,
+ "late_pairs": [],
+ "mixed_resolution_check_passed": true,
+ "finished_kst": "2026-11-22T04:38:35+09:00",
+ "elapsed_seconds": 1147.57627872983,
+ "peak_rss_mib": 1986.9453125,
+ "condition": "F_NOLATE",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/adult/rep0",
+ "late_enabled": false,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

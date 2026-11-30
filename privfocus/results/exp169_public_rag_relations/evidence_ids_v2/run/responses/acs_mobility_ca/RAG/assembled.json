@@ -1,0 +1,245 @@
+{
+  "dataset": "acs_mobility_ca",
+  "candidates": [
+    {
+      "columns": [
+        "DIS",
+        "DEAR"
+      ],
+      "relation_type": "D",
+      "reason": "DIS is a recode indicating the presence of any disability, while DEAR specifically indicates hearing difficulty, a component that contributes to the disability status.",
+      "support_kind": "inference",
+      "rank": 1,
+      "evidence": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "quote": "DIS         Character   1\nDisability recode\n            1    .With a disability\n            2    .Without a disability"
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "DEAR        Character   1\nHearing difficulty\n            1    .Yes\n            2    .No"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "DIS",
+        "DEYE"
+      ],
+      "relation_type": "D",
+      "reason": "DIS is a recode indicating the presence of any disability, while DEYE specifically indicates vision difficulty, a component that contributes to the disability status.",
+      "support_kind": "inference",
+      "rank": 2,
+      "evidence": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "quote": "DIS         Character   1\nDisability recode\n            1    .With a disability\n            2    .Without a disability"
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "DEYE        Character   1\nVision difficulty\n            1    .Yes\n            2    .No"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "DIS",
+        "DREM"
+      ],
+      "relation_type": "D",
+      "reason": "DIS is a recode indicating the presence of any disability, while DREM specifically indicates cognitive difficulty, a component that contributes to the disability status.",
+      "support_kind": "inference",
+      "rank": 3,
+      "evidence": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "quote": "DIS         Character   1\nDisability recode\n            1    .With a disability\n            2    .Without a disability"
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "DREM        Character   1\nCognitive difficulty\n            b    .N/A (Less than 5 years old)\n            1    .Yes\n            2    .No"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "ESR",
+        "COW"
+      ],
+      "relation_type": "D",
+      "reason": "ESR defines the broad employment status (e.g., employed, unemployed), while COW defines the specific class of worker for those employed, representing a hierarchical definition.",
+      "support_kind": "inference",
+      "rank": 4,
+      "evidence": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "quote": "ESR         Character   1\nEmployment status recode\n            b    .N/A (less than 16 years old)\n            1    .Civilian employed, at work\n            2    .Civilian employed, with a job but not at work\n            3    .Unemployed\n            4    .Armed forces, at work\n            5    .Armed forces, with a job but not at work\n            6    .Not in labor force"
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "COW         Character   1\nClass of worker\n            b    .N/A (less than 16 years old/NILF who last worked more than 5 years ago or never worked)\n            1    .Employee of a private for-profit company or business, or of an individual, for wages, salary, or commissions\n            2    .Employee of a private not-for-profit, tax-exempt, or charitable organization\n            3    .Local government employee (city, county, etc.)\n            4    .State government employee\n            5    .Federal government employee\n            6    .Self-employed in own not incorporated business, professional practice, or farm\n            7    .Self-employed in own incorporated business, professional practice or farm\n            8    .Working without pay in family business or farm\n            9    .Unemployed and last worked 5 years ago or earlier or never worked"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "ESR",
+        "WKHP"
+      ],
+      "relation_type": "D",
+      "reason": "ESR indicates if a person is employed, which is a prerequisite for having a non-N/A value for WKHP (usual hours worked), establishing a definitional dependency.",
+      "support_kind": "inference",
+      "rank": 5,
+      "evidence": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "quote": "ESR         Character   1\nEmployment status recode\n            b    .N/A (less than 16 years old)\n            1    .Civilian employed, at work\n            2    .Civilian employed, with a job but not at work\n            3    .Unemployed\n            4    .Armed forces, at work\n            5    .Armed forces, with a job but not at work\n            6    .Not in labor force"
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "quote": "WKHP        Numeric     2\nUsual hours worked per week past 12 months\n            bb     .N/A (less than 16 years old/did not work during the past 12 months)\n            1..98  .1 to 98 usual hours\n            99     .99 or more usual hours"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "ESR",
+        "JWMNP"
+      ],
+      "relation_type": "D",
+      "reason": "ESR indicates if a person is employed, which is a prerequisite for having a non-N/A value for JWMNP (travel time to work), establishing a definitional dependency.",
+      "support_kind": "inference",
+      "rank": 6,
+      "evidence": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "quote": "ESR         Character   1\nEmployment status recode\n            b    .N/A (less than 16 years old)\n            1    .Civilian employed, at work\n            2    .Civilian employed, with a job but not at work\n            3    .Unemployed\n            4    .Armed forces, at work\n            5    .Armed forces, with a job but not at work\n            6    .Not in labor force"
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "JWMNP       Numeric     3\nTravel time to work\n            bbb      .N/A (not a worker or worker who worked at home)\n            1..200   .1 to 200 minutes to get to work (Top-coded)"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "AGEP",
+        "SCHL"
+      ],
+      "relation_type": "D",
+      "reason": "SCHL (educational attainment) has an N/A category for individuals less than 3 years old, which is defined by the AGEP (age) variable.",
+      "support_kind": "inference",
+      "rank": 7,
+      "evidence": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "AGEP        Numeric     2\nAge\n            0      .Under 1 year\n            1..99  .1 to 99 years (Top-coded)"
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "quote": "SCHL        Character   2\nEducational attainment\n            bb     .N/A (less than 3 years old)\n            01     .No schooling completed\n            02     .Nursery school, preschool\n            03     .Kindergarten\n            04     .Grade 1\n            05     .Grade 2\n            06     .Grade 3\n            07     .Grade 4\n            08     .Grade 5\n            09     .Grade 6\n            10     .Grade 7\n            11     .Grade 8\n            12     .Grade 9\n            13     .Grade 10\n            14     .Grade 11\n            15     .12th grade - no diploma\n            16     .Regular high school diploma\n            17     .GED or alternative credential\n            18     .Some college, but less than 1 year\n            19     .1 or more years of college credit, no degree\n            20     .Associate's degree\n            21     .Bachelor's degree\n            22     .Master's degree\n            23     .Professional degree beyond a bachelor's degree\n            24     .Doctorate degree"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "AGEP",
+        "ESR"
+      ],
+      "relation_type": "D",
+      "reason": "ESR (employment status) has an N/A category for individuals less than 16 years old, which is defined by the AGEP (age) variable.",
+      "support_kind": "inference",
+      "rank": 8,
+      "evidence": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "AGEP        Numeric     2\nAge\n            0      .Under 1 year\n            1..99  .1 to 99 years (Top-coded)"
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "quote": "ESR         Character   1\nEmployment status recode\n            b    .N/A (less than 16 years old)\n            1    .Civilian employed, at work\n            2    .Civilian employed, with a job but not at work\n            3    .Unemployed\n            4    .Armed forces, at work\n            5    .Armed forces, with a job but not at work\n            6    .Not in labor force"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "AGEP",
+        "WKHP"
+      ],
+      "relation_type": "D",
+      "reason": "WKHP (usual hours worked) has an N/A category for individuals less than 16 years old, which is defined by the AGEP (age) variable.",
+      "support_kind": "inference",
+      "rank": 9,
+      "evidence": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "AGEP        Numeric     2\nAge\n            0      .Under 1 year\n            1..99  .1 to 99 years (Top-coded)"
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "quote": "WKHP        Numeric     2\nUsual hours worked per week past 12 months\n            bb     .N/A (less than 16 years old/did not work during the past 12 months)\n            1..98  .1 to 98 usual hours\n            99     .99 or more usual hours"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "AGEP",
+        "MIL"
+      ],
+      "relation_type": "D",
+      "reason": "MIL (military service) has an N/A category for individuals less than 17 years old, which is defined by the AGEP (age) variable.",
+      "support_kind": "inference",
+      "rank": 10,
+      "evidence": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "AGEP        Numeric     2\nAge\n            0      .Under 1 year\n            1..99  .1 to 99 years (Top-coded)"
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "quote": "MIL         Character   1\nMilitary service\n            b    .N/A (less than 17 years old)\n            1    .Now on active duty\n            2    .On active duty in the past, but not now\n            3    .Only on active duty for training in Reserves/National Guard\n            4    .Never served in the military"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "AGEP",
+        "DREM"
+      ],
+      "relation_type": "D",
+      "reason": "DREM (cognitive difficulty) has an N/A category for individuals less than 5 years old, which is defined by the AGEP (age) variable.",
+      "support_kind": "inference",
+      "rank": 11,
+      "evidence": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "AGEP        Numeric     2\nAge\n            0      .Under 1 year\n            1..99  .1 to 99 years (Top-coded)"
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "DREM        Character   1\nCognitive difficulty\n            b    .N/A (Less than 5 years old)\n            1    .Yes\n            2    .No"
+        }
+      ]
+    },
+    {
+      "columns": [
+        "AGEP",
+        "GCL"
+      ],
+      "relation_type": "D",
+      "reason": "GCL (grandparents living with grandchildren) has an N/A category for individuals less than 30 years old, which is defined by the AGEP (age) variable.",
+      "support_kind": "inference",
+      "rank": 12,
+      "evidence": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "AGEP        Numeric     2\nAge\n            0      .Under 1 year\n            1..99  .1 to 99 years (Top-coded)"
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "quote": "GCL         Character   1\nGrandparents living with grandchildren\n            b    .N/A (less than 30 years/institutional GQ)\n            1    .Yes\n            2    .No"
+        }
+      ]
+    }
+  ]
+}

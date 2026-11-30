@@ -1,0 +1,33 @@
+{
+ "passed": true,
+ "condition": "F_RAG",
+ "rounds": 76,
+ "measurements": 100,
+ "gaussian_rho": 0.019961239957789156,
+ "selection_rho": 0.0019591333657953667,
+ "rho_tree": 0.002435597035953837,
+ "rho_used": 0.024355970359538355,
+ "rho_unspent": 2.168404344971009e-19,
+ "epsilon_upper": 0.9999999999999997,
+ "candidates": 12,
+ "late_pairs": [
+  [
+   "ESR",
+   "WKHP"
+  ],
+  [
+   "AGEP",
+   "WKHP"
+  ],
+  [
+   "AGEP",
+   "DREM"
+  ]
+ ],
+ "skipped_model_size": [
+  [
+   "AGEP",
+   "MIL"
+  ]
+ ]
+}

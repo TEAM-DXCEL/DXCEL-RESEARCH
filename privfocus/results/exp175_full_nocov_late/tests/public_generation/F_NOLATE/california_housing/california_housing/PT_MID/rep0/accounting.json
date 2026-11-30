@@ -1,0 +1,95 @@
+{
+ "rho_recomputed": 0.021920373323584527,
+ "rho_budget": 0.021920373323584534,
+ "rho_unspent_reserve": 0.0,
+ "phase_rho": {
+  "initial_1way": 0.01614136581100315,
+  "aim": 0.005779007512581378
+ },
+ "initial_queries": 9,
+ "selection_queries": 2,
+ "late_queries": 0,
+ "initial_rho": 0.016141365811003155,
+ "passed": true,
+ "formal_dp": false,
+ "rho_total_target": 0.024355970359538372,
+ "rho_tree": 0.002435597035953837,
+ "rho_aim": 0.021920373323584527,
+ "rho_used": 0.024355970359538365,
+ "epsilon_upper_bound": 0.9999999999999999,
+ "delta": 1e-06,
+ "adjacency": "row add/remove",
+ "audit": {
+  "adjacency": "add/remove",
+  "bounded": false,
+  "rho_budget": 0.021920373323584534,
+  "rho_used": 0.021920373323584534,
+  "rho_used_aim": 0.021920373323584534,
+  "rho_late": 0.0,
+  "rho_reserve": 0.0,
+  "rho_unspent_reserve": 0.0,
+  "reserve_fraction_of_rho": 0.0,
+  "aim_last_sigma": 12.113211952199729,
+  "initial_rho": 0.016141365811003155,
+  "initial_cliques": [
+   [
+    "HouseAge"
+   ],
+   [
+    "MedHouseVal"
+   ],
+   [
+    "Population"
+   ],
+   [
+    "Latitude"
+   ],
+   [
+    "MedInc"
+   ],
+   [
+    "AveBedrms"
+   ],
+   [
+    "AveRooms"
+   ],
+   [
+    "AveOccup"
+   ],
+   [
+    "Longitude"
+   ]
+  ],
+  "rounds": 2,
+  "documentation_pairs": [],
+  "aim_selected_documentation_pairs": [],
+  "late_pairs": [],
+  "late_skipped_model_size": [],
+  "late_sigma": null,
+  "late_decided_from": "DP selection transcript (round_audit) and public domain only",
+  "coverage_strength": 0.0,
+  "defer_coverage_annealing": false,
+  "coverage_rounds_positive": 0,
+  "deferred_rounds": 0,
+  "coverage_uses": "public weights, public domain sizes, DP transcript (measured cliques); no extra private query",
+  "resolution_levels": [
+   32,
+   16,
+   8
+  ],
+  "late_level": 16,
+  "resolution_uses": "public domain sizes and representation; the level is chosen by the same exponential mechanism as the clique",
+  "private_rng": "fresh OS-entropy Generator; seed/state not saved",
+  "histogram_l2_sensitivity": 1,
+  "max_model_size": 80,
+  "pair_weights_unchanged": true,
+  "all_measurements_jointly_fitted": true
+ },
+ "late_audit": [],
+ "dp_rng_calls": null,
+ "tree_columns": 9,
+ "epsilon_per_tree_column": 0.022070781753050057,
+ "rho_atom_selection": 0.00024355970359538374,
+ "rho_privtree": 0.0021920373323584532,
+ "decodings": "PT_UNIF and PT_MID are post-processing of the same DP synthetic table (one DP release)"
+}

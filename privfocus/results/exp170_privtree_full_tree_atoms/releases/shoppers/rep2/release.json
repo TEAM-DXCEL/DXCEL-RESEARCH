@@ -1,0 +1,736 @@
+{
+ "columns": {
+  "Administrative": {
+   "edges": [
+    0.0,
+    1.955078125,
+    3.91015625,
+    5.865234375,
+    7.8203125,
+    15.640625,
+    31.28125,
+    62.5625,
+    125.125,
+    250.25,
+    312.8125,
+    375.375,
+    500.5,
+    1001.0
+   ],
+   "n_bins": 13,
+   "tree_bins": 31,
+   "code_only_bins_merged": 18,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    4555.156442595554
+   ],
+   "states": 14,
+   "tree_public_n": 9864.0,
+   "lower": 0.0,
+   "upper": 1001.0,
+   "integer": true,
+   "epsilon": 0.02093818202403663,
+   "laplace_scale": 143.27891488172457,
+   "depth_bias": 99.31337588395577,
+   "theta": 318.19354838709677
+  },
+  "Administrative_Duration": {
+   "edges": [
+    0.0,
+    0.0102996826171875,
+    0.020599365234375,
+    0.0308990478515625,
+    0.04119873046875,
+    0.0514984130859375,
+    0.061798095703125,
+    0.0823974609375,
+    0.164794921875,
+    0.32958984375,
+    0.6591796875,
+    1.318359375,
+    2.63671875,
+    5.2734375,
+    10.546875,
+    21.09375,
+    42.1875,
+    84.375,
+    168.75,
+    337.5,
+    675.0,
+    1350.0,
+    2700.0,
+    5400.0,
+    10800.0,
+    13500.0,
+    14175.0,
+    14850.0,
+    16200.0,
+    21600.0,
+    43200.0,
+    86400.0
+   ],
+   "n_bins": 31,
+   "tree_bins": 31,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    4831.403822271427
+   ],
+   "states": 32,
+   "tree_public_n": 9864.0,
+   "lower": 0.0,
+   "upper": 86400.0,
+   "integer": false,
+   "epsilon": 0.02093818202403663,
+   "laplace_scale": 143.27891488172457,
+   "depth_bias": 99.31337588395577,
+   "theta": 318.19354838709677
+  },
+  "Informational": {
+   "edges": [
+    0.0,
+    1.955078125,
+    3.91015625,
+    7.8203125,
+    15.640625,
+    31.28125,
+    46.921875,
+    62.5625,
+    125.125,
+    250.25,
+    375.375,
+    406.65625,
+    437.9375,
+    500.5,
+    1001.0
+   ],
+   "n_bins": 14,
+   "tree_bins": 31,
+   "code_only_bins_merged": 17,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    7692.769297360429
+   ],
+   "states": 15,
+   "tree_public_n": 9864.0,
+   "lower": 0.0,
+   "upper": 1001.0,
+   "integer": true,
+   "epsilon": 0.02093818202403663,
+   "laplace_scale": 143.27891488172457,
+   "depth_bias": 99.31337588395577,
+   "theta": 318.19354838709677
+  },
+  "Informational_Duration": {
+   "edges": [
+    0.0,
+    0.0823974609375,
+    0.164794921875,
+    0.32958984375,
+    0.494384765625,
+    0.6591796875,
+    1.318359375,
+    2.63671875,
+    3.955078125,
+    5.2734375,
+    10.546875,
+    21.09375,
+    42.1875,
+    84.375,
+    105.46875,
+    126.5625,
+    147.65625,
+    168.75,
+    337.5,
+    675.0,
+    1350.0,
+    2700.0,
+    5400.0,
+    10800.0,
+    21600.0,
+    27000.0,
+    32400.0,
+    37800.0,
+    43200.0,
+    54000.0,
+    64800.0,
+    86400.0
+   ],
+   "n_bins": 31,
+   "tree_bins": 31,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    7755.518516679468
+   ],
+   "states": 32,
+   "tree_public_n": 9864.0,
+   "lower": 0.0,
+   "upper": 86400.0,
+   "integer": false,
+   "epsilon": 0.02093818202403663,
+   "laplace_scale": 143.27891488172457,
+   "depth_bias": 99.31337588395577,
+   "theta": 318.19354838709677
+  },
+  "ProductRelated": {
+   "edges": [
+    0.0,
+    2.441650390625,
+    4.88330078125,
+    9.7666015625,
+    10.9874267578125,
+    11.59783935546875,
+    12.208251953125,
+    14.64990234375,
+    19.533203125,
+    21.974853515625,
+    23.1956787109375,
+    24.41650390625,
+    25.6373291015625,
+    26.858154296875,
+    29.2998046875,
+    39.06640625,
+    58.599609375,
+    78.1328125,
+    156.265625,
+    195.33203125,
+    234.3984375,
+    312.53125,
+    468.796875,
+    625.0625,
+    1250.125,
+    2500.25,
+    5000.5,
+    7500.75,
+    10001.0
+   ],
+   "n_bins": 28,
+   "tree_bins": 28,
+   "code_only_bins_merged": 0,
+   "atoms": [],
+   "atom_noisy_counts": [],
+   "states": 28,
+   "tree_public_n": 9864.0,
+   "lower": 0.0,
+   "upper": 10001.0,
+   "integer": true,
+   "epsilon": 0.02093818202403663,
+   "laplace_scale": 143.27891488172457,
+   "depth_bias": 99.31337588395577,
+   "theta": 308.25
+  },
+  "ProductRelated_Duration": {
+   "edges": [
+    0.0,
+    10.546875,
+    21.09375,
+    42.1875,
+    63.28125,
+    84.375,
+    168.75,
+    337.5,
+    506.25,
+    675.0,
+    1012.5,
+    1350.0,
+    2025.0,
+    2700.0,
+    3375.0,
+    4050.0,
+    4725.0,
+    5400.0,
+    10800.0,
+    12150.0,
+    13500.0,
+    16200.0,
+    21600.0,
+    43200.0,
+    86400.0
+   ],
+   "n_bins": 24,
+   "tree_bins": 24,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    749.7440378475414
+   ],
+   "states": 25,
+   "tree_public_n": 9864.0,
+   "lower": 0.0,
+   "upper": 86400.0,
+   "integer": false,
+   "epsilon": 0.02093818202403663,
+   "laplace_scale": 143.27891488172457,
+   "depth_bias": 99.31337588395577,
+   "theta": 318.19354838709677
+  },
+  "BounceRates": {
+   "edges": [
+    0.0,
+    3.814697265625e-06,
+    7.62939453125e-06,
+    1.1444091796875e-05,
+    1.52587890625e-05,
+    3.0517578125e-05,
+    3.4332275390625e-05,
+    3.814697265625e-05,
+    4.57763671875e-05,
+    6.103515625e-05,
+    0.0001220703125,
+    0.000244140625,
+    0.00048828125,
+    0.0009765625,
+    0.00146484375,
+    0.001953125,
+    0.00390625,
+    0.005859375,
+    0.0078125,
+    0.015625,
+    0.03125,
+    0.0625,
+    0.125,
+    0.25,
+    0.375,
+    0.40625,
+    0.421875,
+    0.42578125,
+    0.4296875,
+    0.4375,
+    0.5,
+    1.0
+   ],
+   "n_bins": 31,
+   "tree_bins": 31,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    4372.185559607313
+   ],
+   "states": 32,
+   "tree_public_n": 9864.0,
+   "lower": 0.0,
+   "upper": 1.0,
+   "integer": false,
+   "epsilon": 0.02093818202403663,
+   "laplace_scale": 143.27891488172457,
+   "depth_bias": 99.31337588395577,
+   "theta": 318.19354838709677
+  },
+  "ExitRates": {
+   "edges": [
+    0.0,
+    0.0078125,
+    0.01171875,
+    0.015625,
+    0.01953125,
+    0.0205078125,
+    0.021484375,
+    0.0234375,
+    0.02734375,
+    0.03125,
+    0.033203125,
+    0.03515625,
+    0.0390625,
+    0.0400390625,
+    0.041015625,
+    0.04296875,
+    0.046875,
+    0.0625,
+    0.125,
+    0.15625,
+    0.1875,
+    0.25,
+    0.375,
+    0.5,
+    1.0
+   ],
+   "n_bins": 24,
+   "tree_bins": 24,
+   "code_only_bins_merged": 0,
+   "atoms": [],
+   "atom_noisy_counts": [],
+   "states": 24,
+   "tree_public_n": 9864.0,
+   "lower": 0.0,
+   "upper": 1.0,
+   "integer": false,
+   "epsilon": 0.02093818202403663,
+   "laplace_scale": 143.27891488172457,
+   "depth_bias": 99.31337588395577,
+   "theta": 308.25
+  },
+  "PageValues": {
+   "edges": [
+    0.0,
+    0.3814697265625,
+    0.762939453125,
+    1.52587890625,
+    2.288818359375,
+    3.0517578125,
+    6.103515625,
+    12.20703125,
+    15.2587890625,
+    16.78466796875,
+    17.547607421875,
+    17.9290771484375,
+    18.310546875,
+    24.4140625,
+    48.828125,
+    97.65625,
+    195.3125,
+    390.625,
+    585.9375,
+    781.25,
+    976.5625,
+    1171.875,
+    1562.5,
+    3125.0,
+    6250.0,
+    12500.0,
+    18750.0,
+    21875.0,
+    25000.0,
+    50000.0,
+    75000.0,
+    100000.0
+   ],
+   "n_bins": 31,
+   "tree_bins": 31,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    8066.163108621127
+   ],
+   "states": 32,
+   "tree_public_n": 9864.0,
+   "lower": 0.0,
+   "upper": 100000.0,
+   "integer": false,
+   "epsilon": 0.02093818202403663,
+   "laplace_scale": 143.27891488172457,
+   "depth_bias": 99.31337588395577,
+   "theta": 318.19354838709677
+  },
+  "SpecialDay": {
+   "edges": [
+    0.0,
+    2.9802322387695312e-08,
+    5.960464477539063e-08,
+    1.1920928955078125e-07,
+    1.7881393432617188e-07,
+    2.384185791015625e-07,
+    4.76837158203125e-07,
+    7.152557373046875e-07,
+    9.5367431640625e-07,
+    1.9073486328125e-06,
+    3.814697265625e-06,
+    7.62939453125e-06,
+    1.52587890625e-05,
+    3.0517578125e-05,
+    6.103515625e-05,
+    0.0001220703125,
+    0.000244140625,
+    0.0003662109375,
+    0.00048828125,
+    0.0009765625,
+    0.001953125,
+    0.00390625,
+    0.005859375,
+    0.0078125,
+    0.015625,
+    0.03125,
+    0.0625,
+    0.125,
+    0.1875,
+    0.25,
+    0.5,
+    1.0
+   ],
+   "n_bins": 31,
+   "tree_bins": 31,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    8798.53709636039
+   ],
+   "states": 32,
+   "tree_public_n": 9864.0,
+   "lower": 0.0,
+   "upper": 1.0,
+   "integer": false,
+   "epsilon": 0.02093818202403663,
+   "laplace_scale": 143.27891488172457,
+   "depth_bias": 99.31337588395577,
+   "theta": 318.19354838709677
+  }
+ },
+ "eligible": [
+  "Administrative",
+  "Administrative_Duration",
+  "Informational",
+  "Informational_Duration",
+  "ProductRelated",
+  "ProductRelated_Duration",
+  "BounceRates",
+  "ExitRates",
+  "PageValues",
+  "SpecialDay"
+ ],
+ "k": 10,
+ "rho_total": 0.024355970359538372,
+ "rho_atom_selection": 0.00024355970359538374,
+ "rho_privtree": 0.0021920373323584532,
+ "rho_privtree_target": 0.0021920373323584532,
+ "rho_tree_recomputed": 0.002435597035953837,
+ "epsilon_per_column": 0.02093818202403663,
+ "public_n": 9864.0,
+ "max_states": 32,
+ "fanout": 2,
+ "atom_selection": {
+  "columns_with_candidates": 10,
+  "candidates": 10,
+  "sigma": 143.27891488172457,
+  "z": 3.7169221888498383,
+  "threshold": 532.5565779182094,
+  "l2_sensitivity_sq": 10,
+  "alpha": 0.01,
+  "rows": [
+   {
+    "column": "Administrative",
+    "code": 0.0,
+    "noisy_count": 4555.156442595554,
+    "kept": true
+   },
+   {
+    "column": "Administrative_Duration",
+    "code": 0.0,
+    "noisy_count": 4831.403822271427,
+    "kept": true
+   },
+   {
+    "column": "Informational",
+    "code": 0.0,
+    "noisy_count": 7692.769297360429,
+    "kept": true
+   },
+   {
+    "column": "Informational_Duration",
+    "code": 0.0,
+    "noisy_count": 7755.518516679468,
+    "kept": true
+   },
+   {
+    "column": "ProductRelated",
+    "code": 0.0,
+    "noisy_count": 143.10372918850928,
+    "kept": false
+   },
+   {
+    "column": "ProductRelated_Duration",
+    "code": 0.0,
+    "noisy_count": 749.7440378475414,
+    "kept": true
+   },
+   {
+    "column": "BounceRates",
+    "code": 0.0,
+    "noisy_count": 4372.185559607313,
+    "kept": true
+   },
+   {
+    "column": "ExitRates",
+    "code": 0.0,
+    "noisy_count": 127.04821343699825,
+    "kept": false
+   },
+   {
+    "column": "PageValues",
+    "code": 0.0,
+    "noisy_count": 8066.163108621127,
+    "kept": true
+   },
+   {
+    "column": "SpecialDay",
+    "code": 0.0,
+    "noisy_count": 8798.53709636039,
+    "kept": true
+   }
+  ],
+  "rho": 0.00024355970359538374,
+  "exact_counts_saved": false,
+  "noise": "one Gaussian draw per candidate from the private RNG (secret, not stored)"
+ },
+ "atoms": {
+  "Administrative": [
+   0.0
+  ],
+  "Administrative_Duration": [
+   0.0
+  ],
+  "Informational": [
+   0.0
+  ],
+  "Informational_Duration": [
+   0.0
+  ],
+  "ProductRelated_Duration": [
+   0.0
+  ],
+  "BounceRates": [
+   0.0
+  ],
+  "PageValues": [
+   0.0
+  ],
+  "SpecialDay": [
+   0.0
+  ]
+ },
+ "composition": "Gaussian special-value counts (rho_sel-zCDP) then per column pure eps_c-DP PrivTree on all rows (eps_c^2/2-zCDP); rho_tree_recomputed = rho_sel + sum over k columns (= 10% of rho)",
+ "theta_rule": "public_n / (32 - #kept) on all rows of the column; code-only integer bins merged afterwards (post-processing)",
+ "code": "exp170_atoms.release (via exp168_entry.release)",
+ "experiment": "EXP-170",
+ "dataset": "shoppers",
+ "rep": 2,
+ "public_fixture": false,
+ "journal": [
+  {
+   "operation": "special_value_counts",
+   "candidates": 10,
+   "l2_sensitivity_sq": 10,
+   "sigma": 143.27891488172457,
+   "rho": 0.00024355970359538374,
+   "reserved_kst": "2026-11-20T00:44:44+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "Administrative",
+   "epsilon": 0.02093818202403663,
+   "rho": 0.00021920373323584534,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-20T00:44:44+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "Administrative_Duration",
+   "epsilon": 0.02093818202403663,
+   "rho": 0.00021920373323584534,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-20T00:44:44+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "Informational",
+   "epsilon": 0.02093818202403663,
+   "rho": 0.00021920373323584534,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-20T00:44:44+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "Informational_Duration",
+   "epsilon": 0.02093818202403663,
+   "rho": 0.00021920373323584534,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-20T00:44:44+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "ProductRelated",
+   "epsilon": 0.02093818202403663,
+   "rho": 0.00021920373323584534,
+   "atoms": [],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-20T00:44:44+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "ProductRelated_Duration",
+   "epsilon": 0.02093818202403663,
+   "rho": 0.00021920373323584534,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-20T00:44:44+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "BounceRates",
+   "epsilon": 0.02093818202403663,
+   "rho": 0.00021920373323584534,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-20T00:44:44+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "ExitRates",
+   "epsilon": 0.02093818202403663,
+   "rho": 0.00021920373323584534,
+   "atoms": [],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-20T00:44:44+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "PageValues",
+   "epsilon": 0.02093818202403663,
+   "rho": 0.00021920373323584534,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-20T00:44:44+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "SpecialDay",
+   "epsilon": 0.02093818202403663,
+   "rho": 0.00021920373323584534,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-20T00:44:44+09:00"
+  }
+ ],
+ "train_sha256": "71c5939a9967466d84730e5eb308be26ce62e8f9430455dd4a71793fa6706b90",
+ "protocol_sha256": "609934b46c27530716091f929fecb1278bbd6ecfc9536e196a30c72daf7edfef",
+ "private_rng": "Gaussian counts: SecretRNG (OS entropy); PrivTree: OpenDP Laplace (OS entropy); not stored",
+ "finished_kst": "2026-11-20T00:44:44+09:00",
+ "seconds": 1.571157829137519,
+ "status": "passed",
+ "code_entry": "exp170_entry (exp168_entry unchanged + exp170_atoms.release)"
+}

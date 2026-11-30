@@ -1,0 +1,36 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "BounceRates",
+   "ExitRates"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 22.514109403092796,
+  "selection_rho": 0.00010960186661792268,
+  "measurement_rho": 0.000986416799561304,
+  "rho_used": 0.0188515210582827,
+  "dp_model_change": 914.0914306640625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "Administrative_Duration",
+   "Informational_Duration"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 13.454753836130504,
+  "selection_rho": 0.0003068852265301833,
+  "measurement_rho": 0.0027619670387716497,
+  "rho_used": 0.021920373323584534,
+  "dp_model_change": 1456.1715087890625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

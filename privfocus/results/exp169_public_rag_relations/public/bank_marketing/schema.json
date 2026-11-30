@@ -1,0 +1,161 @@
+{
+  "dataset": "bank_marketing",
+  "target": "y",
+  "columns": [
+    {
+      "name": "age",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        120
+      ]
+    },
+    {
+      "name": "job",
+      "type": "cat",
+      "categories": [
+        "admin.",
+        "unknown",
+        "unemployed",
+        "management",
+        "housemaid",
+        "entrepreneur",
+        "student",
+        "blue-collar",
+        "self-employed",
+        "retired",
+        "technician",
+        "services"
+      ]
+    },
+    {
+      "name": "marital",
+      "type": "cat",
+      "categories": [
+        "married",
+        "divorced",
+        "single"
+      ]
+    },
+    {
+      "name": "education",
+      "type": "cat",
+      "categories": [
+        "unknown",
+        "secondary",
+        "primary",
+        "tertiary"
+      ]
+    },
+    {
+      "name": "default",
+      "type": "cat",
+      "categories": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "name": "balance",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        -1000000,
+        1000000
+      ]
+    },
+    {
+      "name": "housing",
+      "type": "cat",
+      "categories": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "name": "loan",
+      "type": "cat",
+      "categories": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "name": "contact",
+      "type": "cat",
+      "categories": [
+        "unknown",
+        "telephone",
+        "cellular"
+      ]
+    },
+    {
+      "name": "day",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        1,
+        31
+      ]
+    },
+    {
+      "name": "month",
+      "type": "cat",
+      "categories": [
+        "jan",
+        "feb",
+        "mar",
+        "apr",
+        "may",
+        "jun",
+        "jul",
+        "aug",
+        "sep",
+        "oct",
+        "nov",
+        "dec"
+      ]
+    },
+    {
+      "name": "campaign",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1000
+      ]
+    },
+    {
+      "name": "pdays",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        -1,
+        3650
+      ]
+    },
+    {
+      "name": "previous",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1000
+      ]
+    },
+    {
+      "name": "poutcome",
+      "type": "cat",
+      "categories": [
+        "unknown",
+        "other",
+        "failure",
+        "success"
+      ]
+    },
+    {
+      "name": "y",
+      "type": "cat",
+      "categories": [
+        "no",
+        "yes"
+      ]
+    }
+  ],
+  "policy": "Fixed clipping bounds are researcher policy, not population extrema. No target pairs in added LATE."
+}

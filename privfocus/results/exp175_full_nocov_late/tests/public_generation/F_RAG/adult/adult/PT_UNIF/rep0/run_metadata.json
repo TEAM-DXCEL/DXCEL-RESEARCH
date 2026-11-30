@@ -1,0 +1,83 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "adult",
+ "arm": "PT_UNIF",
+ "rep": 0,
+ "seed": 0,
+ "label": "EXP175 F_RAG: FULL, no Coverage/Defer, LATE = RAG47 (uniform decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-21T21:01:10+09:00",
+ "public_fixture": true,
+ "protocol_sha256": "8cd68900f7e32cd7d452697c87a2d57651a5733164433d7321508c90ba776f45",
+ "release_sha256": "5fe58b36c4e8a811b64f2faffd13e2228d9b4c0f3def98224b7900cccccd9bdf",
+ "train_sha256": null,
+ "native_output_n": 64,
+ "backend": "cpu",
+ "cores": [
+  32,
+  33,
+  34,
+  35
+ ],
+ "pid": 2504899,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700000,
+ "sampling_seed": 1700000,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 2,
+  "rounds": 15
+ },
+ "documentation_pairs": [],
+ "reserve_fraction_of_rho": 0.05,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "age": [
+   0.0
+  ],
+  "capital-gain": [
+   0.0
+  ],
+  "capital-loss": [
+   0.0
+  ],
+  "hours-per-week": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 64,
+ "synthetic_sha256": "966170ec98acc071c3a49d22883f5087b49ce48af47963413105a1f8689ab275",
+ "bins": {
+  "age": 11,
+  "capital-gain": 20,
+  "capital-loss": 16,
+  "hours-per-week": 12
+ },
+ "states": {
+  "age": 12,
+  "capital-gain": 21,
+  "capital-loss": 17,
+  "hours-per-week": 13
+ },
+ "aim_rounds": 2,
+ "late_pairs": [],
+ "mixed_resolution_check_passed": true,
+ "finished_kst": "2026-11-21T21:02:14+09:00",
+ "elapsed_seconds": 63.60805842210539,
+ "peak_rss_mib": 1454.4765625,
+ "condition": "F_RAG",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/tests/public_generation/adult/release",
+ "late_enabled": true,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

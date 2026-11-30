@@ -1,0 +1,447 @@
+{
+  "degree": 2,
+  "pairs": [
+    {
+      "columns": [
+        "fLength",
+        "fWidth"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fLength",
+        "fSize"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fLength",
+        "fConc"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fLength",
+        "fConc1"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fLength",
+        "fAsym"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fLength",
+        "fM3Long"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fLength",
+        "fM3Trans"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fLength",
+        "fAlpha"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fLength",
+        "fDist"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fLength",
+        "class"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "fWidth",
+        "fSize"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fWidth",
+        "fConc"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fWidth",
+        "fConc1"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fWidth",
+        "fAsym"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fWidth",
+        "fM3Long"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fWidth",
+        "fM3Trans"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fWidth",
+        "fAlpha"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fWidth",
+        "fDist"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fWidth",
+        "class"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "fSize",
+        "fConc"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fSize",
+        "fConc1"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fSize",
+        "fAsym"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fSize",
+        "fM3Long"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fSize",
+        "fM3Trans"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fSize",
+        "fAlpha"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fSize",
+        "fDist"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fSize",
+        "class"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "fConc",
+        "fConc1"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fConc",
+        "fAsym"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fConc",
+        "fM3Long"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fConc",
+        "fM3Trans"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fConc",
+        "fAlpha"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fConc",
+        "fDist"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fConc",
+        "class"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "fConc1",
+        "fAsym"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fConc1",
+        "fM3Long"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fConc1",
+        "fM3Trans"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fConc1",
+        "fAlpha"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fConc1",
+        "fDist"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fConc1",
+        "class"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "fAsym",
+        "fM3Long"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fAsym",
+        "fM3Trans"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fAsym",
+        "fAlpha"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fAsym",
+        "fDist"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fAsym",
+        "class"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fM3Long",
+        "fAlpha"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fM3Long",
+        "fDist"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fM3Long",
+        "class"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "fM3Trans",
+        "fAlpha"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fM3Trans",
+        "fDist"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fM3Trans",
+        "class"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "fAlpha",
+        "fDist"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "fAlpha",
+        "class"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "fDist",
+        "class"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    }
+  ],
+  "excluded_pairs": [],
+  "max_cells": 10000
+}

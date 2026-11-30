@@ -1,0 +1,449 @@
+[
+ {
+  "clique": [
+   "native-country"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 43,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "capital-loss"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "relationship"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 8,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "hours-per-week"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "race"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 7,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "workclass"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 10,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "income"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "occupation"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 16,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "capital-gain"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "sex"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 4,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital-status"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 9,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "education"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 18,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital-status",
+   "relationship"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 72,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "relationship",
+   "sex"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital-status",
+   "income"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 18,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "occupation",
+   "sex"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 64,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "workclass",
+   "occupation"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 160,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "occupation",
+   "income"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "education",
+   "income"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 36,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "hours-per-week"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "age",
+   "income"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 64,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "hours-per-week",
+   "income"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 64,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "capital-gain",
+   "income"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 64,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "race",
+   "income"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 14,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "relationship",
+   "income"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 16,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "marital-status"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 288,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital-status",
+   "sex"
+  ],
+  "stddev": 72.60582119245046,
+  "cells": 36,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "education",
+   "occupation"
+  ],
+  "stddev": 36.30291059622523,
+  "cells": 288,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "workclass",
+   "relationship"
+  ],
+  "stddev": 36.30291059622523,
+  "cells": 80,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "sex",
+   "hours-per-week"
+  ],
+  "stddev": 36.30291059622523,
+  "cells": 128,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "occupation",
+   "relationship"
+  ],
+  "stddev": 36.30291059622523,
+  "cells": 128,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "relationship"
+  ],
+  "stddev": 36.30291059622523,
+  "cells": 256,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "hours-per-week"
+  ],
+  "stddev": 36.30291059622523,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "education",
+   "relationship"
+  ],
+  "stddev": 36.30291059622523,
+  "cells": 144,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "race",
+   "sex"
+  ],
+  "stddev": 36.30291059622523,
+  "cells": 28,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "income"
+  ],
+  "stddev": 36.30291059622523,
+  "cells": 64,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "occupation",
+   "hours-per-week"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 512,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "marital-status"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 288,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "relationship",
+   "race"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 56,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "native-country",
+   "income"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 86,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "education",
+   "marital-status"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 162,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "workclass"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 320,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "workclass",
+   "occupation"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 160,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "capital-loss",
+   "income"
+  ],
+  "stddev": 18.151455298112616,
+  "cells": 64,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "hours-per-week",
+   "income"
+  ],
+  "stddev": 17.456146988657057,
+  "cells": 64,
+  "level": null,
+  "aggregated": false
+ }
+]

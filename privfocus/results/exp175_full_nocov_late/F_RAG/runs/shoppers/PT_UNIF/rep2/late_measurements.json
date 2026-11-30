@@ -1,0 +1,12 @@
+[
+ {
+  "clique": [
+   "SpecialDay",
+   "Month"
+  ],
+  "level": null,
+  "cells": 384,
+  "sigma": 21.35875956119616,
+  "rho": 0.0010960186661792268
+ }
+]

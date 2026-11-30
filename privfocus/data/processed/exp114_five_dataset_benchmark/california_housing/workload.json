@@ -1,0 +1,295 @@
+{
+  "degree": 2,
+  "pairs": [
+    {
+      "columns": [
+        "MedInc",
+        "HouseAge"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "MedInc",
+        "AveRooms"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "MedInc",
+        "AveBedrms"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "MedInc",
+        "Population"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "MedInc",
+        "AveOccup"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "MedInc",
+        "Latitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "MedInc",
+        "Longitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "MedInc",
+        "MedHouseVal"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "HouseAge",
+        "AveRooms"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "HouseAge",
+        "AveBedrms"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "HouseAge",
+        "Population"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "HouseAge",
+        "AveOccup"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "HouseAge",
+        "Latitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "HouseAge",
+        "Longitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "HouseAge",
+        "MedHouseVal"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveRooms",
+        "AveBedrms"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveRooms",
+        "Population"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveRooms",
+        "AveOccup"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveRooms",
+        "Latitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveRooms",
+        "Longitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveRooms",
+        "MedHouseVal"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveBedrms",
+        "Population"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveBedrms",
+        "AveOccup"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveBedrms",
+        "Latitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveBedrms",
+        "Longitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveBedrms",
+        "MedHouseVal"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Population",
+        "AveOccup"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Population",
+        "Latitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Population",
+        "Longitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Population",
+        "MedHouseVal"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveOccup",
+        "Latitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveOccup",
+        "Longitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "AveOccup",
+        "MedHouseVal"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Latitude",
+        "Longitude"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Latitude",
+        "MedHouseVal"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Longitude",
+        "MedHouseVal"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    }
+  ],
+  "excluded_pairs": [],
+  "max_cells": 10000
+}

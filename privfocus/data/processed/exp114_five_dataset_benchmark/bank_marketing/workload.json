@@ -1,0 +1,967 @@
+{
+  "degree": 2,
+  "pairs": [
+    {
+      "columns": [
+        "age",
+        "job"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "age",
+        "marital"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "age",
+        "education"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "age",
+        "default"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "age",
+        "balance"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "age",
+        "housing"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "age",
+        "loan"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "age",
+        "contact"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "age",
+        "day"
+      ],
+      "weight": 1.0,
+      "cells": 992
+    },
+    {
+      "columns": [
+        "age",
+        "month"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "age",
+        "campaign"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "age",
+        "pdays"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "age",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "age",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "age",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "job",
+        "marital"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "job",
+        "education"
+      ],
+      "weight": 1.0,
+      "cells": 48
+    },
+    {
+      "columns": [
+        "job",
+        "default"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "job",
+        "balance"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "job",
+        "housing"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "job",
+        "loan"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "job",
+        "contact"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "job",
+        "day"
+      ],
+      "weight": 1.0,
+      "cells": 372
+    },
+    {
+      "columns": [
+        "job",
+        "month"
+      ],
+      "weight": 1.0,
+      "cells": 144
+    },
+    {
+      "columns": [
+        "job",
+        "campaign"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "job",
+        "pdays"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "job",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "job",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 48
+    },
+    {
+      "columns": [
+        "job",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "marital",
+        "education"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "marital",
+        "default"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "marital",
+        "balance"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "marital",
+        "housing"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "marital",
+        "loan"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "marital",
+        "contact"
+      ],
+      "weight": 1.0,
+      "cells": 9
+    },
+    {
+      "columns": [
+        "marital",
+        "day"
+      ],
+      "weight": 1.0,
+      "cells": 93
+    },
+    {
+      "columns": [
+        "marital",
+        "month"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "marital",
+        "campaign"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "marital",
+        "pdays"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "marital",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "marital",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "marital",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "education",
+        "default"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "education",
+        "balance"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "education",
+        "housing"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "education",
+        "loan"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "education",
+        "contact"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "education",
+        "day"
+      ],
+      "weight": 1.0,
+      "cells": 124
+    },
+    {
+      "columns": [
+        "education",
+        "month"
+      ],
+      "weight": 1.0,
+      "cells": 48
+    },
+    {
+      "columns": [
+        "education",
+        "campaign"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "education",
+        "pdays"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "education",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "education",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 16
+    },
+    {
+      "columns": [
+        "education",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "default",
+        "balance"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "default",
+        "housing"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "default",
+        "loan"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "default",
+        "contact"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "default",
+        "day"
+      ],
+      "weight": 1.0,
+      "cells": 62
+    },
+    {
+      "columns": [
+        "default",
+        "month"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "default",
+        "campaign"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "default",
+        "pdays"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "default",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "default",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "default",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "balance",
+        "housing"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "balance",
+        "loan"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "balance",
+        "contact"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "balance",
+        "day"
+      ],
+      "weight": 1.0,
+      "cells": 992
+    },
+    {
+      "columns": [
+        "balance",
+        "month"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "balance",
+        "campaign"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "balance",
+        "pdays"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "balance",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "balance",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "balance",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "housing",
+        "loan"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "housing",
+        "contact"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "housing",
+        "day"
+      ],
+      "weight": 1.0,
+      "cells": 62
+    },
+    {
+      "columns": [
+        "housing",
+        "month"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "housing",
+        "campaign"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "housing",
+        "pdays"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "housing",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "housing",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "housing",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "loan",
+        "contact"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "loan",
+        "day"
+      ],
+      "weight": 1.0,
+      "cells": 62
+    },
+    {
+      "columns": [
+        "loan",
+        "month"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "loan",
+        "campaign"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "loan",
+        "pdays"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "loan",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "loan",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    },
+    {
+      "columns": [
+        "loan",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    },
+    {
+      "columns": [
+        "contact",
+        "day"
+      ],
+      "weight": 1.0,
+      "cells": 93
+    },
+    {
+      "columns": [
+        "contact",
+        "month"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "contact",
+        "campaign"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "contact",
+        "pdays"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "contact",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "contact",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 12
+    },
+    {
+      "columns": [
+        "contact",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "day",
+        "month"
+      ],
+      "weight": 1.0,
+      "cells": 372
+    },
+    {
+      "columns": [
+        "day",
+        "campaign"
+      ],
+      "weight": 1.0,
+      "cells": 992
+    },
+    {
+      "columns": [
+        "day",
+        "pdays"
+      ],
+      "weight": 1.0,
+      "cells": 992
+    },
+    {
+      "columns": [
+        "day",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 992
+    },
+    {
+      "columns": [
+        "day",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 124
+    },
+    {
+      "columns": [
+        "day",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 62
+    },
+    {
+      "columns": [
+        "month",
+        "campaign"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "month",
+        "pdays"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "month",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "month",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 48
+    },
+    {
+      "columns": [
+        "month",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "campaign",
+        "pdays"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "campaign",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "campaign",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "campaign",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "pdays",
+        "previous"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "pdays",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "pdays",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "previous",
+        "poutcome"
+      ],
+      "weight": 1.0,
+      "cells": 128
+    },
+    {
+      "columns": [
+        "previous",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "poutcome",
+        "y"
+      ],
+      "weight": 1.0,
+      "cells": 8
+    }
+  ],
+  "excluded_pairs": [],
+  "max_cells": 10000
+}

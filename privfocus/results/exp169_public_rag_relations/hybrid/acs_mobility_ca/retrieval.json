@@ -1,0 +1,570 @@
+{
+  "method": "BM25 + official BGE-M3 ONNX dense CLS L2 + RRF(k=60)",
+  "queries": [
+    {
+      "column": "AGEP",
+      "query": "AGEP  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.48605823516845703
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.37594377994537354
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.3256675601005554
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:002"
+      ]
+    },
+    {
+      "column": "SCHL",
+      "query": "SCHL  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.3912406861782074
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.3336682617664337
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.326619416475296
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ]
+    },
+    {
+      "column": "MAR",
+      "query": "MAR  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.4055466055870056
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.36782926321029663
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.36108702421188354
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:002"
+      ]
+    },
+    {
+      "column": "SEX",
+      "query": "SEX  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.42045825719833374
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.40018659830093384
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.35747572779655457
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001"
+      ]
+    },
+    {
+      "column": "DIS",
+      "query": "DIS  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.3938360810279846
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.36325231194496155
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.334036260843277
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001"
+      ]
+    },
+    {
+      "column": "CIT",
+      "query": "CIT  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.4685128331184387
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.3767430782318115
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.34996747970581055
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:002"
+      ]
+    },
+    {
+      "column": "MIL",
+      "query": "MIL  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.46276533603668213
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.3676038384437561
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.3341597318649292
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ]
+    },
+    {
+      "column": "ANC",
+      "query": "ANC  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.4373737573623657
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.4261181652545929
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.3191678524017334
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001"
+      ]
+    },
+    {
+      "column": "NATIVITY",
+      "query": "NATIVITY  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.40225768089294434
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.39205899834632874
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.3647633194923401
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001"
+      ]
+    },
+    {
+      "column": "RELP",
+      "query": "RELP  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.38527846336364746
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.3776431083679199
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.3744274973869324
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:000"
+      ]
+    },
+    {
+      "column": "DEAR",
+      "query": "DEAR  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.399883508682251
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.3606839179992676
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.34318381547927856
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:002"
+      ]
+    },
+    {
+      "column": "DEYE",
+      "query": "DEYE  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.3807618021965027
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.3347562551498413
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.30729353427886963
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:002"
+      ]
+    },
+    {
+      "column": "DREM",
+      "query": "DREM  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.379631370306015
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.3729408383369446
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.3256685137748718
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:000"
+      ]
+    },
+    {
+      "column": "RAC1P",
+      "query": "RAC1P  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.4369475841522217
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.4249149560928345
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.34545037150382996
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001"
+      ]
+    },
+    {
+      "column": "GCL",
+      "query": "GCL  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.39170315861701965
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.3371264338493347
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.31938955187797546
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:002"
+      ]
+    },
+    {
+      "column": "COW",
+      "query": "COW  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.4385819137096405
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.4141089916229248
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.3398113250732422
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:002"
+      ]
+    },
+    {
+      "column": "ESR",
+      "query": "ESR  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.3762400150299072
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.3541449010372162
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.3156129717826843
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001"
+      ]
+    },
+    {
+      "column": "WKHP",
+      "query": "WKHP  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.3952144980430603
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.35193097591400146
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.32316815853118896
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001"
+      ]
+    },
+    {
+      "column": "JWMNP",
+      "query": "JWMNP  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.3734075129032135
+        },
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.3618367314338684
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.31333428621292114
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:000"
+      ]
+    },
+    {
+      "column": "PINCP",
+      "query": "PINCP  definition unit derived temporal relationship",
+      "bm25": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:001",
+        "acs2018_dictionary:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "acs2018_dictionary:000",
+          "cosine": 0.4341089129447937
+        },
+        {
+          "chunk_id": "acs2018_dictionary:002",
+          "cosine": 0.4097274839878082
+        },
+        {
+          "chunk_id": "acs2018_dictionary:001",
+          "cosine": 0.3400222063064575
+        }
+      ],
+      "rrf": [
+        "acs2018_dictionary:002",
+        "acs2018_dictionary:000",
+        "acs2018_dictionary:001"
+      ]
+    }
+  ],
+  "selected_chunk_ids": [
+    "acs2018_dictionary:000",
+    "acs2018_dictionary:002",
+    "acs2018_dictionary:001"
+  ]
+}

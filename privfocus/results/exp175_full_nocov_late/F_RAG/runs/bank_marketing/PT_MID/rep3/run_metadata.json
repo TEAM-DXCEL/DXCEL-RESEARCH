@@ -1,0 +1,113 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "bank_marketing",
+ "arm": "PT_MID",
+ "rep": 3,
+ "seed": 3,
+ "label": "EXP175 F_RAG: FULL, no Coverage/Defer, LATE = RAG47 (bin-midpoint decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-22T04:14:08+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "8cd68900f7e32cd7d452697c87a2d57651a5733164433d7321508c90ba776f45",
+ "release_sha256": "74b8f465123557fffd0805e3ee3ae17d18a86d76ad8e8ac58559f0f3590bf4d3",
+ "train_sha256": "1970ed76c6e6fc2a73cdb57bfdb36c9468e7774209cf274a326ff10e02dbc8b0",
+ "native_output_n": 36000,
+ "backend": "cpu",
+ "cores": [
+  36,
+  37,
+  38,
+  39
+ ],
+ "pid": 2567571,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700003,
+ "sampling_seed": 1700003,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [
+  [
+   "day",
+   "month"
+  ],
+  [
+   "campaign",
+   "previous"
+  ],
+  [
+   "pdays",
+   "previous"
+  ],
+  [
+   "housing",
+   "loan"
+  ],
+  [
+   "previous",
+   "poutcome"
+  ]
+ ],
+ "reserve_fraction_of_rho": 0.05,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "balance": [
+   0.0
+  ],
+  "pdays": [
+   -1.0
+  ],
+  "previous": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 36000,
+ "synthetic_sha256": "4ef4b933fe4256d6ec84aaa746fab1e69ce07aa7b9904ebe9966fc5cf85f51f4",
+ "bins": {
+  "age": 32,
+  "balance": 31,
+  "campaign": 32,
+  "pdays": 22,
+  "previous": 25
+ },
+ "states": {
+  "age": 32,
+  "balance": 32,
+  "campaign": 32,
+  "pdays": 23,
+  "previous": 26
+ },
+ "aim_rounds": 56,
+ "late_pairs": [
+  [
+   "housing",
+   "loan"
+  ],
+  [
+   "previous",
+   "poutcome"
+  ]
+ ],
+ "mixed_resolution_check_passed": true,
+ "same_dp_run_as": "/home/youngseok3/Dxcel/results/exp175_full_nocov_late/F_RAG/runs/bank_marketing/PT_UNIF/rep3",
+ "post_processing_only": true,
+ "finished_kst": "2026-11-22T04:53:17+09:00",
+ "elapsed_seconds": 2348.4109712920617,
+ "condition": "F_RAG",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/bank_marketing/rep3",
+ "late_enabled": true,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

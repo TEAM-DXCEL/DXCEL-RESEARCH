@@ -1,0 +1,11 @@
+{
+ "MedInc": 32,
+ "HouseAge": 32,
+ "AveRooms": 32,
+ "AveBedrms": 32,
+ "Population": 32,
+ "AveOccup": 32,
+ "Latitude": 32,
+ "Longitude": 32,
+ "MedHouseVal": 32
+}

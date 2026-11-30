@@ -1,0 +1,98 @@
+{
+ "experiment": "EXP-175",
+ "created_kst": "2026-11-21T20:51:35+09:00",
+ "user_request": "2026-11-21 \"일단 그럼 해볼게. late 넣고(llm,rag 버전), privtree에 특수값, coverage_defer 뺴고, 해상도 여러개인거 버전 하고\" -> 두 조건 제안 -> \"둘 다 진행해봐\"",
+ "parent": "EXP-170 FULL (adopted condition)",
+ "conditions": {
+  "F_RAG": "FULL + coverage 0 + defer off + LATE on RAG47 (reserve 5% of the mechanism rho, as EXP-170)",
+  "F_NOLATE": "FULL + coverage 0 + defer off + no LATE, reserve 0 (mechanism uses all of its 90%)"
+ },
+ "budget": {
+  "epsilon": 1.0,
+  "delta": 1e-06,
+  "rho_total": 0.024355970359538372,
+  "adjacency": "row add/remove",
+  "shares": "special-value selection 1% + PrivTree 9% (EXP-170 releases, reused) + mechanism 90%",
+  "joint_release": "each output is (1, 1e-6)-DP; outputs of several conditions / reps / earlier experiments on the same Train compose (not a joint epsilon 1)"
+ },
+ "reuse": "EXP-170 releases rep0-4 reused per dataset / rep (shared binning blocks with FULL); AIM private RNG new (OS entropy, not stored)",
+ "decoding": {
+  "seed_base": 1700000,
+  "note": "public decoding / sampling seed = 1700000 + rep, as EXP-170"
+ },
+ "controls": {
+  "FULL": "EXP-170 PT_UNIF / PT_MID",
+  "PT32": "EXP-149 PT_UNIF / PT_MID (paper-style AIM + PrivTree baseline)",
+  "reps": "rep0-4"
+ },
+ "verdict": {
+  "bootstrap": {
+   "draws": 10000,
+   "seed": 175000,
+   "kind": "independent (different AIM runs; releases shared with FULL, so intervals are conservative)"
+  },
+  "cells21": "7 datasets x {xgb_cn (Housing xgb_rmse), wsd3, spear}, PT_UNIF; EXP-149 labels: R1 better>worse and worse<=2; R3 worse>better+2; else R2; no combined score",
+  "Q1": "main: F_RAG vs FULL. adopt F_RAG iff label R1, or label R2 with worse <= 2 (equal quality with the simpler, automated relation list); otherwise keep FULL",
+  "Q2": "LATE: F_NOLATE vs F_RAG. R1 -> drop LATE (final F_NOLATE, if Q3 is not R3); R3 -> keep LATE; R2 -> not decided by this experiment (report per-dataset cells; user decision)",
+  "Q3": "F_NOLATE vs FULL (same adopt rule as Q1)",
+  "Q4": "reference: F_RAG vs PT32, F_NOLATE vs PT32; MID decoding Q1-Q3 as reference only",
+  "monitoring": [
+   "special-value share error (F_* vs FULL)",
+   "Shoppers wsd1 / wsd3",
+   "LATE pairs measured / skipped per run",
+   "AIM rounds, rho per component"
+  ],
+  "all_reps": true,
+  "rules_fixed_before_private_runs": true
+ },
+ "execution": {
+  "device": "CPU only",
+  "cores": [
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "workers": 8,
+  "cores_per_worker": 4,
+  "gpu_used": false,
+  "private_auto_retry": false,
+  "order": "Housing rep0 of both conditions first (pilot, part of the 5 reps); the rest only after both pass",
+  "other_sessions": "cores 0-31 left to EXP-174; no other process touched"
+ },
+ "result_tables_modified": false,
+ "approved_for_private_run": false,
+ "public_validation_passed": true,
+ "public_tests": [
+  "public_generation.json",
+  "summary_selftest.json"
+ ]
+}

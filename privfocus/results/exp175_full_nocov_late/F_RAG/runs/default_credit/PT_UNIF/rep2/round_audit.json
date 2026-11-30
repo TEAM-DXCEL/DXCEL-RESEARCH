@@ -1,0 +1,971 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "BILL_AMT1",
+   "BILL_AMT2"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.001290105304981798,
+  "dp_model_change": 27252.611328125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "BILL_AMT5",
+   "BILL_AMT6"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0013471896105119662,
+  "dp_model_change": 21998.94921875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "BILL_AMT2",
+   "BILL_AMT6"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0014042739160421344,
+  "dp_model_change": 20905.7578125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "BILL_AMT5",
+   "PAY_AMT4"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0014613582215723027,
+  "dp_model_change": 18216.064453125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 5,
+  "clique": [
+   "BILL_AMT2",
+   "BILL_AMT3"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0015184425271024709,
+  "dp_model_change": 18858.873046875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 6,
+  "clique": [
+   "PAY_AMT4",
+   "PAY_AMT5"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.001575526832632639,
+  "dp_model_change": 17706.896484375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 7,
+  "clique": [
+   "PAY_AMT5",
+   "PAY_AMT6"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0016326111381628073,
+  "dp_model_change": 15579.009765625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 8,
+  "clique": [
+   "BILL_AMT2",
+   "PAY_AMT1"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0016896954436929755,
+  "dp_model_change": 16236.0556640625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 9,
+  "clique": [
+   "BILL_AMT3",
+   "PAY_AMT2"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0017467797492231438,
+  "dp_model_change": 15533.0615234375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 10,
+  "clique": [
+   "PAY_0",
+   "PAY_2"
+  ],
+  "level": null,
+  "cells": 196,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.001803864054753312,
+  "dp_model_change": 24268.259765625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 11,
+  "clique": [
+   "PAY_AMT3",
+   "PAY_AMT5"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0018609483602834802,
+  "dp_model_change": 14102.775390625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 12,
+  "clique": [
+   "BILL_AMT4",
+   "BILL_AMT5"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0019180326658136484,
+  "dp_model_change": 12827.3515625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 13,
+  "clique": [
+   "PAY_AMT2",
+   "PAY_AMT3"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.001975116971343817,
+  "dp_model_change": 13723.791015625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 14,
+  "clique": [
+   "PAY_2",
+   "PAY_3"
+  ],
+  "level": null,
+  "cells": 196,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0020322012768739846,
+  "dp_model_change": 22728.427734375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 15,
+  "clique": [
+   "PAY_3",
+   "PAY_4"
+  ],
+  "level": null,
+  "cells": 196,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0020892855824041533,
+  "dp_model_change": 22054.02734375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 16,
+  "clique": [
+   "PAY_4",
+   "PAY_5"
+  ],
+  "level": null,
+  "cells": 196,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.002146369887934321,
+  "dp_model_change": 21750.150390625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 17,
+  "clique": [
+   "BILL_AMT6",
+   "PAY_AMT6"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0022034541934644897,
+  "dp_model_change": 11689.130859375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 18,
+  "clique": [
+   "PAY_5",
+   "PAY_6"
+  ],
+  "level": null,
+  "cells": 196,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0022605384989946575,
+  "dp_model_change": 21216.197265625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 19,
+  "clique": [
+   "PAY_AMT1",
+   "PAY_AMT2"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.002317622804524826,
+  "dp_model_change": 9818.791015625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 20,
+  "clique": [
+   "LIMIT_BAL",
+   "BILL_AMT1"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.002374707110054994,
+  "dp_model_change": 9215.2021484375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 21,
+  "clique": [
+   "PAY_AMT2",
+   "PAY_AMT4"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0024317914155851626,
+  "dp_model_change": 8940.298828125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 22,
+  "clique": [
+   "BILL_AMT6",
+   "PAY_AMT5"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0024888757211153304,
+  "dp_model_change": 6699.8603515625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 23,
+  "clique": [
+   "LIMIT_BAL",
+   "PAY_AMT2"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.002545960026645499,
+  "dp_model_change": 7796.3037109375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 24,
+  "clique": [
+   "PAY_0",
+   "default payment next month"
+  ],
+  "level": null,
+  "cells": 28,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.002603044332175667,
+  "dp_model_change": 5967.2001953125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 25,
+  "clique": [
+   "LIMIT_BAL",
+   "AGE"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0026601286377058355,
+  "dp_model_change": 6947.77392578125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 26,
+  "clique": [
+   "BILL_AMT5",
+   "BILL_AMT6"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 98.65188465770477,
+  "selection_rho": 5.708430553016807e-06,
+  "measurement_rho": 5.137587497715125e-05,
+  "rho_used": 0.0027172129432360033,
+  "dp_model_change": 19138.640625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 27,
+  "clique": [
+   "BILL_AMT2",
+   "BILL_AMT3"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.0029455501653566753,
+  "dp_model_change": 18274.923828125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 28,
+  "clique": [
+   "BILL_AMT1",
+   "BILL_AMT2"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.0031738873874773473,
+  "dp_model_change": 15621.3515625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 29,
+  "clique": [
+   "MARRIAGE",
+   "AGE"
+  ],
+  "level": null,
+  "cells": 192,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.0034022246095980193,
+  "dp_model_change": 11521.685546875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 30,
+  "clique": [
+   "BILL_AMT6",
+   "PAY_AMT2"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.0036305618317186913,
+  "dp_model_change": 4797.615234375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 31,
+  "clique": [
+   "PAY_AMT4",
+   "PAY_AMT6"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.0038588990538393634,
+  "dp_model_change": 7612.0595703125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 32,
+  "clique": [
+   "PAY_4",
+   "default payment next month"
+  ],
+  "level": null,
+  "cells": 28,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.004087236275960035,
+  "dp_model_change": 2526.8486328125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 33,
+  "clique": [
+   "BILL_AMT4",
+   "BILL_AMT6"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.004315573498080707,
+  "dp_model_change": 3301.367919921875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 34,
+  "clique": [
+   "LIMIT_BAL",
+   "BILL_AMT2"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.004543910720201379,
+  "dp_model_change": 4055.5078125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 35,
+  "clique": [
+   "EDUCATION",
+   "MARRIAGE"
+  ],
+  "level": null,
+  "cells": 54,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.004772247942322051,
+  "dp_model_change": 3664.07666015625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 36,
+  "clique": [
+   "LIMIT_BAL",
+   "AGE"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.005000585164442723,
+  "dp_model_change": 3981.06982421875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 37,
+  "clique": [
+   "PAY_AMT1",
+   "default payment next month"
+  ],
+  "level": null,
+  "cells": 64,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.0052289223865633954,
+  "dp_model_change": 3620.548828125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 38,
+  "clique": [
+   "LIMIT_BAL",
+   "PAY_AMT2"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.0054572596086840675,
+  "dp_model_change": 2927.10302734375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 39,
+  "clique": [
+   "PAY_6",
+   "default payment next month"
+  ],
+  "level": null,
+  "cells": 28,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.0056855968308047395,
+  "dp_model_change": 1589.679443359375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 40,
+  "clique": [
+   "BILL_AMT3",
+   "BILL_AMT6"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.0059139340529254115,
+  "dp_model_change": 3961.385986328125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 41,
+  "clique": [
+   "PAY_AMT2",
+   "PAY_AMT4"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 49.325942328852385,
+  "selection_rho": 2.283372221206723e-05,
+  "measurement_rho": 0.000205503499908605,
+  "rho_used": 0.0061422712750460835,
+  "dp_model_change": 1790.032958984375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 42,
+  "clique": [
+   "PAY_3",
+   "BILL_AMT2"
+  ],
+  "level": null,
+  "cells": 448,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.007055620163528772,
+  "dp_model_change": 15584.7998046875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 43,
+  "clique": [
+   "BILL_AMT4",
+   "BILL_AMT5"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.00796896905201146,
+  "dp_model_change": 9997.5771484375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 44,
+  "clique": [
+   "BILL_AMT6",
+   "PAY_AMT5"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.008882317940494149,
+  "dp_model_change": 9547.8427734375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 45,
+  "clique": [
+   "BILL_AMT2",
+   "PAY_AMT1"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.009795666828976837,
+  "dp_model_change": 9224.5546875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 46,
+  "clique": [
+   "BILL_AMT2",
+   "BILL_AMT5"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.010709015717459525,
+  "dp_model_change": 12109.654296875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 47,
+  "clique": [
+   "BILL_AMT3",
+   "PAY_AMT2"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.011622364605942213,
+  "dp_model_change": 8282.9609375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 48,
+  "clique": [
+   "PAY_AMT3",
+   "PAY_AMT4"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.0125357134944249,
+  "dp_model_change": 9609.232421875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 49,
+  "clique": [
+   "PAY_AMT5",
+   "PAY_AMT6"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.013449062382907589,
+  "dp_model_change": 8513.583984375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 50,
+  "clique": [
+   "PAY_6",
+   "BILL_AMT5"
+  ],
+  "level": null,
+  "cells": 448,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.014362411271390277,
+  "dp_model_change": 11404.1591796875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 51,
+  "clique": [
+   "BILL_AMT5",
+   "PAY_AMT4"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.015275760159872965,
+  "dp_model_change": 7280.79345703125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 52,
+  "clique": [
+   "LIMIT_BAL",
+   "BILL_AMT1"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.016189109048355653,
+  "dp_model_change": 7060.8603515625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 53,
+  "clique": [
+   "EDUCATION",
+   "PAY_2"
+  ],
+  "level": null,
+  "cells": 126,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.01710245793683834,
+  "dp_model_change": 4485.513671875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 54,
+  "clique": [
+   "PAY_AMT1",
+   "PAY_AMT2"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.01801580682532103,
+  "dp_model_change": 6127.80078125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 55,
+  "clique": [
+   "LIMIT_BAL",
+   "BILL_AMT5"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.018929155713803717,
+  "dp_model_change": 3365.715087890625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 56,
+  "clique": [
+   "PAY_AMT2",
+   "PAY_AMT5"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 24.662971164426192,
+  "selection_rho": 9.133488884826892e-05,
+  "measurement_rho": 0.00082201399963442,
+  "rho_used": 0.019842504602286405,
+  "dp_model_change": 3115.225341796875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 57,
+  "clique": [
+   "PAY_AMT2",
+   "PAY_AMT3"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 23.787081634880586,
+  "selection_rho": 9.818500551189053e-05,
+  "measurement_rho": 0.0008836650496070148,
+  "rho_used": 0.02082435465740531,
+  "dp_model_change": 5584.9033203125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

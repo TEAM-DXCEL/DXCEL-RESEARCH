@@ -1,0 +1,357 @@
+{
+ "experiment": "EXP-175",
+ "approved_for_private_run": false,
+ "private_run_requires": "authorization_private.json written only after the user approval and passing public tests",
+ "user_request": "2026-11-19 \"그 실험 진행해줘\" (after EXP-168: build the tree on all rows, then take the special codes out of their bins)",
+ "epsilon": 1.0,
+ "delta": 1e-06,
+ "rho_total": 0.024355970359538372,
+ "adjacency": "row add/remove",
+ "datasets": [
+  "acs_mobility_ca",
+  "default_credit",
+  "bank_marketing",
+  "adult",
+  "shoppers",
+  "magic",
+  "california_housing"
+ ],
+ "arms": [
+  "PT_UNIF",
+  "PT_MID"
+ ],
+ "repetitions": 5,
+ "planned_dp_runs": 35,
+ "planned_outputs": 70,
+ "inputs": {
+  "acs_mobility_ca": "/home/youngseok3/Dxcel/data/processed/exp114_five_dataset_benchmark/acs_mobility_ca",
+  "default_credit": "/home/youngseok3/Dxcel/data/processed/exp022_dp_benchmark/default_credit",
+  "bank_marketing": "/home/youngseok3/Dxcel/data/processed/exp114_five_dataset_benchmark/bank_marketing",
+  "adult": "/home/youngseok3/Dxcel/data/processed/exp022_dp_benchmark/adult",
+  "shoppers": "/home/youngseok3/Dxcel/data/processed/exp114_five_dataset_benchmark/shoppers",
+  "magic": "/home/youngseok3/Dxcel/data/processed/exp114_five_dataset_benchmark/magic",
+  "california_housing": "/home/youngseok3/Dxcel/data/processed/exp114_five_dataset_benchmark/california_housing"
+ },
+ "synthetic_n": {
+  "acs_mobility_ca": 64000,
+  "default_credit": 24000,
+  "bank_marketing": 36000,
+  "adult": 40000,
+  "shoppers": 10000,
+  "magic": 15000,
+  "california_housing": 16000
+ },
+ "common_n": {
+  "acs_mobility_ca": 2000,
+  "default_credit": 2400,
+  "bank_marketing": 2000,
+  "adult": 2000,
+  "shoppers": 2000,
+  "magic": 2000,
+  "california_housing": 2000
+ },
+ "aim": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": {
+  "adult": [],
+  "default_credit": [
+   [
+    "PAY_0",
+    "PAY_2"
+   ],
+   [
+    "PAY_2",
+    "PAY_3"
+   ],
+   [
+    "PAY_3",
+    "PAY_4"
+   ],
+   [
+    "PAY_4",
+    "PAY_5"
+   ],
+   [
+    "PAY_5",
+    "PAY_6"
+   ],
+   [
+    "BILL_AMT1",
+    "BILL_AMT2"
+   ],
+   [
+    "BILL_AMT2",
+    "BILL_AMT3"
+   ],
+   [
+    "BILL_AMT3",
+    "BILL_AMT4"
+   ],
+   [
+    "BILL_AMT4",
+    "BILL_AMT5"
+   ],
+   [
+    "BILL_AMT5",
+    "BILL_AMT6"
+   ],
+   [
+    "PAY_AMT1",
+    "PAY_AMT2"
+   ],
+   [
+    "PAY_AMT2",
+    "PAY_AMT3"
+   ]
+  ],
+  "bank_marketing": [
+   [
+    "day",
+    "month"
+   ],
+   [
+    "campaign",
+    "previous"
+   ],
+   [
+    "pdays",
+    "previous"
+   ],
+   [
+    "housing",
+    "loan"
+   ],
+   [
+    "previous",
+    "poutcome"
+   ]
+  ],
+  "shoppers": [
+   [
+    "Administrative",
+    "Administrative_Duration"
+   ],
+   [
+    "Informational",
+    "Informational_Duration"
+   ],
+   [
+    "ProductRelated",
+    "ProductRelated_Duration"
+   ],
+   [
+    "Month",
+    "Weekend"
+   ],
+   [
+    "SpecialDay",
+    "Month"
+   ]
+  ],
+  "magic": [
+   [
+    "fLength",
+    "fWidth"
+   ],
+   [
+    "fConc",
+    "fConc1"
+   ],
+   [
+    "fM3Long",
+    "fM3Trans"
+   ],
+   [
+    "fLength",
+    "fAsym"
+   ],
+   [
+    "fLength",
+    "fM3Long"
+   ],
+   [
+    "fWidth",
+    "fM3Trans"
+   ],
+   [
+    "fLength",
+    "fAlpha"
+   ],
+   [
+    "fAsym",
+    "fDist"
+   ]
+  ],
+  "acs_mobility_ca": [
+   [
+    "DIS",
+    "DEAR"
+   ],
+   [
+    "DIS",
+    "DEYE"
+   ],
+   [
+    "DIS",
+    "DREM"
+   ],
+   [
+    "COW",
+    "ESR"
+   ],
+   [
+    "ESR",
+    "WKHP"
+   ],
+   [
+    "ESR",
+    "JWMNP"
+   ],
+   [
+    "AGEP",
+    "SCHL"
+   ],
+   [
+    "AGEP",
+    "ESR"
+   ],
+   [
+    "AGEP",
+    "WKHP"
+   ],
+   [
+    "AGEP",
+    "MIL"
+   ],
+   [
+    "AGEP",
+    "DREM"
+   ],
+   [
+    "AGEP",
+    "GCL"
+   ]
+  ],
+  "california_housing": [
+   [
+    "AveRooms",
+    "AveBedrms"
+   ],
+   [
+    "AveRooms",
+    "AveOccup"
+   ],
+   [
+    "AveBedrms",
+    "AveOccup"
+   ],
+   [
+    "Latitude",
+    "Longitude"
+   ],
+   [
+    "MedInc",
+    "HouseAge"
+   ]
+  ]
+ },
+ "reserve_fraction_of_rho": 0.05,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "evaluation": {
+  "adult_default": "eval_v3 v3.4 unchanged",
+  "five": "exp114_evaluate.metrics with the EXP-114 protocol",
+  "same_as": "EXP-139 evaluation path"
+ },
+ "resolution": {
+  "levels": [
+   32,
+   16,
+   8
+  ],
+  "late_level": 16,
+  "rule": "every pair of two numeric bin columns is a candidate once per level L: measured on min(bins, L) merged cells per axis; identical variants kept once; the exponential mechanism of AIM chooses (clique, level) with the usual score computed on that variant",
+  "privacy": "each variant answer changes by 1 in one cell per record: score sensitivity max|w| and eps^2/8 cost unchanged; no extra mechanism, no extra budget",
+  "unchanged": "PrivTree release (10% of rho), coverage bonus, annealing rule, model-size filter (per clique), late pairs at level 16, accounting",
+  "code": "exp165_mechanism.ResolutionAIM (CoverageLateAIM.run copied, changes marked # RES)",
+  "relation_to_exp164": "levels = (16,) is the EXP-164 mechanism bit for bit (tests/validation.json)"
+ },
+ "privtree": {
+  "rho_fraction": 0.09,
+  "aim_rho_fraction": 0.9,
+  "split": "equal over the k equal-width bin columns of the AIM baseline input",
+  "epsilon_per_column": "sqrt(2 * 0.09 * rho / k)",
+  "composition": "pure eps-DP -> eps^2/2-zCDP (Bun-Steinke Prop 1.4), summed with AIM zCDP",
+  "max_bins": 32,
+  "fanout": 2,
+  "theta": "public_n / (32 - #kept) (public_n / 32 without a kept code, exactly as PTRES)",
+  "public_size": {
+   "adult": 48842,
+   "default_credit": 30000,
+   "bank_marketing": 45211,
+   "shoppers": 12330,
+   "magic": 19020,
+   "california_housing": 20640,
+   "acs_mobility_ca": 80329
+  },
+  "split_fraction": 0.8,
+  "bounds": "public schema; integer columns [min, max+1)",
+  "implementation": "scripts/privtree_public.py (EXP-070) on dpmm 0.1.9, unchanged except public theta",
+  "input": "ALL rows of the column (as PTRES); kept codes are taken out of their bins afterwards",
+  "post_processing": "integer bins whose integers are all kept codes are merged into the neighbouring bin"
+ },
+ "special_values": {
+  "codes": "schema `special_values` per column, default (0, -1) (EXP-153 rule), kept when inside the public range; the 7 datasets use the default",
+  "columns": "the PrivTree columns (exp131_132_atoms.eligible), same as EXP-149/164/165",
+  "query": "exact counts of rows equal to each (column, code) candidate; one joint Gaussian query, L2 sensitivity^2 = columns with a candidate",
+  "budget": {
+   "selection": 0.01,
+   "privtree": 0.09,
+   "mechanism": 0.9,
+   "note": "representation share 10% as EXP-165 (selection 1% + PrivTree 9%); mechanism 90% unchanged"
+  },
+  "rule": "keep iff noisy count >= z sigma, z = sqrt(2 ln(M / 0.01)), M = candidates of the dataset (EXP-123 rule)",
+  "states": "kept codes first (ascending), then <= 32 - #kept PrivTree bins of the remaining rows; aim_multires_exp068.coarsen keeps them apart",
+  "decoding": "a special state gives exactly its code; bins as exp149_generate.decode; integer values equal to a kept code inside a bin are redrawn among the other integers of the bin (UNIF) or moved to the nearest other integer (MID)",
+  "code": "scripts/exp170_atoms.py (release); exp168_atoms encode/decode; exp168_entry unchanged",
+  "public_sources_checked": "2026-11-18 public documentation survey: only ACS WKHP 99 and PINCP -19998 are documented codes other than 0/-1; not used (user decision: 0 and -1)"
+ },
+ "change_from_EXP168": "PrivTree input: rows that are not a kept code -> all rows; theta n_c / (32 - #kept) -> public_n / (32 - #kept); code-only integer bins merged. Selection, budgets (1% + 9% + 90%), mechanism, encoding, decoding unchanged",
+ "decoding": {
+  "PT_UNIF": "uniform inside the bin; special states exact; primary",
+  "PT_MID": "bin midpoint",
+  "seed_base": 1700000
+ },
+ "result_tables_modified": false,
+ "condition": "F_RAG",
+ "created_kst": "2026-11-21T20:51:35+09:00",
+ "labels": {
+  "PT_UNIF": "EXP175 F_RAG: FULL, no Coverage/Defer, LATE = RAG47 (uniform decoding)",
+  "PT_MID": "EXP175 F_RAG: FULL, no Coverage/Defer, LATE = RAG47 (bin-midpoint decoding)"
+ },
+ "parent_protocol": "results/exp170_privtree_full_tree_atoms/protocol.json",
+ "parent_protocol_sha256": "609934b46c27530716091f929fecb1278bbd6ecfc9536e196a30c72daf7edfef",
+ "reuses_releases_from": "results/exp170_privtree_full_tree_atoms/releases",
+ "changed_from_EXP170": {
+  "documentation_pairs": {
+   "EXP170": "manual (exp138 lists)",
+   "EXP175": "frozen EXP-169 v2 RAG47 = results/exp171_nocov_manual_vs_rag/B/protocol.json"
+  },
+  "coverage_strength": {
+   "EXP170": 0.5,
+   "EXP175": 0.0
+  },
+  "defer_coverage_annealing": {
+   "EXP170": true,
+   "EXP175": false
+  },
+  "reserve_fraction_of_rho": {
+   "EXP170": 0.05,
+   "EXP175": 0.05
+  }
+ },
+ "rag_source_sha256": "a8166733e46d6ae5e0d2b3a0b26e8fb183584c05d868228b395d9121ffd11520"
+}
