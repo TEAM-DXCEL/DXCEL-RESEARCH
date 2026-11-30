@@ -1,0 +1,79 @@
+{
+  "dataset": "california_housing",
+  "target": "MedHouseVal",
+  "columns": [
+    {
+      "name": "MedInc",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        20
+      ]
+    },
+    {
+      "name": "HouseAge",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        100
+      ]
+    },
+    {
+      "name": "AveRooms",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1000
+      ]
+    },
+    {
+      "name": "AveBedrms",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1000
+      ]
+    },
+    {
+      "name": "Population",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        100000
+      ]
+    },
+    {
+      "name": "AveOccup",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        10000
+      ]
+    },
+    {
+      "name": "Latitude",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        32,
+        42
+      ]
+    },
+    {
+      "name": "Longitude",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        -125,
+        -114
+      ]
+    },
+    {
+      "name": "MedHouseVal",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        6
+      ]
+    }
+  ],
+  "policy": "Fixed clipping bounds are researcher policy, not population extrema. No target pairs in added LATE."
+}

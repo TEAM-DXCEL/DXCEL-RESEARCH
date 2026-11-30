@@ -1,0 +1,16 @@
+{
+ "passed": true,
+ "labels": {
+  "Q1 F_RAG vs FULL (PT_UNIF)": "0/0/21 R2",
+  "Q2 F_NOLATE vs F_RAG (PT_UNIF)": "0/0/21 R2",
+  "Q3 F_NOLATE vs FULL (PT_UNIF)": "0/0/21 R2",
+  "Q4a F_RAG vs PT32 (PT_UNIF)": "11/2/8 R1",
+  "Q4b F_NOLATE vs PT32 (PT_UNIF)": "11/2/8 R1",
+  "Q1 F_RAG vs FULL (PT_MID)": "0/0/21 R2",
+  "Q2 F_NOLATE vs F_RAG (PT_MID)": "0/0/21 R2",
+  "Q3 F_NOLATE vs FULL (PT_MID)": "0/0/21 R2",
+  "Q4a F_RAG vs PT32 (PT_MID)": "11/2/8 R1",
+  "Q4b F_NOLATE vs PT32 (PT_MID)": "11/3/7 R2"
+ },
+ "finished_kst": "2026-11-21T21:23:31+09:00"
+}

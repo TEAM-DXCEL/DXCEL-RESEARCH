@@ -1,0 +1,1352 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "contact",
+   "month"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "job",
+   "education"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "contact",
+   "month"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "pdays",
+   "previous"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "contact",
+   "education",
+   "job",
+   "month"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "previous",
+   "poutcome"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "contact",
+   "education",
+   "job",
+   "month",
+   "pdays",
+   "previous"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 5,
+  "clique": [
+   "housing",
+   "month"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "contact",
+   "education",
+   "job",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 6,
+  "clique": [
+   "contact",
+   "poutcome"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "contact",
+   "education",
+   "housing",
+   "job",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 7,
+  "clique": [
+   "age",
+   "marital"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "contact",
+   "education",
+   "housing",
+   "job",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 8,
+  "clique": [
+   "job",
+   "housing"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "education",
+   "housing",
+   "job",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 9,
+  "clique": [
+   "month",
+   "poutcome"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "education",
+   "housing",
+   "job",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 10,
+  "clique": [
+   "job",
+   "marital"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "education",
+   "housing",
+   "job",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 11,
+  "clique": [
+   "education",
+   "contact"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "education",
+   "housing",
+   "job",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 12,
+  "clique": [
+   "day",
+   "month"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "education",
+   "housing",
+   "job",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 13,
+  "clique": [
+   "contact",
+   "y"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 14,
+  "clique": [
+   "age",
+   "housing"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 15,
+  "clique": [
+   "marital",
+   "housing"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 16,
+  "clique": [
+   "poutcome",
+   "y"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 17,
+  "clique": [
+   "housing",
+   "y"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 18,
+  "clique": [
+   "housing",
+   "poutcome"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 19,
+  "clique": [
+   "education",
+   "loan"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 20,
+  "clique": [
+   "loan",
+   "month"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 21,
+  "clique": [
+   "month",
+   "y"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 22,
+  "clique": [
+   "marital",
+   "education"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 23,
+  "clique": [
+   "contact",
+   "day"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 24,
+  "clique": [
+   "education",
+   "housing"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 25,
+  "clique": [
+   "marital",
+   "month"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 26,
+  "clique": [
+   "marital",
+   "loan"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 27,
+  "clique": [
+   "housing",
+   "contact"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 28,
+  "clique": [
+   "marital",
+   "contact"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 29,
+  "clique": [
+   "loan",
+   "y"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 30,
+  "clique": [
+   "marital",
+   "y"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 31,
+  "clique": [
+   "job",
+   "loan"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 32,
+  "clique": [
+   "job",
+   "month"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 33,
+  "clique": [
+   "housing",
+   "day"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 34,
+  "clique": [
+   "balance",
+   "housing"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 35,
+  "clique": [
+   "age",
+   "marital"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 36,
+  "clique": [
+   "campaign",
+   "previous"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 37,
+  "clique": [
+   "age",
+   "balance"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 38,
+  "clique": [
+   "housing",
+   "pdays"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 39,
+  "clique": [
+   "marital",
+   "month"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 40,
+  "clique": [
+   "contact",
+   "day"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 41,
+  "clique": [
+   "day",
+   "month"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 42,
+  "clique": [
+   "age",
+   "education"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 43,
+  "clique": [
+   "age",
+   "contact"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 44,
+  "clique": [
+   "job",
+   "education"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 45,
+  "clique": [
+   "age",
+   "housing"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 46,
+  "clique": [
+   "balance",
+   "loan"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 47,
+  "clique": [
+   "job",
+   "month"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 48,
+  "clique": [
+   "month",
+   "poutcome"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 49,
+  "clique": [
+   "age",
+   "job"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 50,
+  "clique": [
+   "balance",
+   "pdays"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "age",
+   "balance",
+   "campaign",
+   "contact",
+   "day",
+   "education",
+   "housing",
+   "job",
+   "loan",
+   "marital",
+   "month",
+   "pdays",
+   "poutcome",
+   "previous",
+   "y"
+  ],
+  "strength": 0.0,
+  "candidates": 156,
+  "cliques": 136,
+  "exact_scores_saved": false
+ }
+]

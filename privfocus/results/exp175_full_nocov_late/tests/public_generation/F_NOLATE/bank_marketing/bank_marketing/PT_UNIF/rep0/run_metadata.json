@@ -1,0 +1,85 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "bank_marketing",
+ "arm": "PT_UNIF",
+ "rep": 0,
+ "seed": 0,
+ "label": "EXP175 F_NOLATE: FULL, no Coverage/Defer/LATE (uniform decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-21T21:17:36+09:00",
+ "public_fixture": true,
+ "protocol_sha256": "45e0b37d2032844247bf7b3460c811ac4e0db1cd63ada21aae579405a37cc5ab",
+ "release_sha256": "1be39feec87bfb2c46e55dc44a6b14b596aa87b96fe9987a1c3c55e3fd475321",
+ "train_sha256": null,
+ "native_output_n": 64,
+ "backend": "cpu",
+ "cores": [
+  32,
+  33,
+  34,
+  35
+ ],
+ "pid": 2507318,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700000,
+ "sampling_seed": 1700000,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 2,
+  "rounds": 18
+ },
+ "documentation_pairs": [],
+ "reserve_fraction_of_rho": 0.0,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "age": [
+   0.0
+  ],
+  "campaign": [
+   0.0
+  ],
+  "pdays": [
+   -1.0
+  ],
+  "previous": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 64,
+ "synthetic_sha256": "aea0ef013057079a6b23a6a2a6fe0a41e9188062ab9db145bb45ced5cc044ca7",
+ "bins": {
+  "age": 7,
+  "balance": 14,
+  "campaign": 17,
+  "pdays": 21,
+  "previous": 15
+ },
+ "states": {
+  "age": 8,
+  "balance": 14,
+  "campaign": 18,
+  "pdays": 22,
+  "previous": 16
+ },
+ "aim_rounds": 3,
+ "late_pairs": [],
+ "mixed_resolution_check_passed": true,
+ "finished_kst": "2026-11-21T21:19:26+09:00",
+ "elapsed_seconds": 109.70101206609979,
+ "peak_rss_mib": 1613.80078125,
+ "condition": "F_NOLATE",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/tests/public_generation/bank_marketing/release",
+ "late_enabled": false,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

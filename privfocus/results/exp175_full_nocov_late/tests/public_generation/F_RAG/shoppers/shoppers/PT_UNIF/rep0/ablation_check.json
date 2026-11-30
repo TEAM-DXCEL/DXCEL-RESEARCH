@@ -1,0 +1,36 @@
+{
+ "passed": true,
+ "condition": "F_RAG",
+ "rounds": 2,
+ "measurements": 25,
+ "gaussian_rho": 0.021613488097054347,
+ "selection_rho": 0.00030688522653018324,
+ "rho_tree": 0.002435597035953837,
+ "rho_used": 0.02435597035953837,
+ "rho_unspent": 0.0,
+ "epsilon_upper": 1.0,
+ "candidates": 5,
+ "late_pairs": [
+  [
+   "Administrative",
+   "Administrative_Duration"
+  ],
+  [
+   "Informational",
+   "Informational_Duration"
+  ],
+  [
+   "ProductRelated",
+   "ProductRelated_Duration"
+  ],
+  [
+   "Month",
+   "Weekend"
+  ],
+  [
+   "Month",
+   "SpecialDay"
+  ]
+ ],
+ "skipped_model_size": []
+}

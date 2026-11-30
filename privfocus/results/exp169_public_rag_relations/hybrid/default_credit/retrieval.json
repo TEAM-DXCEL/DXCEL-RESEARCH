@@ -1,0 +1,376 @@
+{
+  "method": "BM25 + official BGE-M3 ONNX dense CLS L2 + RRF(k=60)",
+  "queries": [
+    {
+      "column": "LIMIT_BAL",
+      "query": "LIMIT_BAL X1 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.44330301880836487
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "SEX",
+      "query": "SEX X2 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.460729718208313
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "EDUCATION",
+      "query": "EDUCATION X3 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.44849538803100586
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "MARRIAGE",
+      "query": "MARRIAGE X4 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.43935880064964294
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "AGE",
+      "query": "AGE X5 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.4411173462867737
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "PAY_0",
+      "query": "PAY_0 X6 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.4937727749347687
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "PAY_2",
+      "query": "PAY_2 X7 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.4953693747520447
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "PAY_3",
+      "query": "PAY_3 X8 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.48616719245910645
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "PAY_4",
+      "query": "PAY_4 X9 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.48840075731277466
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "PAY_5",
+      "query": "PAY_5 X10 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.5118365287780762
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "PAY_6",
+      "query": "PAY_6 X11 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.4919695556163788
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "BILL_AMT1",
+      "query": "BILL_AMT1 X12 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.43170419335365295
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "BILL_AMT2",
+      "query": "BILL_AMT2 X13 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.43278467655181885
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "BILL_AMT3",
+      "query": "BILL_AMT3 X14 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.4365922808647156
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "BILL_AMT4",
+      "query": "BILL_AMT4 X15 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.45822665095329285
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "BILL_AMT5",
+      "query": "BILL_AMT5 X16 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.4619709253311157
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "BILL_AMT6",
+      "query": "BILL_AMT6 X17 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.43979525566101074
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "PAY_AMT1",
+      "query": "PAY_AMT1 X18 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.4676865339279175
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "PAY_AMT2",
+      "query": "PAY_AMT2 X19 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.4639107584953308
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "PAY_AMT3",
+      "query": "PAY_AMT3 X20 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.4722607135772705
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "PAY_AMT4",
+      "query": "PAY_AMT4 X21 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.4784272313117981
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "PAY_AMT5",
+      "query": "PAY_AMT5 X22 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.487440288066864
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    },
+    {
+      "column": "PAY_AMT6",
+      "query": "PAY_AMT6 X23 definition unit derived temporal relationship",
+      "bm25": [
+        "uci350_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci350_variables:000",
+          "cosine": 0.47313016653060913
+        }
+      ],
+      "rrf": [
+        "uci350_variables:000"
+      ]
+    }
+  ],
+  "selected_chunk_ids": [
+    "uci350_variables:000"
+  ]
+}

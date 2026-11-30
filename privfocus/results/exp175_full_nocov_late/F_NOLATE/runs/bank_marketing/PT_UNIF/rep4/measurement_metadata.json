@@ -1,0 +1,726 @@
+[
+ {
+  "clique": [
+   "pdays"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 18,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "day"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 31,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "poutcome"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 4,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "previous"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 22,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "contact"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 3,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "default"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 3,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "balance"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "housing"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "job"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 12,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "loan"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "month"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 12,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "y"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "campaign"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "education"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 4,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "contact",
+   "month"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 36,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "job",
+   "education"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 48,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "pdays",
+   "previous"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "pdays",
+   "poutcome"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 72,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "housing",
+   "month"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 24,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "marital"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 96,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "contact",
+   "poutcome"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 12,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "job",
+   "housing"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 24,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "job",
+   "marital"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 36,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "month",
+   "poutcome"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 48,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "day",
+   "month"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 372,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "education",
+   "contact"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 12,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "housing",
+   "y"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 4,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "housing"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 64,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "loan",
+   "month"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 24,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "poutcome",
+   "y"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 8,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "contact",
+   "day"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 93,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital",
+   "education"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 12,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "housing",
+   "poutcome"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 8,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "education",
+   "loan"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 8,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital",
+   "y"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 6,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "loan",
+   "contact"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 6,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "contact",
+   "y"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 6,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "month",
+   "y"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 24,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital",
+   "housing"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 6,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "loan",
+   "y"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 4,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital",
+   "month"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 36,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital",
+   "contact"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 9,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "education",
+   "month"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 48,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "default",
+   "housing"
+  ],
+  "stddev": 80.54892652509234,
+  "cells": 4,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "marital"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 96,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "day",
+   "y"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 62,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "housing",
+   "day"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 62,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "job",
+   "contact"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 36,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "contact",
+   "day"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 93,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "job",
+   "education"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 48,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "education"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 128,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "education",
+   "month"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 48,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "campaign",
+   "previous"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "balance",
+   "housing"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 64,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "housing"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 64,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "housing",
+   "pdays"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 36,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital",
+   "loan"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 6,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital",
+   "month"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 36,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "job",
+   "month"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 144,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "housing",
+   "contact"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 6,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "default",
+   "loan"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 4,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "balance"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "education",
+   "housing"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 8,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "contact",
+   "month"
+  ],
+  "stddev": 40.27446326254617,
+  "cells": 36,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "day",
+   "month"
+  ],
+  "stddev": 20.137231631273085,
+  "cells": 372,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "contact"
+  ],
+  "stddev": 20.137231631273085,
+  "cells": 96,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "month",
+   "pdays"
+  ],
+  "stddev": 20.137231631273085,
+  "cells": 216,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "job"
+  ],
+  "stddev": 20.137231631273085,
+  "cells": 384,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "balance",
+   "loan"
+  ],
+  "stddev": 20.137231631273085,
+  "cells": 64,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "job",
+   "month"
+  ],
+  "stddev": 20.137231631273085,
+  "cells": 144,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age",
+   "campaign"
+  ],
+  "stddev": 20.137231631273085,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "month",
+   "campaign"
+  ],
+  "stddev": 18.194147921488867,
+  "cells": 384,
+  "level": null,
+  "aggregated": false
+ }
+]

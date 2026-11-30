@@ -1,0 +1,903 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "contact",
+   "month"
+  ],
+  "level": null,
+  "cells": 36,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.001318647457746882,
+  "dp_model_change": 22567.9140625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "job",
+   "education"
+  ],
+  "level": null,
+  "cells": 48,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.001404273916042134,
+  "dp_model_change": 22608.572265625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "pdays",
+   "previous"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0014899003743373861,
+  "dp_model_change": 21421.58203125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "pdays",
+   "poutcome"
+  ],
+  "level": null,
+  "cells": 72,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0015755268326326382,
+  "dp_model_change": 21432.671875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 5,
+  "clique": [
+   "housing",
+   "month"
+  ],
+  "level": null,
+  "cells": 24,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0016611532909278904,
+  "dp_model_change": 15728.333984375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 6,
+  "clique": [
+   "age",
+   "marital"
+  ],
+  "level": null,
+  "cells": 96,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0017467797492231425,
+  "dp_model_change": 13318.609375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 7,
+  "clique": [
+   "contact",
+   "poutcome"
+  ],
+  "level": null,
+  "cells": 12,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0018324062075183946,
+  "dp_model_change": 7420.55029296875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 8,
+  "clique": [
+   "job",
+   "housing"
+  ],
+  "level": null,
+  "cells": 24,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0019180326658136467,
+  "dp_model_change": 7966.72021484375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 9,
+  "clique": [
+   "month",
+   "poutcome"
+  ],
+  "level": null,
+  "cells": 48,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.002003659124108899,
+  "dp_model_change": 8396.2421875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 10,
+  "clique": [
+   "job",
+   "marital"
+  ],
+  "level": null,
+  "cells": 36,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0020892855824041507,
+  "dp_model_change": 6340.8447265625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 11,
+  "clique": [
+   "education",
+   "contact"
+  ],
+  "level": null,
+  "cells": 12,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0021749120406994032,
+  "dp_model_change": 4219.75341796875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 12,
+  "clique": [
+   "day",
+   "month"
+  ],
+  "level": null,
+  "cells": 372,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.002260538498994655,
+  "dp_model_change": 27034.54296875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 13,
+  "clique": [
+   "housing",
+   "y"
+  ],
+  "level": null,
+  "cells": 4,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0023461649572899075,
+  "dp_model_change": 3015.1953125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 14,
+  "clique": [
+   "age",
+   "housing"
+  ],
+  "level": null,
+  "cells": 64,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.002431791415585159,
+  "dp_model_change": 6608.7646484375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 15,
+  "clique": [
+   "contact",
+   "y"
+  ],
+  "level": null,
+  "cells": 6,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0025174178738804117,
+  "dp_model_change": 2471.11181640625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 16,
+  "clique": [
+   "housing",
+   "poutcome"
+  ],
+  "level": null,
+  "cells": 8,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0026030443321756634,
+  "dp_model_change": 2136.63037109375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 17,
+  "clique": [
+   "loan",
+   "month"
+  ],
+  "level": null,
+  "cells": 24,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.002688670790470916,
+  "dp_model_change": 3504.06689453125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 18,
+  "clique": [
+   "poutcome",
+   "y"
+  ],
+  "level": null,
+  "cells": 8,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0027742972487661676,
+  "dp_model_change": 2763.16845703125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 19,
+  "clique": [
+   "contact",
+   "day"
+  ],
+  "level": null,
+  "cells": 93,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0028599237070614193,
+  "dp_model_change": 8747.5537109375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 20,
+  "clique": [
+   "marital",
+   "education"
+  ],
+  "level": null,
+  "cells": 12,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.002945550165356671,
+  "dp_model_change": 2285.171875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 21,
+  "clique": [
+   "month",
+   "y"
+  ],
+  "level": null,
+  "cells": 24,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0030311766236519226,
+  "dp_model_change": 2440.621337890625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 22,
+  "clique": [
+   "education",
+   "loan"
+  ],
+  "level": null,
+  "cells": 8,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0031168030819471743,
+  "dp_model_change": 2056.50390625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 23,
+  "clique": [
+   "marital",
+   "loan"
+  ],
+  "level": null,
+  "cells": 6,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.003202429540242426,
+  "dp_model_change": 1252.562255859375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 24,
+  "clique": [
+   "housing",
+   "contact"
+  ],
+  "level": null,
+  "cells": 6,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0032880559985376777,
+  "dp_model_change": 906.7540283203125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 25,
+  "clique": [
+   "education",
+   "housing"
+  ],
+  "level": null,
+  "cells": 8,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0033736824568329294,
+  "dp_model_change": 1352.6949462890625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 26,
+  "clique": [
+   "marital",
+   "y"
+  ],
+  "level": null,
+  "cells": 6,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.003459308915128181,
+  "dp_model_change": 1325.900146484375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 27,
+  "clique": [
+   "marital",
+   "contact"
+  ],
+  "level": null,
+  "cells": 9,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0035449353734234327,
+  "dp_model_change": 899.1718139648438,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 28,
+  "clique": [
+   "housing",
+   "loan"
+  ],
+  "level": null,
+  "cells": 4,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0036305618317186844,
+  "dp_model_change": 405.482666015625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 29,
+  "clique": [
+   "loan",
+   "y"
+  ],
+  "level": null,
+  "cells": 4,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.003716188290013936,
+  "dp_model_change": 943.3077392578125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 30,
+  "clique": [
+   "education",
+   "y"
+  ],
+  "level": null,
+  "cells": 8,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0038018147483091878,
+  "dp_model_change": 533.1901245117188,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 31,
+  "clique": [
+   "marital",
+   "housing"
+  ],
+  "level": null,
+  "cells": 6,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0038874412066044394,
+  "dp_model_change": 1284.7423095703125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 32,
+  "clique": [
+   "marital",
+   "month"
+  ],
+  "level": null,
+  "cells": 36,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.003973067664899691,
+  "dp_model_change": 2852.867919921875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 33,
+  "clique": [
+   "housing",
+   "day"
+  ],
+  "level": null,
+  "cells": 62,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.004058694123194943,
+  "dp_model_change": 4906.58203125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 34,
+  "clique": [
+   "housing",
+   "y"
+  ],
+  "level": null,
+  "cells": 4,
+  "sigma": 80.54892652509234,
+  "selection_rho": 8.56264582952521e-06,
+  "measurement_rho": 7.706381246572686e-05,
+  "rho_used": 0.0041443205814901945,
+  "dp_model_change": 147.5277099609375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 35,
+  "clique": [
+   "job",
+   "month"
+  ],
+  "level": null,
+  "cells": 144,
+  "sigma": 40.27446326254617,
+  "selection_rho": 3.425058331810084e-05,
+  "measurement_rho": 0.00030825524986290745,
+  "rho_used": 0.004486826414671203,
+  "dp_model_change": 7944.96240234375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 36,
+  "clique": [
+   "age",
+   "marital"
+  ],
+  "level": null,
+  "cells": 96,
+  "sigma": 40.27446326254617,
+  "selection_rho": 3.425058331810084e-05,
+  "measurement_rho": 0.00030825524986290745,
+  "rho_used": 0.004829332247852211,
+  "dp_model_change": 3955.65087890625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 37,
+  "clique": [
+   "contact",
+   "day"
+  ],
+  "level": null,
+  "cells": 93,
+  "sigma": 40.27446326254617,
+  "selection_rho": 3.425058331810084e-05,
+  "measurement_rho": 0.00030825524986290745,
+  "rho_used": 0.00517183808103322,
+  "dp_model_change": 3502.466796875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 38,
+  "clique": [
+   "age",
+   "education"
+  ],
+  "level": null,
+  "cells": 128,
+  "sigma": 40.27446326254617,
+  "selection_rho": 3.425058331810084e-05,
+  "measurement_rho": 0.00030825524986290745,
+  "rho_used": 0.005514343914214228,
+  "dp_model_change": 6322.5966796875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 39,
+  "clique": [
+   "campaign",
+   "pdays"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 40.27446326254617,
+  "selection_rho": 3.425058331810084e-05,
+  "measurement_rho": 0.00030825524986290745,
+  "rho_used": 0.005856849747395237,
+  "dp_model_change": 3248.566650390625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 40,
+  "clique": [
+   "age",
+   "balance"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 40.27446326254617,
+  "selection_rho": 3.425058331810084e-05,
+  "measurement_rho": 0.00030825524986290745,
+  "rho_used": 0.006199355580576245,
+  "dp_model_change": 3067.47119140625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 41,
+  "clique": [
+   "housing",
+   "pdays"
+  ],
+  "level": null,
+  "cells": 36,
+  "sigma": 40.27446326254617,
+  "selection_rho": 3.425058331810084e-05,
+  "measurement_rho": 0.00030825524986290745,
+  "rho_used": 0.006541861413757254,
+  "dp_model_change": 2105.190673828125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 42,
+  "clique": [
+   "age",
+   "contact"
+  ],
+  "level": null,
+  "cells": 96,
+  "sigma": 40.27446326254617,
+  "selection_rho": 3.425058331810084e-05,
+  "measurement_rho": 0.00030825524986290745,
+  "rho_used": 0.006884367246938262,
+  "dp_model_change": 3782.5771484375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 43,
+  "clique": [
+   "balance",
+   "housing"
+  ],
+  "level": null,
+  "cells": 64,
+  "sigma": 40.27446326254617,
+  "selection_rho": 3.425058331810084e-05,
+  "measurement_rho": 0.00030825524986290745,
+  "rho_used": 0.007226873080119271,
+  "dp_model_change": 2168.8720703125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 44,
+  "clique": [
+   "marital",
+   "month"
+  ],
+  "level": null,
+  "cells": 36,
+  "sigma": 40.27446326254617,
+  "selection_rho": 3.425058331810084e-05,
+  "measurement_rho": 0.00030825524986290745,
+  "rho_used": 0.007569378913300279,
+  "dp_model_change": 1054.505615234375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 45,
+  "clique": [
+   "day",
+   "month"
+  ],
+  "level": null,
+  "cells": 372,
+  "sigma": 20.137231631273085,
+  "selection_rho": 0.00013700233327240335,
+  "measurement_rho": 0.0012330209994516298,
+  "rho_used": 0.008939402246024313,
+  "dp_model_change": 9844.6298828125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 46,
+  "clique": [
+   "month",
+   "pdays"
+  ],
+  "level": null,
+  "cells": 216,
+  "sigma": 20.137231631273085,
+  "selection_rho": 0.00013700233327240335,
+  "measurement_rho": 0.0012330209994516298,
+  "rho_used": 0.010309425578748347,
+  "dp_model_change": 5150.1064453125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 47,
+  "clique": [
+   "age",
+   "job"
+  ],
+  "level": null,
+  "cells": 384,
+  "sigma": 20.137231631273085,
+  "selection_rho": 0.00013700233327240335,
+  "measurement_rho": 0.0012330209994516298,
+  "rho_used": 0.01167944891147238,
+  "dp_model_change": 9300.431640625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 48,
+  "clique": [
+   "job",
+   "month"
+  ],
+  "level": null,
+  "cells": 144,
+  "sigma": 20.137231631273085,
+  "selection_rho": 0.00013700233327240335,
+  "measurement_rho": 0.0012330209994516298,
+  "rho_used": 0.013049472244196414,
+  "dp_model_change": 3270.072021484375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 49,
+  "clique": [
+   "housing",
+   "day"
+  ],
+  "level": null,
+  "cells": 62,
+  "sigma": 20.137231631273085,
+  "selection_rho": 0.00013700233327240335,
+  "measurement_rho": 0.0012330209994516298,
+  "rho_used": 0.014419495576920448,
+  "dp_model_change": 2254.460205078125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 50,
+  "clique": [
+   "age",
+   "housing"
+  ],
+  "level": null,
+  "cells": 64,
+  "sigma": 20.137231631273085,
+  "selection_rho": 0.00013700233327240335,
+  "measurement_rho": 0.0012330209994516298,
+  "rho_used": 0.01578951890964448,
+  "dp_model_change": 2211.834228515625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 51,
+  "clique": [
+   "contact",
+   "campaign"
+  ],
+  "level": null,
+  "cells": 96,
+  "sigma": 20.137231631273085,
+  "selection_rho": 0.00013700233327240335,
+  "measurement_rho": 0.0012330209994516298,
+  "rho_used": 0.017159542242368514,
+  "dp_model_change": 2599.72314453125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 52,
+  "clique": [
+   "balance",
+   "loan"
+  ],
+  "level": null,
+  "cells": 64,
+  "sigma": 20.137231631273085,
+  "selection_rho": 0.00013700233327240335,
+  "measurement_rho": 0.0012330209994516298,
+  "rho_used": 0.018529565575092548,
+  "dp_model_change": 2140.161865234375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 53,
+  "clique": [
+   "month",
+   "campaign"
+  ],
+  "level": null,
+  "cells": 384,
+  "sigma": 15.559382594733004,
+  "selection_rho": 0.00022947890823127597,
+  "measurement_rho": 0.002065310174081484,
+  "rho_used": 0.020824354657405307,
+  "dp_model_change": 6453.76513671875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

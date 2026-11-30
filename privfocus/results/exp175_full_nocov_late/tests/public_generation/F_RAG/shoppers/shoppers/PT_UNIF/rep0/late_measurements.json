@@ -1,0 +1,52 @@
+[
+ {
+  "clique": [
+   "Administrative",
+   "Administrative_Duration"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 47.75963829390819,
+  "rho": 0.00021920373323584537
+ },
+ {
+  "clique": [
+   "Informational",
+   "Informational_Duration"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 47.75963829390819,
+  "rho": 0.00021920373323584537
+ },
+ {
+  "clique": [
+   "ProductRelated",
+   "ProductRelated_Duration"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 47.75963829390819,
+  "rho": 0.00021920373323584537
+ },
+ {
+  "clique": [
+   "Month",
+   "Weekend"
+  ],
+  "level": null,
+  "cells": 24,
+  "sigma": 47.75963829390819,
+  "rho": 0.00021920373323584537
+ },
+ {
+  "clique": [
+   "SpecialDay",
+   "Month"
+  ],
+  "level": null,
+  "cells": 384,
+  "sigma": 47.75963829390819,
+  "rho": 0.00021920373323584537
+ }
+]

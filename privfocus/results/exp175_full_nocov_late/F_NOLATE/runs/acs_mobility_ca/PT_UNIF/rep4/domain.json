@@ -1,0 +1,23 @@
+{
+ "AGEP": 16,
+ "SCHL": 24,
+ "MAR": 5,
+ "SEX": 2,
+ "DIS": 2,
+ "CIT": 5,
+ "MIL": 4,
+ "ANC": 4,
+ "NATIVITY": 2,
+ "RELP": 18,
+ "DEAR": 2,
+ "DEYE": 2,
+ "DREM": 2,
+ "RAC1P": 9,
+ "GCL": 3,
+ "COW": 10,
+ "ESR": 6,
+ "WKHP": 32,
+ "JWMNP": 32,
+ "PINCP": 32,
+ "same_address_1year": 2
+}

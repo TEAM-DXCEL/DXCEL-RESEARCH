@@ -1,0 +1,87 @@
+[
+  {
+    "rank": 1,
+    "selected_units": [
+      {
+        "id": "ef8affb2ea3",
+        "chunk_id": "sklearn_housing:000",
+        "start": 0,
+        "end": 425
+      },
+      {
+        "id": "e3f38b5a13d",
+        "chunk_id": "sklearn_housing:000",
+        "start": 969,
+        "end": 1251
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "selected_units": [
+      {
+        "id": "ef8affb2ea3",
+        "chunk_id": "sklearn_housing:000",
+        "start": 0,
+        "end": 425
+      },
+      {
+        "id": "e3f38b5a13d",
+        "chunk_id": "sklearn_housing:000",
+        "start": 969,
+        "end": 1251
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "selected_units": [
+      {
+        "id": "ef8affb2ea3",
+        "chunk_id": "sklearn_housing:000",
+        "start": 0,
+        "end": 425
+      },
+      {
+        "id": "e3f38b5a13d",
+        "chunk_id": "sklearn_housing:000",
+        "start": 969,
+        "end": 1251
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "selected_units": [
+      {
+        "id": "ef8affb2ea3",
+        "chunk_id": "sklearn_housing:000",
+        "start": 0,
+        "end": 425
+      },
+      {
+        "id": "e907793cb2f",
+        "chunk_id": "sklearn_housing:000",
+        "start": 708,
+        "end": 967
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "selected_units": [
+      {
+        "id": "ef8affb2ea3",
+        "chunk_id": "sklearn_housing:000",
+        "start": 0,
+        "end": 425
+      },
+      {
+        "id": "e907793cb2f",
+        "chunk_id": "sklearn_housing:000",
+        "start": 708,
+        "end": 967
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"dataset\": \"adult\",\n  \"candidates\": []\n}",
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "input_tokens": 3123,
+  "output_tokens": 18,
+  "elapsed_seconds": 2.615509747993201
+}

@@ -1,0 +1,107 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "shoppers",
+ "arm": "PT_UNIF",
+ "rep": 2,
+ "seed": 2,
+ "label": "EXP175 F_NOLATE: FULL, no Coverage/Defer/LATE (uniform decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-22T05:36:34+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "45e0b37d2032844247bf7b3460c811ac4e0db1cd63ada21aae579405a37cc5ab",
+ "release_sha256": "70480f3d0a40143665e3733e3dcab3a2cf4c88bc1874ec4a93b29f54e82cd75d",
+ "train_sha256": "71c5939a9967466d84730e5eb308be26ce62e8f9430455dd4a71793fa6706b90",
+ "native_output_n": 10000,
+ "backend": "cpu",
+ "cores": [
+  52,
+  53,
+  54,
+  55
+ ],
+ "pid": 2579414,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700002,
+ "sampling_seed": 1700002,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [],
+ "reserve_fraction_of_rho": 0.0,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "Administrative": [
+   0.0
+  ],
+  "Administrative_Duration": [
+   0.0
+  ],
+  "Informational": [
+   0.0
+  ],
+  "Informational_Duration": [
+   0.0
+  ],
+  "ProductRelated_Duration": [
+   0.0
+  ],
+  "BounceRates": [
+   0.0
+  ],
+  "PageValues": [
+   0.0
+  ],
+  "SpecialDay": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 10000,
+ "synthetic_sha256": "665a679af7f32200bb1a9f60b8e1fb365ebcd5054a48072ab90786a3356cb145",
+ "bins": {
+  "Administrative": 13,
+  "Administrative_Duration": 31,
+  "Informational": 14,
+  "Informational_Duration": 31,
+  "ProductRelated": 28,
+  "ProductRelated_Duration": 24,
+  "BounceRates": 31,
+  "ExitRates": 24,
+  "PageValues": 31,
+  "SpecialDay": 31
+ },
+ "states": {
+  "Administrative": 14,
+  "Administrative_Duration": 32,
+  "Informational": 15,
+  "Informational_Duration": 32,
+  "ProductRelated": 28,
+  "ProductRelated_Duration": 25,
+  "BounceRates": 32,
+  "ExitRates": 24,
+  "PageValues": 32,
+  "SpecialDay": 32
+ },
+ "aim_rounds": 33,
+ "late_pairs": [],
+ "mixed_resolution_check_passed": true,
+ "finished_kst": "2026-11-22T06:09:34+09:00",
+ "elapsed_seconds": 1980.198366974946,
+ "peak_rss_mib": 2398.84765625,
+ "condition": "F_NOLATE",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/shoppers/rep2",
+ "late_enabled": false,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

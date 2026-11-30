@@ -1,0 +1,95 @@
+{
+  "dataset": "magic",
+  "target": "class",
+  "columns": [
+    {
+      "name": "fLength",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1000
+      ]
+    },
+    {
+      "name": "fWidth",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1000
+      ]
+    },
+    {
+      "name": "fSize",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        10
+      ]
+    },
+    {
+      "name": "fConc",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "fConc1",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "fAsym",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        -1000,
+        1000
+      ]
+    },
+    {
+      "name": "fM3Long",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        -1000,
+        1000
+      ]
+    },
+    {
+      "name": "fM3Trans",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        -1000,
+        1000
+      ]
+    },
+    {
+      "name": "fAlpha",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        180
+      ]
+    },
+    {
+      "name": "fDist",
+      "type": "float",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        1000
+      ]
+    },
+    {
+      "name": "class",
+      "type": "cat",
+      "categories": [
+        "h",
+        "g"
+      ]
+    }
+  ],
+  "policy": "Fixed clipping bounds are researcher policy, not population extrema. No target pairs in added LATE."
+}

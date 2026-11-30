@@ -1,0 +1,7 @@
+{
+  "dataset": "adult",
+  "candidates": [],
+  "structure_passed": true,
+  "semantic_review_passed": false,
+  "approved_for_private_use": false
+}

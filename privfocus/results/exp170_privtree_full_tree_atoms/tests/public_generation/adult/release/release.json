@@ -1,0 +1,291 @@
+{
+ "columns": {
+  "age": {
+   "edges": [
+    0.0,
+    1.890625,
+    2.8359375,
+    3.072265625,
+    3.30859375,
+    3.78125,
+    5.671875,
+    7.5625,
+    15.125,
+    30.25,
+    60.5,
+    121.0
+   ],
+   "n_bins": 11,
+   "tree_bins": 24,
+   "code_only_bins_merged": 13,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    2014.4280165149398
+   ],
+   "states": 12,
+   "tree_public_n": 39073.6,
+   "lower": 0.0,
+   "upper": 121.0,
+   "integer": true,
+   "epsilon": 0.03310617262957509,
+   "laplace_scale": 90.61754234072887,
+   "depth_bias": 62.811293982747685,
+   "theta": 1260.4387096774194
+  },
+  "capital-gain": {
+   "edges": [
+    0.0,
+    48.82861328125,
+    97.6572265625,
+    195.314453125,
+    390.62890625,
+    781.2578125,
+    1562.515625,
+    3125.03125,
+    6250.0625,
+    12500.125,
+    18750.1875,
+    25000.25,
+    31250.3125,
+    34375.34375,
+    37500.375,
+    39062.890625,
+    40625.40625,
+    43750.4375,
+    46875.46875,
+    50000.5,
+    100001.0
+   ],
+   "n_bins": 20,
+   "tree_bins": 20,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    2100.401275810453
+   ],
+   "states": 21,
+   "tree_public_n": 39073.6,
+   "lower": 0.0,
+   "upper": 100001.0,
+   "integer": true,
+   "epsilon": 0.03310617262957509,
+   "laplace_scale": 90.61754234072887,
+   "depth_bias": 62.811293982747685,
+   "theta": 1260.4387096774194
+  },
+  "capital-loss": {
+   "edges": [
+    0.0,
+    1.2208251953125,
+    2.441650390625,
+    4.88330078125,
+    9.7666015625,
+    19.533203125,
+    39.06640625,
+    78.1328125,
+    156.265625,
+    312.53125,
+    625.0625,
+    781.328125,
+    937.59375,
+    1250.125,
+    2500.25,
+    5000.5,
+    10001.0
+   ],
+   "n_bins": 16,
+   "tree_bins": 17,
+   "code_only_bins_merged": 1,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    2016.4959021279412
+   ],
+   "states": 17,
+   "tree_public_n": 39073.6,
+   "lower": 0.0,
+   "upper": 10001.0,
+   "integer": true,
+   "epsilon": 0.03310617262957509,
+   "laplace_scale": 90.61754234072887,
+   "depth_bias": 62.811293982747685,
+   "theta": 1260.4387096774194
+  },
+  "hours-per-week": {
+   "edges": [
+    0.0,
+    1.3203125,
+    2.640625,
+    5.28125,
+    6.6015625,
+    7.921875,
+    10.5625,
+    21.125,
+    42.25,
+    84.5,
+    105.625,
+    126.75,
+    169.0
+   ],
+   "n_bins": 12,
+   "tree_bins": 24,
+   "code_only_bins_merged": 12,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    2000.0355888071647
+   ],
+   "states": 13,
+   "tree_public_n": 39073.6,
+   "lower": 0.0,
+   "upper": 169.0,
+   "integer": true,
+   "epsilon": 0.03310617262957509,
+   "laplace_scale": 90.61754234072887,
+   "depth_bias": 62.811293982747685,
+   "theta": 1260.4387096774194
+  }
+ },
+ "eligible": [
+  "age",
+  "capital-gain",
+  "capital-loss",
+  "hours-per-week"
+ ],
+ "k": 4,
+ "rho_total": 0.024355970359538372,
+ "rho_atom_selection": 0.00024355970359538374,
+ "rho_privtree": 0.0021920373323584537,
+ "rho_privtree_target": 0.0021920373323584532,
+ "rho_tree_recomputed": 0.0024355970359538374,
+ "epsilon_per_column": 0.03310617262957509,
+ "public_n": 39073.6,
+ "max_states": 32,
+ "fanout": 2,
+ "atom_selection": {
+  "columns_with_candidates": 4,
+  "candidates": 4,
+  "sigma": 90.61754234072887,
+  "z": 3.4616367652045708,
+  "threshold": 313.68501613914896,
+  "l2_sensitivity_sq": 4,
+  "alpha": 0.01,
+  "rows": [
+   {
+    "column": "age",
+    "code": 0.0,
+    "noisy_count": 2014.4280165149398,
+    "kept": true
+   },
+   {
+    "column": "capital-gain",
+    "code": 0.0,
+    "noisy_count": 2100.401275810453,
+    "kept": true
+   },
+   {
+    "column": "capital-loss",
+    "code": 0.0,
+    "noisy_count": 2016.4959021279412,
+    "kept": true
+   },
+   {
+    "column": "hours-per-week",
+    "code": 0.0,
+    "noisy_count": 2000.0355888071647,
+    "kept": true
+   }
+  ],
+  "rho": 0.00024355970359538374,
+  "exact_counts_saved": false,
+  "noise": "one Gaussian draw per candidate from the private RNG (secret, not stored)"
+ },
+ "atoms": {
+  "age": [
+   0.0
+  ],
+  "capital-gain": [
+   0.0
+  ],
+  "capital-loss": [
+   0.0
+  ],
+  "hours-per-week": [
+   0.0
+  ]
+ },
+ "composition": "Gaussian special-value counts (rho_sel-zCDP) then per column pure eps_c-DP PrivTree on all rows (eps_c^2/2-zCDP); rho_tree_recomputed = rho_sel + sum over k columns (= 10% of rho)",
+ "theta_rule": "public_n / (32 - #kept) on all rows of the column; code-only integer bins merged afterwards (post-processing)",
+ "code": "exp170_atoms.release (via exp168_entry.release)",
+ "experiment": "EXP-170",
+ "dataset": "adult",
+ "rep": 0,
+ "public_fixture": true,
+ "journal": [
+  {
+   "operation": "special_value_counts",
+   "candidates": 4,
+   "l2_sensitivity_sq": 4,
+   "sigma": 90.61754234072887,
+   "rho": 0.00024355970359538374,
+   "reserved_kst": "2026-11-19T20:36:23+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "age",
+   "epsilon": 0.03310617262957509,
+   "rho": 0.0005480093330896134,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:36:23+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "capital-gain",
+   "epsilon": 0.03310617262957509,
+   "rho": 0.0005480093330896134,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:36:24+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "capital-loss",
+   "epsilon": 0.03310617262957509,
+   "rho": 0.0005480093330896134,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:36:24+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "hours-per-week",
+   "epsilon": 0.03310617262957509,
+   "rho": 0.0005480093330896134,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:36:24+09:00"
+  }
+ ],
+ "train_sha256": null,
+ "protocol_sha256": "87cc712f5fc52728a19a8df2b0e3a0c3774800eb9893c20031ea89c4b056ae90",
+ "private_rng": "Gaussian counts: SecretRNG (OS entropy); PrivTree: OpenDP Laplace (OS entropy); not stored",
+ "finished_kst": "2026-11-19T20:36:24+09:00",
+ "seconds": 1.6239766608923674,
+ "status": "passed",
+ "code_entry": "exp170_entry (exp168_entry unchanged + exp170_atoms.release)"
+}

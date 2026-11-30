@@ -1,0 +1,93 @@
+{
+  "dataset": "bank_marketing",
+  "candidates": [
+    {
+      "columns": [
+        "day",
+        "month"
+      ],
+      "relation_type": "T",
+      "reason": "Both columns represent the temporal components (day and month) of the last contact date.",
+      "support_kind": "direct",
+      "rank": 1,
+      "evidence": [
+        {
+          "chunk_id": "bank_names:000",
+          "quote": "Input variables:\n   # bank client data:\n   1 - age (numeric)\n   2 - job : type of job (categorical: \"admin.\",\"unknown\",\"unemployed\",\"management\",\"housemaid\",\"entrepreneur\",\"student\",\n                                       \"blue-collar\",\"self-employed\",\"retired\",\"technician\",\"services\") \n   3 - marital : marital status (categorical: \"married\",\"divorced\",\"single\"; note: \"divorced\" means divorced or widowed)\n   4 - education (categorical: \"unknown\",\"secondary\",\"primary\",\"tertiary\")\n   5 - default: has credit in default? (binary: \"yes\",\"no\")\n   6 - balance: average yearly balance, in euros (numeric) \n   7 - housing: has housing loan? (binary: \"yes\",\"no\")\n   8 - loan: has personal loan? (binary: \"yes\",\"no\")\n   # related with the last contact of the current campaign:\n   9 - contact: contact communication type (categorical: \"unknown\",\"telephone\",\"cellular\") \n  10 - day: last contact day of the month (numeric)\n  11 - month: last contact month of year (categorical: \"jan\", \"feb\", \"mar\", ..., \"nov\", \"dec\")\n  12 - duration: last contact duration, in seconds (numeric)\n   # other attributes:\n  13 - campaign: number of contacts performed during this campaign and for this client (numeric, includes last contact)\n  14 - pdays: number of days that passed by after the client was last contacted from a previous campaign (numeric, -1 means client was not previously contacted)\n  15 - previous: number of contacts performed before this campaign and for this client (numeric)\n  16 - poutcome: outcome of the previous marketing campaign (categorical: \"unknown\",\"other\",\"failure\",\"success\")"
+        }
+      ],
+      "semantic_review": "pending"
+    },
+    {
+      "columns": [
+        "campaign",
+        "previous"
+      ],
+      "relation_type": "M",
+      "reason": "Both columns quantify the number of contacts performed for the client, distinguished by the campaign period (current vs. prior).",
+      "support_kind": "direct",
+      "rank": 2,
+      "evidence": [
+        {
+          "chunk_id": "bank_names:000",
+          "quote": "Input variables:\n   # bank client data:\n   1 - age (numeric)\n   2 - job : type of job (categorical: \"admin.\",\"unknown\",\"unemployed\",\"management\",\"housemaid\",\"entrepreneur\",\"student\",\n                                       \"blue-collar\",\"self-employed\",\"retired\",\"technician\",\"services\") \n   3 - marital : marital status (categorical: \"married\",\"divorced\",\"single\"; note: \"divorced\" means divorced or widowed)\n   4 - education (categorical: \"unknown\",\"secondary\",\"primary\",\"tertiary\")\n   5 - default: has credit in default? (binary: \"yes\",\"no\")\n   6 - balance: average yearly balance, in euros (numeric) \n   7 - housing: has housing loan? (binary: \"yes\",\"no\")\n   8 - loan: has personal loan? (binary: \"yes\",\"no\")\n   # related with the last contact of the current campaign:\n   9 - contact: contact communication type (categorical: \"unknown\",\"telephone\",\"cellular\") \n  10 - day: last contact day of the month (numeric)\n  11 - month: last contact month of year (categorical: \"jan\", \"feb\", \"mar\", ..., \"nov\", \"dec\")\n  12 - duration: last contact duration, in seconds (numeric)\n   # other attributes:\n  13 - campaign: number of contacts performed during this campaign and for this client (numeric, includes last contact)\n  14 - pdays: number of days that passed by after the client was last contacted from a previous campaign (numeric, -1 means client was not previously contacted)\n  15 - previous: number of contacts performed before this campaign and for this client (numeric)\n  16 - poutcome: outcome of the previous marketing campaign (categorical: \"unknown\",\"other\",\"failure\",\"success\")"
+        }
+      ],
+      "semantic_review": "pending"
+    },
+    {
+      "columns": [
+        "pdays",
+        "previous"
+      ],
+      "relation_type": "T",
+      "reason": "Both columns relate to the history of previous campaigns, with 'pdays' measuring the time elapsed since the last contact and 'previous' counting the contacts in that period.",
+      "support_kind": "inference",
+      "rank": 3,
+      "evidence": [
+        {
+          "chunk_id": "bank_names:000",
+          "quote": "Input variables:\n   # bank client data:\n   1 - age (numeric)\n   2 - job : type of job (categorical: \"admin.\",\"unknown\",\"unemployed\",\"management\",\"housemaid\",\"entrepreneur\",\"student\",\n                                       \"blue-collar\",\"self-employed\",\"retired\",\"technician\",\"services\") \n   3 - marital : marital status (categorical: \"married\",\"divorced\",\"single\"; note: \"divorced\" means divorced or widowed)\n   4 - education (categorical: \"unknown\",\"secondary\",\"primary\",\"tertiary\")\n   5 - default: has credit in default? (binary: \"yes\",\"no\")\n   6 - balance: average yearly balance, in euros (numeric) \n   7 - housing: has housing loan? (binary: \"yes\",\"no\")\n   8 - loan: has personal loan? (binary: \"yes\",\"no\")\n   # related with the last contact of the current campaign:\n   9 - contact: contact communication type (categorical: \"unknown\",\"telephone\",\"cellular\") \n  10 - day: last contact day of the month (numeric)\n  11 - month: last contact month of year (categorical: \"jan\", \"feb\", \"mar\", ..., \"nov\", \"dec\")\n  12 - duration: last contact duration, in seconds (numeric)\n   # other attributes:\n  13 - campaign: number of contacts performed during this campaign and for this client (numeric, includes last contact)\n  14 - pdays: number of days that passed by after the client was last contacted from a previous campaign (numeric, -1 means client was not previously contacted)\n  15 - previous: number of contacts performed before this campaign and for this client (numeric)\n  16 - poutcome: outcome of the previous marketing campaign (categorical: \"unknown\",\"other\",\"failure\",\"success\")"
+        }
+      ],
+      "semantic_review": "pending"
+    },
+    {
+      "columns": [
+        "housing",
+        "loan"
+      ],
+      "relation_type": "M",
+      "reason": "Both columns represent binary indicators of specific types of loans held by the client (housing vs. personal).",
+      "support_kind": "inference",
+      "rank": 4,
+      "evidence": [
+        {
+          "chunk_id": "bank_names:000",
+          "quote": "Input variables:\n   # bank client data:\n   1 - age (numeric)\n   2 - job : type of job (categorical: \"admin.\",\"unknown\",\"unemployed\",\"management\",\"housemaid\",\"entrepreneur\",\"student\",\n                                       \"blue-collar\",\"self-employed\",\"retired\",\"technician\",\"services\") \n   3 - marital : marital status (categorical: \"married\",\"divorced\",\"single\"; note: \"divorced\" means divorced or widowed)\n   4 - education (categorical: \"unknown\",\"secondary\",\"primary\",\"tertiary\")\n   5 - default: has credit in default? (binary: \"yes\",\"no\")\n   6 - balance: average yearly balance, in euros (numeric) \n   7 - housing: has housing loan? (binary: \"yes\",\"no\")\n   8 - loan: has personal loan? (binary: \"yes\",\"no\")\n   # related with the last contact of the current campaign:\n   9 - contact: contact communication type (categorical: \"unknown\",\"telephone\",\"cellular\") \n  10 - day: last contact day of the month (numeric)\n  11 - month: last contact month of year (categorical: \"jan\", \"feb\", \"mar\", ..., \"nov\", \"dec\")\n  12 - duration: last contact duration, in seconds (numeric)\n   # other attributes:\n  13 - campaign: number of contacts performed during this campaign and for this client (numeric, includes last contact)\n  14 - pdays: number of days that passed by after the client was last contacted from a previous campaign (numeric, -1 means client was not previously contacted)\n  15 - previous: number of contacts performed before this campaign and for this client (numeric)\n  16 - poutcome: outcome of the previous marketing campaign (categorical: \"unknown\",\"other\",\"failure\",\"success\")"
+        }
+      ],
+      "semantic_review": "pending"
+    },
+    {
+      "columns": [
+        "previous",
+        "poutcome"
+      ],
+      "relation_type": "D",
+      "reason": "The outcome of the previous campaign is logically dependent on the existence of previous contacts.",
+      "support_kind": "inference",
+      "rank": 5,
+      "evidence": [
+        {
+          "chunk_id": "bank_names:000",
+          "quote": "Input variables:\n   # bank client data:\n   1 - age (numeric)\n   2 - job : type of job (categorical: \"admin.\",\"unknown\",\"unemployed\",\"management\",\"housemaid\",\"entrepreneur\",\"student\",\n                                       \"blue-collar\",\"self-employed\",\"retired\",\"technician\",\"services\") \n   3 - marital : marital status (categorical: \"married\",\"divorced\",\"single\"; note: \"divorced\" means divorced or widowed)\n   4 - education (categorical: \"unknown\",\"secondary\",\"primary\",\"tertiary\")\n   5 - default: has credit in default? (binary: \"yes\",\"no\")\n   6 - balance: average yearly balance, in euros (numeric) \n   7 - housing: has housing loan? (binary: \"yes\",\"no\")\n   8 - loan: has personal loan? (binary: \"yes\",\"no\")\n   # related with the last contact of the current campaign:\n   9 - contact: contact communication type (categorical: \"unknown\",\"telephone\",\"cellular\") \n  10 - day: last contact day of the month (numeric)\n  11 - month: last contact month of year (categorical: \"jan\", \"feb\", \"mar\", ..., \"nov\", \"dec\")\n  12 - duration: last contact duration, in seconds (numeric)\n   # other attributes:\n  13 - campaign: number of contacts performed during this campaign and for this client (numeric, includes last contact)\n  14 - pdays: number of days that passed by after the client was last contacted from a previous campaign (numeric, -1 means client was not previously contacted)\n  15 - previous: number of contacts performed before this campaign and for this client (numeric)\n  16 - poutcome: outcome of the previous marketing campaign (categorical: \"unknown\",\"other\",\"failure\",\"success\")"
+        }
+      ],
+      "semantic_review": "pending"
+    }
+  ],
+  "structure_passed": true,
+  "semantic_review_passed": false,
+  "approved_for_private_use": false
+}

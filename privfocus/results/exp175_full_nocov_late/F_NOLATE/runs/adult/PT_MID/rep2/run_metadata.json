@@ -1,0 +1,78 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "adult",
+ "arm": "PT_MID",
+ "rep": 2,
+ "seed": 2,
+ "label": "EXP175 F_NOLATE: FULL, no Coverage/Defer/LATE (bin-midpoint decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-22T04:57:18+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "45e0b37d2032844247bf7b3460c811ac4e0db1cd63ada21aae579405a37cc5ab",
+ "release_sha256": "b2ccced1aa8bd1ca0dc4fce2c43a25020627c7127ffe789a4c466355fdf1fe5e",
+ "train_sha256": "2af45763d6fea7db763ff11f9bdd02148122fa0e85aafa14d4e1f361e7ef89e1",
+ "native_output_n": 40000,
+ "backend": "cpu",
+ "cores": [
+  60,
+  61,
+  62,
+  63
+ ],
+ "pid": 2573550,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700002,
+ "sampling_seed": 1700002,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [],
+ "reserve_fraction_of_rho": 0.0,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "capital-gain": [
+   0.0
+  ],
+  "capital-loss": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 40000,
+ "synthetic_sha256": "a844397f18cf0f758ca1b29719e012e3d6238853f8f696e33c429ed705751cb3",
+ "bins": {
+  "age": 32,
+  "capital-gain": 21,
+  "capital-loss": 20,
+  "hours-per-week": 32
+ },
+ "states": {
+  "age": 32,
+  "capital-gain": 22,
+  "capital-loss": 21,
+  "hours-per-week": 32
+ },
+ "aim_rounds": 33,
+ "late_pairs": [],
+ "mixed_resolution_check_passed": true,
+ "same_dp_run_as": "/home/youngseok3/Dxcel/results/exp175_full_nocov_late/F_NOLATE/runs/adult/PT_UNIF/rep2",
+ "post_processing_only": true,
+ "finished_kst": "2026-11-22T05:14:11+09:00",
+ "elapsed_seconds": 1013.0807244321331,
+ "condition": "F_NOLATE",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/adult/rep2",
+ "late_enabled": false,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

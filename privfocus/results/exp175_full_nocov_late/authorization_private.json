@@ -1,0 +1,8 @@
+{
+ "approved": true,
+ "approved_kst": "2026-11-21T21:26:23+09:00",
+ "user_message": "둘 다 진행해봐 (2026-11-21, F_RAG + F_NOLATE 두 조건 제안에 대한 답)",
+ "scope": "70 private AIM runs (2 conditions x 7 datasets x 5, EXP-170 releases reused) + 140 evaluations",
+ "protocol_sha256": "f12ef955fa7267b3cd47d95c424c0a9cc4e4270f556224deeb657292db4ffca4",
+ "freeze_sha256": "880cbac905c7f6bf734beacccc880e7ba9c9f34521159ecef22558ef5f3dba89"
+}

@@ -1,0 +1,78 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "acs_mobility_ca",
+ "arm": "PT_UNIF",
+ "rep": 0,
+ "seed": 0,
+ "label": "EXP175 F_NOLATE: FULL, no Coverage/Defer/LATE (uniform decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-21T21:47:45+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "45e0b37d2032844247bf7b3460c811ac4e0db1cd63ada21aae579405a37cc5ab",
+ "release_sha256": "949a2d5bb72562038a3ae23cecb30e1240492794a7a15b0938bcdc2699d94e62",
+ "train_sha256": "33054666c5847e7447e50226f1418cc0948b87e855aed67a91325d917ebf2d33",
+ "native_output_n": 64000,
+ "backend": "cpu",
+ "cores": [
+  60,
+  61,
+  62,
+  63
+ ],
+ "pid": 2513428,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700000,
+ "sampling_seed": 1700000,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [],
+ "reserve_fraction_of_rho": 0.0,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "WKHP": [
+   0.0
+  ],
+  "JWMNP": [
+   0.0
+  ],
+  "PINCP": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 64000,
+ "synthetic_sha256": "99cf01abeccad4b7f75ff497fb3af9460ec5fd6f06bfaf5d92244d6d573a5571",
+ "bins": {
+  "WKHP": 30,
+  "JWMNP": 31,
+  "PINCP": 31
+ },
+ "states": {
+  "WKHP": 31,
+  "JWMNP": 32,
+  "PINCP": 32
+ },
+ "aim_rounds": 67,
+ "late_pairs": [],
+ "mixed_resolution_check_passed": true,
+ "finished_kst": "2026-11-21T23:48:12+09:00",
+ "elapsed_seconds": 7226.668606599094,
+ "peak_rss_mib": 3558.7265625,
+ "condition": "F_NOLATE",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/acs_mobility_ca/rep0",
+ "late_enabled": false,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

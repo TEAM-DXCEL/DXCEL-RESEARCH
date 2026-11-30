@@ -1,0 +1,107 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "california_housing",
+ "arm": "PT_MID",
+ "rep": 2,
+ "seed": 2,
+ "label": "EXP175 F_RAG: FULL, no Coverage/Defer, LATE = RAG47 (bin-midpoint decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-22T06:58:11+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "8cd68900f7e32cd7d452697c87a2d57651a5733164433d7321508c90ba776f45",
+ "release_sha256": "87cae692103cebd9d75c57ea294c8ef9c0e7740e6622cf4e1192c5162e45ceb0",
+ "train_sha256": "5078500cf36f74d9c5ab7b693590a8d32cd9f9d049833d89c4379db58f5c8af3",
+ "native_output_n": 16000,
+ "backend": "cpu",
+ "cores": [
+  52,
+  53,
+  54,
+  55
+ ],
+ "pid": 2589726,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700002,
+ "sampling_seed": 1700002,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [
+  [
+   "AveRooms",
+   "AveBedrms"
+  ],
+  [
+   "AveRooms",
+   "AveOccup"
+  ],
+  [
+   "AveBedrms",
+   "AveOccup"
+  ],
+  [
+   "Latitude",
+   "Longitude"
+  ],
+  [
+   "MedInc",
+   "HouseAge"
+  ]
+ ],
+ "reserve_fraction_of_rho": 0.05,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {},
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 16000,
+ "synthetic_sha256": "4f48860d4857cd1ae0df0dabb6e9bff9ed8b61612595786d82e4b3227fea46c0",
+ "bins": {
+  "MedInc": 32,
+  "HouseAge": 32,
+  "AveRooms": 32,
+  "AveBedrms": 32,
+  "Population": 32,
+  "AveOccup": 32,
+  "Latitude": 32,
+  "Longitude": 32,
+  "MedHouseVal": 32
+ },
+ "states": {
+  "MedInc": 32,
+  "HouseAge": 32,
+  "AveRooms": 32,
+  "AveBedrms": 32,
+  "Population": 32,
+  "AveOccup": 32,
+  "Latitude": 32,
+  "Longitude": 32,
+  "MedHouseVal": 32
+ },
+ "aim_rounds": 27,
+ "late_pairs": [
+  [
+   "AveBedrms",
+   "AveOccup"
+  ]
+ ],
+ "mixed_resolution_check_passed": true,
+ "same_dp_run_as": "/home/youngseok3/Dxcel/results/exp175_full_nocov_late/F_RAG/runs/california_housing/PT_UNIF/rep2",
+ "post_processing_only": true,
+ "finished_kst": "2026-11-22T07:17:41+09:00",
+ "elapsed_seconds": 1169.7457920471206,
+ "condition": "F_RAG",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/california_housing/rep2",
+ "late_enabled": true,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

@@ -1,0 +1,486 @@
+{
+  "method": "BM25 + official BGE-M3 ONNX dense CLS L2 + RRF(k=60)",
+  "queries": [
+    {
+      "column": "Administrative",
+      "query": "Administrative  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.452262282371521
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.3793109059333801
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.32311153411865234
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "Administrative_Duration",
+      "query": "Administrative_Duration  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.5032291412353516
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.3744610548019409
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.3141040802001953
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "Informational",
+      "query": "Informational  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.47912687063217163
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.41350257396698
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.37932175397872925
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "Informational_Duration",
+      "query": "Informational_Duration  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.518336296081543
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.403769314289093
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.35726398229599
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "ProductRelated",
+      "query": "ProductRelated  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.4629976749420166
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.4125528037548065
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.348100483417511
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "ProductRelated_Duration",
+      "query": "ProductRelated_Duration  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.48779523372650146
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.4046870172023773
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.34187328815460205
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "BounceRates",
+      "query": "BounceRates  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.51151043176651
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.3665192127227783
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.28802505135536194
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "ExitRates",
+      "query": "ExitRates  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.4803002178668976
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.3700968027114868
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.3377276659011841
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "PageValues",
+      "query": "PageValues  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.4837080240249634
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.3918769061565399
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.3298643231391907
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "SpecialDay",
+      "query": "SpecialDay  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.4393423795700073
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.3919374346733093
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.25017404556274414
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "Month",
+      "query": "Month  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.4182833433151245
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.39164629578590393
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.30155879259109497
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "OperatingSystems",
+      "query": "OperatingSystems  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.4390430450439453
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.3861261308193207
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.3410951495170593
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "Browser",
+      "query": "Browser  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.46886497735977173
+        },
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.4129254221916199
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.32806748151779175
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:000",
+        "uci468_variables:002"
+      ]
+    },
+    {
+      "column": "Region",
+      "query": "Region  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:002",
+        "uci468_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.44240203499794006
+        },
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.3663330078125
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.2816338539123535
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:002",
+        "uci468_variables:000"
+      ]
+    },
+    {
+      "column": "TrafficType",
+      "query": "TrafficType  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:002",
+        "uci468_variables:001",
+        "uci468_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.504119336605072
+        },
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.4093518853187561
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.34176385402679443
+        }
+      ],
+      "rrf": [
+        "uci468_variables:002",
+        "uci468_variables:001",
+        "uci468_variables:000"
+      ]
+    },
+    {
+      "column": "VisitorType",
+      "query": "VisitorType  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:002",
+        "uci468_variables:001",
+        "uci468_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.5159478783607483
+        },
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.499319851398468
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.3356580138206482
+        }
+      ],
+      "rrf": [
+        "uci468_variables:002",
+        "uci468_variables:001",
+        "uci468_variables:000"
+      ]
+    },
+    {
+      "column": "Weekend",
+      "query": "Weekend  definition unit derived temporal relationship",
+      "bm25": [
+        "uci468_variables:001",
+        "uci468_variables:002",
+        "uci468_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci468_variables:002",
+          "cosine": 0.4752404987812042
+        },
+        {
+          "chunk_id": "uci468_variables:001",
+          "cosine": 0.4184681177139282
+        },
+        {
+          "chunk_id": "uci468_variables:000",
+          "cosine": 0.2897399365901947
+        }
+      ],
+      "rrf": [
+        "uci468_variables:001",
+        "uci468_variables:002",
+        "uci468_variables:000"
+      ]
+    }
+  ],
+  "selected_chunk_ids": [
+    "uci468_variables:001",
+    "uci468_variables:000",
+    "uci468_variables:002"
+  ]
+}

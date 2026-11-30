@@ -1,0 +1,139 @@
+[
+ {
+  "clique": [
+   "native-country"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 43,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "capital-loss"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 17,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "relationship"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 8,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "hours-per-week"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 13,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "race"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 7,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "workclass"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 10,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "income"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "occupation"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 16,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "capital-gain"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 21,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "sex"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 4,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "marital-status"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 9,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "age"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 12,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "education"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 18,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "capital-gain",
+   "hours-per-week"
+  ],
+  "stddev": 19.49779068666047,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "age",
+   "capital-gain"
+  ],
+  "stddev": 15.661002350420798,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ }
+]

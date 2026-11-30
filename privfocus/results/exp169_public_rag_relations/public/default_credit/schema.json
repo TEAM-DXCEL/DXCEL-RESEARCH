@@ -1,0 +1,308 @@
+{
+  "dataset": "default_credit",
+  "target": "default payment next month",
+  "columns": [
+    {
+      "name": "LIMIT_BAL",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        2000000
+      ],
+      "official_alias": "X1"
+    },
+    {
+      "name": "SEX",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "official_alias": "X2"
+    },
+    {
+      "name": "EDUCATION",
+      "type": "cat",
+      "categories": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "official_alias": "X3"
+    },
+    {
+      "name": "MARRIAGE",
+      "type": "cat",
+      "categories": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "official_alias": "X4"
+    },
+    {
+      "name": "AGE",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        120
+      ],
+      "official_alias": "X5"
+    },
+    {
+      "name": "PAY_0",
+      "type": "cat",
+      "categories": [
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "official_alias": "X6"
+    },
+    {
+      "name": "PAY_2",
+      "type": "cat",
+      "categories": [
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "official_alias": "X7"
+    },
+    {
+      "name": "PAY_3",
+      "type": "cat",
+      "categories": [
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "official_alias": "X8"
+    },
+    {
+      "name": "PAY_4",
+      "type": "cat",
+      "categories": [
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "official_alias": "X9"
+    },
+    {
+      "name": "PAY_5",
+      "type": "cat",
+      "categories": [
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "official_alias": "X10"
+    },
+    {
+      "name": "PAY_6",
+      "type": "cat",
+      "categories": [
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "__MISSING__",
+        "__UNKNOWN__"
+      ],
+      "official_alias": "X11"
+    },
+    {
+      "name": "BILL_AMT1",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        -2000000,
+        2000000
+      ],
+      "official_alias": "X12"
+    },
+    {
+      "name": "BILL_AMT2",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        -2000000,
+        2000000
+      ],
+      "official_alias": "X13"
+    },
+    {
+      "name": "BILL_AMT3",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        -2000000,
+        2000000
+      ],
+      "official_alias": "X14"
+    },
+    {
+      "name": "BILL_AMT4",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        -2000000,
+        2000000
+      ],
+      "official_alias": "X15"
+    },
+    {
+      "name": "BILL_AMT5",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        -2000000,
+        2000000
+      ],
+      "official_alias": "X16"
+    },
+    {
+      "name": "BILL_AMT6",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        -2000000,
+        2000000
+      ],
+      "official_alias": "X17"
+    },
+    {
+      "name": "PAY_AMT1",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        2000000
+      ],
+      "official_alias": "X18"
+    },
+    {
+      "name": "PAY_AMT2",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        2000000
+      ],
+      "official_alias": "X19"
+    },
+    {
+      "name": "PAY_AMT3",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        2000000
+      ],
+      "official_alias": "X20"
+    },
+    {
+      "name": "PAY_AMT4",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        2000000
+      ],
+      "official_alias": "X21"
+    },
+    {
+      "name": "PAY_AMT5",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        2000000
+      ],
+      "official_alias": "X22"
+    },
+    {
+      "name": "PAY_AMT6",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        2000000
+      ],
+      "official_alias": "X23"
+    },
+    {
+      "name": "default payment next month",
+      "type": "cat",
+      "categories": [
+        "0",
+        "1"
+      ],
+      "official_alias": "Y"
+    }
+  ],
+  "policy": "Fixed clipping bounds are researcher policy, not population extrema. No target pairs in added LATE."
+}

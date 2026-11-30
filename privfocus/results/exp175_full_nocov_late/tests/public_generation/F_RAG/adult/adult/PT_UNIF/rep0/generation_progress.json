@@ -1,0 +1,11 @@
+{
+ "round": 2,
+ "rho_used": 0.020824354657405307,
+ "rho_budget": 0.021920373323584534,
+ "clique": [
+  "age",
+  "capital-gain"
+ ],
+ "stage": "aim",
+ "updated_kst": "2026-11-21T21:02:07+09:00"
+}

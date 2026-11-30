@@ -1,0 +1,22 @@
+[
+ {
+  "clique": [
+   "housing",
+   "loan"
+  ],
+  "level": null,
+  "cells": 4,
+  "sigma": 30.205847446909623,
+  "rho": 0.0005480093330896135
+ },
+ {
+  "clique": [
+   "previous",
+   "poutcome"
+  ],
+  "level": null,
+  "cells": 104,
+  "sigma": 30.205847446909623,
+  "rho": 0.0005480093330896135
+ }
+]

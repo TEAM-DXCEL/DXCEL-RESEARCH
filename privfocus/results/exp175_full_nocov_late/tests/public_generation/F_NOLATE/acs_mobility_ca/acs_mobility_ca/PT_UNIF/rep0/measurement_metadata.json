@@ -1,0 +1,231 @@
+[
+ {
+  "clique": [
+   "DEAR"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "RELP"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 18,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "ANC"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 4,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "GCL"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 3,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "ESR"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 6,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "DIS"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "same_address_1year"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "RAC1P"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 9,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "NATIVITY"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "MAR"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 5,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "JWMNP"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 9,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "CIT"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 5,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "MIL"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 4,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "DEYE"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "SEX"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "SCHL"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 24,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PINCP"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 7,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "WKHP"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 9,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "DREM"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "COW"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 10,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "AGEP"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 16,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "WKHP",
+   "PINCP"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 56,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "WKHP",
+   "JWMNP"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "JWMNP",
+   "PINCP"
+  ],
+  "stddev": 24.143692562377367,
+  "cells": 56,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "AGEP",
+   "PINCP"
+  ],
+  "stddev": 23.020107624473862,
+  "cells": 112,
+  "level": null,
+  "aggregated": false
+ }
+]

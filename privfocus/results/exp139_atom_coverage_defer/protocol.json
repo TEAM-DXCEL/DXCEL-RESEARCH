@@ -1,0 +1,1354 @@
+{
+  "bindings": {
+    "adult": {
+      "source_experiment": "EXP104 paper_aligned",
+      "baseline_input": "/home/youngseok3/Dxcel/data/processed/exp022_dp_benchmark/adult",
+      "synthetic_n": 40000,
+      "common_n": 2000,
+      "reference_repeats": 3,
+      "baseline_generation_seconds": [
+        886.5548501279991,
+        777.9224043290014,
+        927.705496369992
+      ],
+      "input_sha256": {
+        "data/processed/exp022_dp_benchmark/adult/schema.json": "a73d6e74ab68a13b14c9ca81f739e55ce96ee7dc6e2cbbec1932cca60862885e",
+        "data/processed/exp022_dp_benchmark/adult/train.csv": "2af45763d6fea7db763ff11f9bdd02148122fa0e85aafa14d4e1f361e7ef89e1",
+        "data/processed/exp022_dp_benchmark/adult/train_discrete.csv": "cc5e219e6eb57bb525b5995d3606360027c8a5d174924d3f4b542d7b703bd66f",
+        "data/processed/exp022_dp_benchmark/adult/domain.json": "2dd3208e66bce91977bc11b2060f6499043f2e5838f3c12f990641dbebcaf4ec",
+        "data/processed/exp022_dp_benchmark/adult/inverse.json": "35ecac2a4e02a6805977b81da1c171ee48bec8816ff9420ad65799ded99c3f38",
+        "data/processed/exp022_dp_benchmark/adult/workload.json": "2967b32cb6d6f41e0df22f2aad77984973cf568b6a61754b8153e260197898cd"
+      }
+    },
+    "default_credit": {
+      "source_experiment": "EXP104 paper_aligned",
+      "baseline_input": "/home/youngseok3/Dxcel/data/processed/exp022_dp_benchmark/default_credit",
+      "synthetic_n": 24000,
+      "common_n": 2400,
+      "reference_repeats": 3,
+      "baseline_generation_seconds": [
+        1834.786147951003,
+        1936.5278709400009,
+        2156.4973706620076
+      ],
+      "input_sha256": {
+        "data/processed/exp022_dp_benchmark/default_credit/schema.json": "5ba9e8dd7c6ff3b74e59b9d561e2885c763c893a8b482ecd0b4e467d71336f07",
+        "data/processed/exp022_dp_benchmark/default_credit/train.csv": "390c1d6a7d0a2d45b9d0a172b487509cef2265e71d009cb52be369da386c30a6",
+        "data/processed/exp022_dp_benchmark/default_credit/train_discrete.csv": "d295083e6e781f7faa4fab9ce7e00bf9bf0a5ebb277431cc070e7743d8573bc8",
+        "data/processed/exp022_dp_benchmark/default_credit/domain.json": "6d5e51c4d53ce133702b563a2730771ae1303b324315b9daa5fa9231633dce6a",
+        "data/processed/exp022_dp_benchmark/default_credit/inverse.json": "fac7aafd71fd572ac14240f75b2399070e8d4ef2d4c828196537178af9859a95",
+        "data/processed/exp022_dp_benchmark/default_credit/workload.json": "db1fc47cfc149773e6fa9a876b74fe8cecca95c373a93179216495b2c11c7d4f"
+      }
+    },
+    "bank_marketing": {
+      "source_experiment": "EXP114 aim",
+      "baseline_input": "/home/youngseok3/Dxcel/data/processed/exp114_five_dataset_benchmark/bank_marketing",
+      "synthetic_n": 36000,
+      "common_n": 2000,
+      "reference_repeats": 3,
+      "baseline_generation_seconds": [
+        1465.784128385014,
+        1780.9604045819724,
+        1556.2910779230297
+      ],
+      "input_sha256": {
+        "data/processed/exp114_five_dataset_benchmark/bank_marketing/schema.json": "1d2c575c0e46c80d807216a4fe8d398899f2c2ceae78c2e7301e9d2d6e2063a2",
+        "data/processed/exp114_five_dataset_benchmark/bank_marketing/train.csv": "1970ed76c6e6fc2a73cdb57bfdb36c9468e7774209cf274a326ff10e02dbc8b0",
+        "data/processed/exp114_five_dataset_benchmark/bank_marketing/train_discrete.csv": "532df0b306ce6ab6338595a2e9f70aba1a4e31d4987d296c90a28723d1aac00c",
+        "data/processed/exp114_five_dataset_benchmark/bank_marketing/domain.json": "18336364c49ad686657a2db24f94d3393d6c1acc61a1bf1567d6f0ac375955d0",
+        "data/processed/exp114_five_dataset_benchmark/bank_marketing/inverse.json": "07fd3488ad67144015f4e7b42da3839d565794f248dacbfa7ed42325c718eb37",
+        "data/processed/exp114_five_dataset_benchmark/bank_marketing/workload.json": "19b1d42947e9df32eb67055faded10702b9df83aa616228c3ead8b5f487bdc3f"
+      }
+    },
+    "shoppers": {
+      "source_experiment": "EXP114 aim",
+      "baseline_input": "/home/youngseok3/Dxcel/data/processed/exp114_five_dataset_benchmark/shoppers",
+      "synthetic_n": 10000,
+      "common_n": 2000,
+      "reference_repeats": 3,
+      "baseline_generation_seconds": [
+        626.1844396129018,
+        605.6126394009916,
+        604.3754466780229
+      ],
+      "input_sha256": {
+        "data/processed/exp114_five_dataset_benchmark/shoppers/schema.json": "8d609ff974781ea482b02027b4c075d1db77c0fd2f193ab93f51030db50f58b1",
+        "data/processed/exp114_five_dataset_benchmark/shoppers/train.csv": "71c5939a9967466d84730e5eb308be26ce62e8f9430455dd4a71793fa6706b90",
+        "data/processed/exp114_five_dataset_benchmark/shoppers/train_discrete.csv": "191e7b70b69989ea51aceb1ed46043a1ead00cda747ed83c6c12ee99f961c605",
+        "data/processed/exp114_five_dataset_benchmark/shoppers/domain.json": "c71ffbcd4485895375c790ca9e234567f67f1b8a4e68c9d0f8c1fcf0f2549ac0",
+        "data/processed/exp114_five_dataset_benchmark/shoppers/inverse.json": "2a6bb9253de7e1f51c85dbd9ccd9388291598c55e26481233bdd47dd58d7db04",
+        "data/processed/exp114_five_dataset_benchmark/shoppers/workload.json": "d8be0ae74eba2641ac0d7b49fd051faf36ea3a88b036ed869b01a241f8335e5e"
+      }
+    },
+    "magic": {
+      "source_experiment": "EXP114 aim",
+      "baseline_input": "/home/youngseok3/Dxcel/data/processed/exp114_five_dataset_benchmark/magic",
+      "synthetic_n": 15000,
+      "common_n": 2000,
+      "reference_repeats": 3,
+      "baseline_generation_seconds": [
+        164.3888031230308,
+        161.04146133095492,
+        152.59001777588855
+      ],
+      "input_sha256": {
+        "data/processed/exp114_five_dataset_benchmark/magic/schema.json": "dbff63356493d318d630e9f9d36f8150adcf944e543bbd39ea3f967e0ce43848",
+        "data/processed/exp114_five_dataset_benchmark/magic/train.csv": "bd7d709b5ef369855b671877ec62c0446b226a57848e2f0beebe48105c5f90e0",
+        "data/processed/exp114_five_dataset_benchmark/magic/train_discrete.csv": "38296a7ed6451b45afe2f0dd32ca70f8cbffb12c7eb8c76cbe79f0140469c705",
+        "data/processed/exp114_five_dataset_benchmark/magic/domain.json": "9d199e59e049ad79863bef5e7f3bf56948961b358dc1419efd0d20637b716570",
+        "data/processed/exp114_five_dataset_benchmark/magic/inverse.json": "41db0deccc71792257aea54ccf1d9a2faea9d972373f56c6cd597ae7c9e155e1",
+        "data/processed/exp114_five_dataset_benchmark/magic/workload.json": "544c9fcd48f5ab58fbe8996866d81377cbcce2562685eeb6280c434c349297e0"
+      }
+    },
+    "acs_mobility_ca": {
+      "source_experiment": "EXP114 aim",
+      "baseline_input": "/home/youngseok3/Dxcel/data/processed/exp114_five_dataset_benchmark/acs_mobility_ca",
+      "synthetic_n": 64000,
+      "common_n": 2000,
+      "reference_repeats": 3,
+      "baseline_generation_seconds": [
+        5732.361143701011,
+        4844.095554650994,
+        4995.406019798014
+      ],
+      "input_sha256": {
+        "data/processed/exp114_five_dataset_benchmark/acs_mobility_ca/schema.json": "09491959c5bb8a63e6ac5e4df602037010bfdad0243a501b1ae78b71f3e4524f",
+        "data/processed/exp114_five_dataset_benchmark/acs_mobility_ca/train.csv": "33054666c5847e7447e50226f1418cc0948b87e855aed67a91325d917ebf2d33",
+        "data/processed/exp114_five_dataset_benchmark/acs_mobility_ca/train_discrete.csv": "766cb3e0cccbb8392edfea1718107770cf89fea323ae62b9013ccf624bfe6f93",
+        "data/processed/exp114_five_dataset_benchmark/acs_mobility_ca/domain.json": "143b20274605735f454ebd7dcdaf7f40c715c4452181d50559b68d2a679c4117",
+        "data/processed/exp114_five_dataset_benchmark/acs_mobility_ca/inverse.json": "58fe8728d7c85f52032c75739b478e164c0170deb7cbfed1b15e19660cfd9593",
+        "data/processed/exp114_five_dataset_benchmark/acs_mobility_ca/workload.json": "d558ee83ab59a0e2dfd9e5c3297230bc6c33a65fc076d0ea0f3dfe621ddc32de"
+      }
+    },
+    "california_housing": {
+      "source_experiment": "EXP114 aim",
+      "baseline_input": "/home/youngseok3/Dxcel/data/processed/exp114_five_dataset_benchmark/california_housing",
+      "synthetic_n": 16000,
+      "common_n": 2000,
+      "reference_repeats": 3,
+      "baseline_generation_seconds": [
+        71.46771161397919,
+        62.379489953047596,
+        55.55250701401383
+      ],
+      "input_sha256": {
+        "data/processed/exp114_five_dataset_benchmark/california_housing/schema.json": "db605551f238f47b7d15b36349faa5cb6f4b56e7f96a21df8e12e96d45e7e79b",
+        "data/processed/exp114_five_dataset_benchmark/california_housing/train.csv": "5078500cf36f74d9c5ab7b693590a8d32cd9f9d049833d89c4379db58f5c8af3",
+        "data/processed/exp114_five_dataset_benchmark/california_housing/train_discrete.csv": "a44c3c92346f0460d0617cd98d288788206d3a6e9ee4bd270205a8bfa3c03875",
+        "data/processed/exp114_five_dataset_benchmark/california_housing/domain.json": "aa94b7a256c66db94a0bd643d4704993d82e3a77830e362cea037811a6f23018",
+        "data/processed/exp114_five_dataset_benchmark/california_housing/inverse.json": "25035cf82fc2c14bb3ee9cf2d6758433e0ed8119e2ab42101a8bfad52d3b8b23",
+        "data/processed/exp114_five_dataset_benchmark/california_housing/workload.json": "cbb91ae89aa668901518e86518de0960d8a32f1a1e3018905a88db07b45d17d6"
+      }
+    }
+  },
+  "synthetic_n": {
+    "adult": 40000,
+    "default_credit": 24000,
+    "bank_marketing": 36000,
+    "shoppers": 10000,
+    "magic": 15000,
+    "acs_mobility_ca": 64000,
+    "california_housing": 16000
+  },
+  "aim": {
+    "max_model_size": 80,
+    "max_iters": 1000,
+    "rounds": null
+  },
+  "epsilon": 1.0,
+  "delta": 1e-06,
+  "adjacency": "row_add_remove",
+  "repetitions": 5,
+  "common_n": {
+    "adult": 2000,
+    "default_credit": 2400,
+    "bank_marketing": 2000,
+    "shoppers": 2000,
+    "magic": 2000,
+    "acs_mobility_ca": 2000,
+    "california_housing": 2000
+  },
+  "evaluation": {
+    "experiment": "EXP-114",
+    "created_kst": "2026-10-27T14:58:17+09:00",
+    "datasets": [
+      "bank_marketing",
+      "shoppers",
+      "magic",
+      "acs_mobility_ca",
+      "california_housing"
+    ],
+    "models": [
+      "tabpe",
+      "aim",
+      "privpgd",
+      "c0",
+      "tabdiff"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "synthetic_n": {
+      "bank_marketing": 36000,
+      "shoppers": 10000,
+      "magic": 15000,
+      "acs_mobility_ca": 64000,
+      "california_housing": 16000
+    },
+    "epsilon": 1.0,
+    "delta": 1e-06,
+    "common_n": 2000,
+    "common_n_draws": 5,
+    "split_seed": 42,
+    "source_profile": "paper_aligned",
+    "aim": {
+      "max_model_size": 80,
+      "max_iters": 1000,
+      "max_cells": 10000,
+      "degree": 2,
+      "rounds": null
+    },
+    "privpgd": {
+      "iters": 1000,
+      "n_particles": 100000,
+      "lr": 0.1,
+      "scheduler_step": 50,
+      "scheduler_gamma": 0.75,
+      "num_projections": 10,
+      "scale_reg": 0.0,
+      "p_mask": 80,
+      "batch_size": 5,
+      "iters_proj": 1750,
+      "num_projections_proj": 200,
+      "scheduler_step_proj": 100,
+      "scheduler_gamma_proj": 0.8
+    },
+    "tabpe": {
+      "iterations": 15,
+      "sampling_iterations": 5,
+      "variation_degree": 3,
+      "mutation_rate_init": 0.5,
+      "mutation_rate_final": 0.02,
+      "gamma": 0.2,
+      "cat_weight": 0.3333333333333333,
+      "count_epsilon_fraction": 0.02,
+      "count_delta_fraction": 0.1,
+      "count_smoothing": 1.0,
+      "count_algorithm": "analytic Gaussian, full public class vector, add/remove L2 sensitivity 1",
+      "class_allocation": "clip noisy counts at 0; add public smoothing 1; reserve one row/class; largest-remainder allocation",
+      "nearest_neighbor_backend": "official torch L2 with private-query batching only; exact candidate search"
+    },
+    "tabdiff": {
+      "data": {
+        "dequant_dist": "none",
+        "int_dequant_factor": 0
+      },
+      "unimodmlp_params": {
+        "num_layers": 2,
+        "d_token": 4,
+        "n_head": 1,
+        "factor": 32,
+        "bias": true,
+        "dim_t": 1024,
+        "use_mlp": true
+      },
+      "diffusion_params": {
+        "num_timesteps": 50,
+        "scheduler": "power_mean",
+        "cat_scheduler": "log_linear",
+        "noise_dist": "uniform_t",
+        "sampler_params": {
+          "stochastic_sampler": true,
+          "second_order_correction": true
+        },
+        "edm_params": {
+          "precond": true,
+          "sigma_data": 1.0,
+          "net_conditioning": "sigma"
+        },
+        "noise_dist_params": {
+          "P_mean": -1.2,
+          "P_std": 1.2
+        },
+        "noise_schedule_params": {
+          "sigma_min": 0.002,
+          "sigma_max": 80,
+          "rho": 7,
+          "eps_max": 0.001,
+          "eps_min": 1e-05,
+          "rho_init": 7.0,
+          "rho_offset": 5.0,
+          "k_init": -6.0,
+          "k_offset": 1.0
+        }
+      },
+      "train": {
+        "main": {
+          "steps": 8000,
+          "lr": 0.001,
+          "weight_decay": 0,
+          "ema_decay": 0.997,
+          "batch_size": 4096,
+          "check_val_every": 8001,
+          "lr_scheduler": "reduce_lr_on_plateau",
+          "factor": 0.9,
+          "reduce_lr_patience": 50,
+          "closs_weight_schedule": "anneal",
+          "c_lambda": 1.0,
+          "d_lambda": 1.0
+        }
+      },
+      "sample": {
+        "batch_size": 10000
+      }
+    },
+    "tabpe_iterations": {
+      "bank_marketing": 15,
+      "shoppers": 15,
+      "magic": 15,
+      "acs_mobility_ca": 15,
+      "california_housing": 15
+    },
+    "c0_forced_pairs": {
+      "bank_marketing": [],
+      "shoppers": [],
+      "magic": [],
+      "acs_mobility_ca": [],
+      "california_housing": []
+    },
+    "execution": {
+      "gpu": 2,
+      "max_gpu_workers": 24,
+      "max_cpu_generators": 2,
+      "max_evaluators": 2,
+      "min_gpu_free_mib": 4096,
+      "min_ram_free_gib": 24,
+      "torch_memory_fraction": 0.22,
+      "gpu_worker_reservation_mib": 11000,
+      "poll_seconds": 15,
+      "dispatch_seconds": 15,
+      "no_automatic_private_retry": true,
+      "do_not_terminate_existing": true,
+      "gpu_worker_reservation_rule": "max(2048 MiB, 1.5 * full-shape public peak allocation + 1400 MiB); account pending peak reservations and cgroup RAM"
+    },
+    "extensions": [
+      "public codebook domains without artificial reserved categories",
+      "Tab-PE real-valued predictors; regression joint synthesis with one public population and all epsilon/delta in evolution (no class-count query)",
+      "C0 signed-log/atoms continuous extension, public 32 states; no new forced pairs",
+      "classification v3.4 rules; continuous-target regression extension and numerical-only MIA support"
+    ],
+    "report_destination": "/home/youngseok3/Dxcel/김영석/결과표",
+    "scope": "75 generation jobs; TabDiff non-DP; new runs only",
+    "evaluation_seeds": {
+      "members": 990001,
+      "folds": 990002,
+      "bootstrap": 990003,
+      "common_n": 990004,
+      "real_baseline": 990005,
+      "wd_repeats": [
+        990100,
+        990101,
+        990102,
+        990103,
+        990104,
+        990105,
+        990106,
+        990107,
+        990108,
+        990109,
+        990110,
+        990111,
+        990112,
+        990113,
+        990114
+      ],
+      "rf_cv": [
+        990200,
+        990201,
+        990202,
+        990203,
+        990204,
+        990205,
+        990206,
+        990207,
+        990208,
+        990209
+      ],
+      "pilot_leak": 990300,
+      "pilot_label_shuffle": 990400,
+      "c2st": [
+        990500,
+        990501,
+        990502,
+        990503,
+        990504
+      ],
+      "paired_ci": 990006
+    },
+    "rf_leaf_candidates": [
+      1,
+      2,
+      5,
+      10,
+      20
+    ],
+    "xgboost": {
+      "n_estimators": 300,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "tree_method": "hist",
+      "n_jobs": 4
+    },
+    "evaluation_extensions": {
+      "common_n": 2000,
+      "common_n_draws": 5,
+      "regression_rf": "GroupKFold3, RMSE CV, same leaf candidates, ties larger leaf; continuous target excluded from predictors",
+      "regression_xgb": "same 300-tree depth4/lr.05 config, squared error objective",
+      "numeric_only_mia": "identical A1-A3 equations; empty categorical embedding supported",
+      "official_wsd_regression": "unchanged official function, target a numerical feature and no categorical label columns",
+      "rank_wd": "same v3 n2000 x15 seeds; all 1-way and public random20 views per higher order, seed990700",
+      "unsupported_columns": "categorical-only C2ST is N/A if no categorical inputs",
+      "uncertainty": "generator mean/sample SD n3; no bootstrap CI/significance claim",
+      "raw_internal_diagnostics": "preparation/Train summaries and evaluation are not DP artifact releases"
+    }
+  },
+  "decision": {
+    "magic_pr_drop_vs_exp131_max": 0.005,
+    "housing_rmse_increase_vs_exp133_max": 0.02,
+    "other_pr_drop_vs_exp133_max": 0.005,
+    "wsd3_spearman_relative_increase_vs_exp133_max": 0.05,
+    "mia_auc_distance_increase_vs_exp133_max": 0.005,
+    "mia_modes": [
+      "full",
+      "common"
+    ],
+    "all_repetitions_included": true
+  },
+  "experiment": "EXP139",
+  "created_kst": "2026-11-09T15:26:03+09:00",
+  "arms": [
+    "AIM_ATOM_QBIN_COVERAGE_DEFER"
+  ],
+  "planned_outputs": 35,
+  "shared_prefixes": 35,
+  "preprocessing": {
+    "atom_rho_fraction": 0.05,
+    "quantile_rho_fraction": 0.05,
+    "aim_rho_fraction": 0.9,
+    "max_states": 32,
+    "atom_cap": 2,
+    "split_depth": 5,
+    "representative_depth": 1,
+    "reuse_atom_selection": true
+  },
+  "degree": 2,
+  "max_cells": 10000,
+  "execution": {
+    "device": "cpu",
+    "generation_workers": 2,
+    "evaluation_workers": 1,
+    "generation_threads": 2,
+    "evaluation_threads": 1,
+    "gpu_workers": 0
+  },
+  "table_append_explicitly_requested_by_user": false,
+  "automatic_table_write": false,
+  "user_request": "Run proposed general AIM internal missing-relationship correction",
+  "references": [
+    {
+      "arm": "AIM_QBIN",
+      "root": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins"
+    },
+    {
+      "arm": "AIM_ATOM_QBIN",
+      "root": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins"
+    },
+    {
+      "arm": "AIM_QBIN_COVERAGE_DEFER",
+      "root": "/home/youngseok3/Dxcel/results/exp135_coverage_anneal_separation"
+    }
+  ],
+  "analysis_limits": "Existing seven datasets are development data; no unseen generalization/SOTA/privacy superiority claim from this alone",
+  "parent_result": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins",
+  "parent_protocol_sha256": "85c7592a30165ac01618be00ea6b80db2e8533d8196e27a87f91932410be75c2",
+  "parent_freeze_sha256": "67928f8c6e377863b2ed413c6a11cee45a44b3954dc67cf81070ec9c38cea3aa",
+  "baseline_arm": "AIM_QBIN",
+  "shared_prefixes_reused": 35,
+  "coverage": {
+    "strength": 0.5
+  },
+  "comparisons": {
+    "primary": "EXP133 vs EXP131 AIM_QBIN, matched shared DP preprocessing by dataset/rep; independent AIM DP noise",
+    "secondary": "Table AIM and EXP128 descriptive only",
+    "report_all_reps": true,
+    "drop_bad_reps": false
+  },
+  "public_smoke": {
+    "max_iters": 2,
+    "rounds": "number_of_columns",
+    "production_output_n": true
+  },
+  "parent_releases": {
+    "adult/rep0": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/adult/rep0/preprocessing.json",
+      "preprocessing_sha256": "ebd2de087fba67e0dad16cf1656befbf6f0bf1fbefd4078c5d4194494e43025c",
+      "metadata_sha256": "33790e199bb63a26196f41b1d3db76be0a83b95f590b81051cefa7b05cca5808",
+      "accounting_sha256": "01fdc4dee767afc1bee58812253d245dd344313eb78d3682fb3d448c4a0172d0",
+      "rho": 0.0024355970359538357,
+      "train_sha256": "2af45763d6fea7db763ff11f9bdd02148122fa0e85aafa14d4e1f361e7ef89e1"
+    },
+    "adult/rep1": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/adult/rep1/preprocessing.json",
+      "preprocessing_sha256": "91b5010844d604116bc98b8990750edc9b6c83432b45d5b23da781c077f30749",
+      "metadata_sha256": "1ceddd3359eb35c147604851168e2e128ef264a45a17679a5bd8ca2b787d1fba",
+      "accounting_sha256": "01fdc4dee767afc1bee58812253d245dd344313eb78d3682fb3d448c4a0172d0",
+      "rho": 0.0024355970359538357,
+      "train_sha256": "2af45763d6fea7db763ff11f9bdd02148122fa0e85aafa14d4e1f361e7ef89e1"
+    },
+    "adult/rep2": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/adult/rep2/preprocessing.json",
+      "preprocessing_sha256": "0ac67aa237580964d0522f0bb4f70d82e086076855203285fc3acb6517f547f0",
+      "metadata_sha256": "aab73c5e7b7e74f6c93b420420f8064a6793b528ecf5320c0262a4b6df916a32",
+      "accounting_sha256": "01fdc4dee767afc1bee58812253d245dd344313eb78d3682fb3d448c4a0172d0",
+      "rho": 0.0024355970359538357,
+      "train_sha256": "2af45763d6fea7db763ff11f9bdd02148122fa0e85aafa14d4e1f361e7ef89e1"
+    },
+    "adult/rep3": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/adult/rep3/preprocessing.json",
+      "preprocessing_sha256": "b2ea2c008f58df768532ce55d4801de8f8cec8ab3bd1b5b45224e31045204624",
+      "metadata_sha256": "bc27c30dbbd5b5fe9a0d6264fcd2ca70b2a8a0df36fb243a12e83b77b28c2ac4",
+      "accounting_sha256": "01fdc4dee767afc1bee58812253d245dd344313eb78d3682fb3d448c4a0172d0",
+      "rho": 0.0024355970359538357,
+      "train_sha256": "2af45763d6fea7db763ff11f9bdd02148122fa0e85aafa14d4e1f361e7ef89e1"
+    },
+    "adult/rep4": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/adult/rep4/preprocessing.json",
+      "preprocessing_sha256": "ec9916a127a097b00133d2f24f2e12fcef0bc29b8648ccbc147e79d2089d1e7c",
+      "metadata_sha256": "d54ad89bba8ee29c001ad8995b6ac2bb065dd3158db8f99b8c72ab6edc983eb0",
+      "accounting_sha256": "01fdc4dee767afc1bee58812253d245dd344313eb78d3682fb3d448c4a0172d0",
+      "rho": 0.0024355970359538357,
+      "train_sha256": "2af45763d6fea7db763ff11f9bdd02148122fa0e85aafa14d4e1f361e7ef89e1"
+    },
+    "default_credit/rep0": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/default_credit/rep0/preprocessing.json",
+      "preprocessing_sha256": "5f49620e66479029d7fdc1a222b2e143c09fa2763c13f5fd4c7e1e9c7779ff2e",
+      "metadata_sha256": "ce0cf2d26bfc9e84a8d7ed2f2060dfc8b64902e409c899fa1ecbdafbc7670fb2",
+      "accounting_sha256": "0c74292d24725329dc6bc8c48978dcf3ee7591f1820c3b9207abe36924551eef",
+      "rho": 0.0024355970359538387,
+      "train_sha256": "390c1d6a7d0a2d45b9d0a172b487509cef2265e71d009cb52be369da386c30a6"
+    },
+    "default_credit/rep1": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/default_credit/rep1/preprocessing.json",
+      "preprocessing_sha256": "88a9b5fc4128b7bf846925cd7e4f1f481fc830ed6148e2020feeb193787dd92d",
+      "metadata_sha256": "a985e679642129ce7e140423883793b909efcf9ba9f5a580fa0851f131a79ac9",
+      "accounting_sha256": "0c74292d24725329dc6bc8c48978dcf3ee7591f1820c3b9207abe36924551eef",
+      "rho": 0.0024355970359538387,
+      "train_sha256": "390c1d6a7d0a2d45b9d0a172b487509cef2265e71d009cb52be369da386c30a6"
+    },
+    "default_credit/rep2": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/default_credit/rep2/preprocessing.json",
+      "preprocessing_sha256": "0376be23d09a4f858a67370f262b455e54fdd393f6287b7f1faf1f0d33b11699",
+      "metadata_sha256": "b046f099b9bd787c10f5ec65c6eab69e269b53a9d9f161351ecf647a3aeab72c",
+      "accounting_sha256": "0c74292d24725329dc6bc8c48978dcf3ee7591f1820c3b9207abe36924551eef",
+      "rho": 0.0024355970359538387,
+      "train_sha256": "390c1d6a7d0a2d45b9d0a172b487509cef2265e71d009cb52be369da386c30a6"
+    },
+    "default_credit/rep3": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/default_credit/rep3/preprocessing.json",
+      "preprocessing_sha256": "223797c55061053801b32bd3993a98c83d363cf5dbd5fffa2aa1b06afb045dfe",
+      "metadata_sha256": "eeedfd6f56ae4329cc967f8b442dcbfd3eb94bb9fab7c7100902dfd6047f176c",
+      "accounting_sha256": "0c74292d24725329dc6bc8c48978dcf3ee7591f1820c3b9207abe36924551eef",
+      "rho": 0.0024355970359538387,
+      "train_sha256": "390c1d6a7d0a2d45b9d0a172b487509cef2265e71d009cb52be369da386c30a6"
+    },
+    "default_credit/rep4": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/default_credit/rep4/preprocessing.json",
+      "preprocessing_sha256": "a52e0c7b312bc89369420e792cc1b3e93c78f3d4fe26681c1eb1e7edbb188c68",
+      "metadata_sha256": "b9eac39a817edc0fff1abe5eb8fa961c19df6e71bc37c804faeed74f8f0b7c54",
+      "accounting_sha256": "0c74292d24725329dc6bc8c48978dcf3ee7591f1820c3b9207abe36924551eef",
+      "rho": 0.0024355970359538387,
+      "train_sha256": "390c1d6a7d0a2d45b9d0a172b487509cef2265e71d009cb52be369da386c30a6"
+    },
+    "bank_marketing/rep0": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/bank_marketing/rep0/preprocessing.json",
+      "preprocessing_sha256": "7ca74ac763b531739119ff9a00d450e3133692ef80718e3b4a8d38701019595b",
+      "metadata_sha256": "a0147d3411335e0a14dee3ebdf10642476b2e82b7d2a64209fc141bde252927c",
+      "accounting_sha256": "799b89498884e900484a46653e120451517b850f0eac61c2db356f2905b8c7a1",
+      "rho": 0.0024355970359538352,
+      "train_sha256": "1970ed76c6e6fc2a73cdb57bfdb36c9468e7774209cf274a326ff10e02dbc8b0"
+    },
+    "bank_marketing/rep1": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/bank_marketing/rep1/preprocessing.json",
+      "preprocessing_sha256": "ee1dce7defc99fe2b6a23d451977ccfad9dd15dab5e4d8375149e49be695d1c0",
+      "metadata_sha256": "5216ff8b0cf1d0cf2d72fd0b7cff5119dda2562524cb9b4185b4b56e830b9121",
+      "accounting_sha256": "799b89498884e900484a46653e120451517b850f0eac61c2db356f2905b8c7a1",
+      "rho": 0.0024355970359538352,
+      "train_sha256": "1970ed76c6e6fc2a73cdb57bfdb36c9468e7774209cf274a326ff10e02dbc8b0"
+    },
+    "bank_marketing/rep2": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/bank_marketing/rep2/preprocessing.json",
+      "preprocessing_sha256": "7d0793e539a8fda648290d0b80ca1e0c1b2fddcf9f48bc1130d732d8825a73f2",
+      "metadata_sha256": "f38efc7cc308876e8f7a54c04fc77ccbfb9f370911a907ed18322909e3514123",
+      "accounting_sha256": "799b89498884e900484a46653e120451517b850f0eac61c2db356f2905b8c7a1",
+      "rho": 0.0024355970359538352,
+      "train_sha256": "1970ed76c6e6fc2a73cdb57bfdb36c9468e7774209cf274a326ff10e02dbc8b0"
+    },
+    "bank_marketing/rep3": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/bank_marketing/rep3/preprocessing.json",
+      "preprocessing_sha256": "fb80cebd6f9768cc6bb3cc5258f040a82bcc5992ceaadf0439bd6996eba79e39",
+      "metadata_sha256": "c4b3d5572003e425256c86b003c43ba14b4a6ae78f08639b272fb82743b63db6",
+      "accounting_sha256": "799b89498884e900484a46653e120451517b850f0eac61c2db356f2905b8c7a1",
+      "rho": 0.0024355970359538352,
+      "train_sha256": "1970ed76c6e6fc2a73cdb57bfdb36c9468e7774209cf274a326ff10e02dbc8b0"
+    },
+    "bank_marketing/rep4": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/bank_marketing/rep4/preprocessing.json",
+      "preprocessing_sha256": "5f1b56e46ca5ad283fc3aeea351a1ffb8d1163bf57105d1afaeb6bbfe00a5d9c",
+      "metadata_sha256": "80c0c25ded225b934e856511455fa7845d6c7df4ca3404a492f6d1b737fee360",
+      "accounting_sha256": "799b89498884e900484a46653e120451517b850f0eac61c2db356f2905b8c7a1",
+      "rho": 0.0024355970359538352,
+      "train_sha256": "1970ed76c6e6fc2a73cdb57bfdb36c9468e7774209cf274a326ff10e02dbc8b0"
+    },
+    "shoppers/rep0": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/shoppers/rep0/preprocessing.json",
+      "preprocessing_sha256": "42798ec6507a1e4a9947013c81f3de6ec6dcef12a53eda22b91948875384a198",
+      "metadata_sha256": "d76c83560e42308fa2e27ffd5f7e8a381989c5e01f04b76275baaa8be86dee92",
+      "accounting_sha256": "d7b023f040273081d7056bc5e2da812cc24ba057b002b11c1d8fd2189eb0378f",
+      "rho": 0.0024355970359538404,
+      "train_sha256": "71c5939a9967466d84730e5eb308be26ce62e8f9430455dd4a71793fa6706b90"
+    },
+    "shoppers/rep1": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/shoppers/rep1/preprocessing.json",
+      "preprocessing_sha256": "1f16e00e6f91e0781d89d450417866d7b98a99e7401b3ce9b40217f6a3a8be95",
+      "metadata_sha256": "1b6e934cb4936d0bb886f3b716aad5defcae919ea1cfb68ec6301a091e090a09",
+      "accounting_sha256": "d7b023f040273081d7056bc5e2da812cc24ba057b002b11c1d8fd2189eb0378f",
+      "rho": 0.0024355970359538404,
+      "train_sha256": "71c5939a9967466d84730e5eb308be26ce62e8f9430455dd4a71793fa6706b90"
+    },
+    "shoppers/rep2": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/shoppers/rep2/preprocessing.json",
+      "preprocessing_sha256": "0628297c2a3195a3b4a606c15d291e1abcf9a2ca181ba9adedec28c87a3ee826",
+      "metadata_sha256": "1d19710ce02bdf6a2d9a40134914d2344ad71c9761f7c287c9f0a2b3c3363bdd",
+      "accounting_sha256": "d7b023f040273081d7056bc5e2da812cc24ba057b002b11c1d8fd2189eb0378f",
+      "rho": 0.0024355970359538404,
+      "train_sha256": "71c5939a9967466d84730e5eb308be26ce62e8f9430455dd4a71793fa6706b90"
+    },
+    "shoppers/rep3": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/shoppers/rep3/preprocessing.json",
+      "preprocessing_sha256": "271fd52300e63880cbacb26a9c758ba302a0ff293946abd72ed430be4a66a5f2",
+      "metadata_sha256": "3ae5a363b005b6567b891cf5bd02725dc145465410e5ffe7d41026f91dece03e",
+      "accounting_sha256": "d7b023f040273081d7056bc5e2da812cc24ba057b002b11c1d8fd2189eb0378f",
+      "rho": 0.0024355970359538404,
+      "train_sha256": "71c5939a9967466d84730e5eb308be26ce62e8f9430455dd4a71793fa6706b90"
+    },
+    "shoppers/rep4": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/shoppers/rep4/preprocessing.json",
+      "preprocessing_sha256": "a97728e0fc8a8360f9e5b6c7b3039795e140bd6198baf547b5f745f2aa26e647",
+      "metadata_sha256": "eeb33ee80ff06edde0a8c157ff31efb60bd092ae953218617ac80c1b5a2ba94b",
+      "accounting_sha256": "d7b023f040273081d7056bc5e2da812cc24ba057b002b11c1d8fd2189eb0378f",
+      "rho": 0.0024355970359538404,
+      "train_sha256": "71c5939a9967466d84730e5eb308be26ce62e8f9430455dd4a71793fa6706b90"
+    },
+    "magic/rep0": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/magic/rep0/preprocessing.json",
+      "preprocessing_sha256": "9493a033e105b32202aee4d0f1071e00a13665ffafec30913c49d84c3795f17e",
+      "metadata_sha256": "a3b8dd26f89e58875bbdd7d7efca26f37bbbf7f29fe57f5529e8386fa87586e5",
+      "accounting_sha256": "d7b023f040273081d7056bc5e2da812cc24ba057b002b11c1d8fd2189eb0378f",
+      "rho": 0.0024355970359538404,
+      "train_sha256": "bd7d709b5ef369855b671877ec62c0446b226a57848e2f0beebe48105c5f90e0"
+    },
+    "magic/rep1": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/magic/rep1/preprocessing.json",
+      "preprocessing_sha256": "2eca177f176a4c7446dbd418028ce1dfbfbae71a6cbf18a82c346f7959203cd2",
+      "metadata_sha256": "7673548751701bfc24c4e33a22854676aecdefdaf90ca23387b562b6e8bd9bf1",
+      "accounting_sha256": "d7b023f040273081d7056bc5e2da812cc24ba057b002b11c1d8fd2189eb0378f",
+      "rho": 0.0024355970359538404,
+      "train_sha256": "bd7d709b5ef369855b671877ec62c0446b226a57848e2f0beebe48105c5f90e0"
+    },
+    "magic/rep2": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/magic/rep2/preprocessing.json",
+      "preprocessing_sha256": "176293703f913635f219c855b8851570640620be8f5811ed240e8e7feb5ec53f",
+      "metadata_sha256": "57d5854034bfe117b40b3a771c7ba60a09202753e5dd8846d7dab3fe8b5991dd",
+      "accounting_sha256": "d7b023f040273081d7056bc5e2da812cc24ba057b002b11c1d8fd2189eb0378f",
+      "rho": 0.0024355970359538404,
+      "train_sha256": "bd7d709b5ef369855b671877ec62c0446b226a57848e2f0beebe48105c5f90e0"
+    },
+    "magic/rep3": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/magic/rep3/preprocessing.json",
+      "preprocessing_sha256": "56b2d9606275dafb403df80f12c3866ee87f44add9fde5d246505afcbc3f925f",
+      "metadata_sha256": "2a27d3d3f8cb3223259151e33d86c7d88cf0f5d5e653aa456081a5bdf9bf5862",
+      "accounting_sha256": "d7b023f040273081d7056bc5e2da812cc24ba057b002b11c1d8fd2189eb0378f",
+      "rho": 0.0024355970359538404,
+      "train_sha256": "bd7d709b5ef369855b671877ec62c0446b226a57848e2f0beebe48105c5f90e0"
+    },
+    "magic/rep4": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/magic/rep4/preprocessing.json",
+      "preprocessing_sha256": "9f1aefe93a19bf3ba770c30e488ca6e165f523304c3ebde3fc721a7bea73e747",
+      "metadata_sha256": "cf96fb5e5d29257778b0499e71ce4e8841e1ebeb8b06551d411395d373049641",
+      "accounting_sha256": "d7b023f040273081d7056bc5e2da812cc24ba057b002b11c1d8fd2189eb0378f",
+      "rho": 0.0024355970359538404,
+      "train_sha256": "bd7d709b5ef369855b671877ec62c0446b226a57848e2f0beebe48105c5f90e0"
+    },
+    "acs_mobility_ca/rep0": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/acs_mobility_ca/rep0/preprocessing.json",
+      "preprocessing_sha256": "4bc1815f7f896055a7d5d318faebd24c74599d6edaa51c4c6677060345d1856f",
+      "metadata_sha256": "33a7f54a7e3f0f2cf9270f0875d38e9e450881003c329aea28674c47bd84ed94",
+      "accounting_sha256": "c49f3e005130931b46b2d9d20a70e6c285aeb98a9aa9c3b28a2190939f0b2d1e",
+      "rho": 0.0024355970359538383,
+      "train_sha256": "33054666c5847e7447e50226f1418cc0948b87e855aed67a91325d917ebf2d33"
+    },
+    "acs_mobility_ca/rep1": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/acs_mobility_ca/rep1/preprocessing.json",
+      "preprocessing_sha256": "f7bf12f4c7aaec1f09163d972185c89c70330054f5e98fba689ac849aed26002",
+      "metadata_sha256": "843fcffea133dea7045084ae382c092909a26cbd95bf24fc3ca9488250a11d56",
+      "accounting_sha256": "c49f3e005130931b46b2d9d20a70e6c285aeb98a9aa9c3b28a2190939f0b2d1e",
+      "rho": 0.0024355970359538383,
+      "train_sha256": "33054666c5847e7447e50226f1418cc0948b87e855aed67a91325d917ebf2d33"
+    },
+    "acs_mobility_ca/rep2": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/acs_mobility_ca/rep2/preprocessing.json",
+      "preprocessing_sha256": "a8ac6704f5ca73d95496d50a6c8dd24710835460cb6034606da5ef741c284661",
+      "metadata_sha256": "cb9a98f8b480d310780694589c3307040d2de939ebcadcee0f2b109530f360cd",
+      "accounting_sha256": "c49f3e005130931b46b2d9d20a70e6c285aeb98a9aa9c3b28a2190939f0b2d1e",
+      "rho": 0.0024355970359538383,
+      "train_sha256": "33054666c5847e7447e50226f1418cc0948b87e855aed67a91325d917ebf2d33"
+    },
+    "acs_mobility_ca/rep3": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/acs_mobility_ca/rep3/preprocessing.json",
+      "preprocessing_sha256": "d860a6db117c81c8cf6b4c4ebf8e3e41141557adb0cf88d1d8cfd187f71be5dd",
+      "metadata_sha256": "c11044c670986b4964b006de0e80d896a89dc73906be1ecd48d782ddd5ab1367",
+      "accounting_sha256": "c49f3e005130931b46b2d9d20a70e6c285aeb98a9aa9c3b28a2190939f0b2d1e",
+      "rho": 0.0024355970359538383,
+      "train_sha256": "33054666c5847e7447e50226f1418cc0948b87e855aed67a91325d917ebf2d33"
+    },
+    "acs_mobility_ca/rep4": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/acs_mobility_ca/rep4/preprocessing.json",
+      "preprocessing_sha256": "28e0c68ee780cd776d84d0b514e584c67c497a8200f98113b6c759a68038ca39",
+      "metadata_sha256": "77cdc448d83fc5b229dafd6d4ad79b46a96670e4d2c9c986cba90b2ac85a8a03",
+      "accounting_sha256": "c49f3e005130931b46b2d9d20a70e6c285aeb98a9aa9c3b28a2190939f0b2d1e",
+      "rho": 0.0024355970359538383,
+      "train_sha256": "33054666c5847e7447e50226f1418cc0948b87e855aed67a91325d917ebf2d33"
+    },
+    "california_housing/rep0": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/california_housing/rep0/preprocessing.json",
+      "preprocessing_sha256": "1eca02122bbcb4d28bbb215b7d922d2ea9d51f596caf670ca203a0100696a7b4",
+      "metadata_sha256": "124f333f38bcd3b74971a7962ea9574b6c0bf273a5047db74d3c62cf0d643e63",
+      "accounting_sha256": "a69b4a440af6b305bd25cf32e4fea9feb7085afe82499c55034766aee640b063",
+      "rho": 0.0024355970359538413,
+      "train_sha256": "5078500cf36f74d9c5ab7b693590a8d32cd9f9d049833d89c4379db58f5c8af3"
+    },
+    "california_housing/rep1": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/california_housing/rep1/preprocessing.json",
+      "preprocessing_sha256": "ea5eacf7fd000d81e09000b4af4169e38daa442449e31ad91d672071d5c48dd2",
+      "metadata_sha256": "74fd22675139b77b3fcab6bd701c9c8ffe2bd4bc2b74dea26bdb0630d6cadaea",
+      "accounting_sha256": "a69b4a440af6b305bd25cf32e4fea9feb7085afe82499c55034766aee640b063",
+      "rho": 0.0024355970359538413,
+      "train_sha256": "5078500cf36f74d9c5ab7b693590a8d32cd9f9d049833d89c4379db58f5c8af3"
+    },
+    "california_housing/rep2": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/california_housing/rep2/preprocessing.json",
+      "preprocessing_sha256": "14da9efa25e69369f2007efb44d1528e7ae3ebb825c4f5ec832fe13c1b57f0e3",
+      "metadata_sha256": "e2065b3118c8fcd2645058c0907570a90a1bd99667d8eba09e9fe547d67dd77f",
+      "accounting_sha256": "a69b4a440af6b305bd25cf32e4fea9feb7085afe82499c55034766aee640b063",
+      "rho": 0.0024355970359538413,
+      "train_sha256": "5078500cf36f74d9c5ab7b693590a8d32cd9f9d049833d89c4379db58f5c8af3"
+    },
+    "california_housing/rep3": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/california_housing/rep3/preprocessing.json",
+      "preprocessing_sha256": "fe3b364ab4c22f94ccdc3103b463385dc8e12e97c86d0da27fdc3851488304c6",
+      "metadata_sha256": "75ad3b0149c291e5ba3b411fcba711ff9aac285f5a9ec3ab5b70f33897ce285e",
+      "accounting_sha256": "a69b4a440af6b305bd25cf32e4fea9feb7085afe82499c55034766aee640b063",
+      "rho": 0.0024355970359538413,
+      "train_sha256": "5078500cf36f74d9c5ab7b693590a8d32cd9f9d049833d89c4379db58f5c8af3"
+    },
+    "california_housing/rep4": {
+      "path": "/home/youngseok3/Dxcel/results/exp131_132_dp_quantile_bins/prefixes/california_housing/rep4/preprocessing.json",
+      "preprocessing_sha256": "fa4c0c8fbcfc8ed260a9c106904a005c558b91876fcca5f0c9253ddd65cc263f",
+      "metadata_sha256": "215baa087e5f5e88dd08f74974776f15c0716420bd66d6a4d9187cb6a4fc9e56",
+      "accounting_sha256": "a69b4a440af6b305bd25cf32e4fea9feb7085afe82499c55034766aee640b063",
+      "rho": 0.0024355970359538413,
+      "train_sha256": "5078500cf36f74d9c5ab7b693590a8d32cd9f9d049833d89c4379db58f5c8af3"
+    }
+  },
+  "name": "coverage and annealing separation",
+  "exp133_protocol_sha256": "f5609b63d7fa4f9c62515bcf968caa312b255ff1ce3e067efc983d2341fca541",
+  "exp133_freeze_sha256": "334b3a74209741ab5096dc6872bb77de642f2cd0f9b4ee0c59aa102f953c894f",
+  "annealing": {
+    "defer_positive_bonus": true
+  },
+  "comparison": {
+    "bootstrap_seed": 139000,
+    "bootstrap_draws": 10000,
+    "all_five_required": true,
+    "exploratory_uncorrected": true,
+    "shared_atom_selection": true,
+    "shared_full_prefix": true,
+    "independent_branch_dp_noise": true
+  },
+  "runtime_estimate": {
+    "generation_workers": 2,
+    "evaluation_workers": 1,
+    "gpu_workers": 0,
+    "generation_hours_range": [
+      12,
+      24
+    ],
+    "evaluation_worker_hours_range": [
+      6,
+      8
+    ],
+    "total_hours_range": [
+      14,
+      28
+    ],
+    "generation_initial_multiplier": 1.8,
+    "exp133_seconds": {
+      "generation/adult": [
+        1020.8041052329354,
+        1123.167009840021,
+        1054.4946199478582,
+        1086.460622621933,
+        980.2247147432063
+      ],
+      "evaluation/adult": [
+        584.0345159501303,
+        577.2785233608447,
+        549.4835338830017,
+        520.9595653270371,
+        622.7426018759143
+      ],
+      "generation/default_credit": [
+        2047.1438983448315,
+        2067.9740985599346,
+        1873.8825461731758,
+        2800.728202857077,
+        1993.4001424568705
+      ],
+      "generation/shoppers": [
+        554.8249584708828,
+        1253.0570239028893,
+        390.63795674499124,
+        1207.7158428039402,
+        1142.7258409380447
+      ],
+      "generation/magic": [
+        192.3434659880586,
+        180.7648935241159,
+        210.20751859410666,
+        199.93457645201124,
+        191.46952994400635
+      ],
+      "evaluation/default_credit": [
+        809.6063340599649,
+        828.6986609280575,
+        823.7470241850242,
+        768.6249967808835,
+        767.5982944278512
+      ],
+      "evaluation/shoppers": [
+        501.27721305098385,
+        569.6402490870096,
+        560.8066707951948,
+        528.7923278599046,
+        504.3435922220815
+      ],
+      "generation/bank_marketing": [
+        2685.1671641438734,
+        2315.4574530359823,
+        2270.6600459669717,
+        2349.4124871948734,
+        2374.949822935974
+      ],
+      "generation/california_housing": [
+        89.45742771588266,
+        70.48980777105317,
+        75.86926014907658,
+        64.76444799499586,
+        66.12791578611359
+      ],
+      "evaluation/magic": [
+        522.7852934889961,
+        535.8944139739033,
+        543.694834784139,
+        536.294040167937,
+        492.13856139499694
+      ],
+      "evaluation/bank_marketing": [
+        453.86676472006366,
+        494.5031077740714,
+        458.7875531890895,
+        461.58056687400676,
+        438.0697042029351
+      ],
+      "evaluation/california_housing": [
+        522.375444757985,
+        535.6582169658504,
+        513.0744769650046,
+        561.4009197601117,
+        478.6210087300278
+      ],
+      "generation/acs_mobility_ca": [
+        6912.725691401167,
+        9004.443222692935,
+        6872.416316804942,
+        7286.154715999961,
+        7736.243938107975
+      ],
+      "evaluation/acs_mobility_ca": [
+        1051.1425767510664,
+        980.8210147798527,
+        952.6870369240642,
+        905.3329630470835,
+        941.3445307139773
+      ]
+    }
+  },
+  "user_authorization": "2026-11-07: 너말대로 작업 시작해줘",
+  "automatic_result_table_updates": false,
+  "scientific_success": "user_decides",
+  "performance_stopping": false,
+  "datasets": [
+    "adult",
+    "default_credit",
+    "bank_marketing",
+    "shoppers",
+    "magic",
+    "acs_mobility_ca",
+    "california_housing"
+  ],
+  "authorization": {
+    "user_message": "너말대로 실험 진행해줘",
+    "recorded_kst": "2026-11-09T15:26:03+09:00",
+    "scope": "45 new synthetic outputs; EXP139 then EXP140",
+    "human_authorized": true
+  },
+  "gate_before_private": "EXP136 complete.json passed",
+  "job_queue": [
+    {
+      "kind": "generation",
+      "dataset": "adult",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "adult",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "generation",
+      "dataset": "default_credit",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "default_credit",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "generation",
+      "dataset": "bank_marketing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "bank_marketing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "generation",
+      "dataset": "shoppers",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "shoppers",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "generation",
+      "dataset": "magic",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "magic",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "generation",
+      "dataset": "acs_mobility_ca",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "acs_mobility_ca",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "generation",
+      "dataset": "california_housing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "california_housing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 0
+    },
+    {
+      "kind": "generation",
+      "dataset": "default_credit",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "default_credit",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "generation",
+      "dataset": "bank_marketing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "bank_marketing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "generation",
+      "dataset": "shoppers",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "shoppers",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "generation",
+      "dataset": "magic",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "magic",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "generation",
+      "dataset": "acs_mobility_ca",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "acs_mobility_ca",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "generation",
+      "dataset": "california_housing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "california_housing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "generation",
+      "dataset": "adult",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "adult",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 1
+    },
+    {
+      "kind": "generation",
+      "dataset": "bank_marketing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "bank_marketing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "generation",
+      "dataset": "shoppers",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "shoppers",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "generation",
+      "dataset": "magic",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "magic",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "generation",
+      "dataset": "acs_mobility_ca",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "acs_mobility_ca",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "generation",
+      "dataset": "california_housing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "california_housing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "generation",
+      "dataset": "adult",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "adult",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "generation",
+      "dataset": "default_credit",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "default_credit",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 2
+    },
+    {
+      "kind": "generation",
+      "dataset": "shoppers",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "shoppers",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "generation",
+      "dataset": "magic",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "magic",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "generation",
+      "dataset": "acs_mobility_ca",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "acs_mobility_ca",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "generation",
+      "dataset": "california_housing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "california_housing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "generation",
+      "dataset": "adult",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "adult",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "generation",
+      "dataset": "default_credit",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "default_credit",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "generation",
+      "dataset": "bank_marketing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "bank_marketing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 3
+    },
+    {
+      "kind": "generation",
+      "dataset": "magic",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "magic",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "generation",
+      "dataset": "acs_mobility_ca",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "acs_mobility_ca",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "generation",
+      "dataset": "california_housing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "california_housing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "generation",
+      "dataset": "adult",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "adult",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "generation",
+      "dataset": "default_credit",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "default_credit",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "generation",
+      "dataset": "bank_marketing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "bank_marketing",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "generation",
+      "dataset": "shoppers",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    },
+    {
+      "kind": "evaluation",
+      "dataset": "shoppers",
+      "arm": "AIM_ATOM_QBIN_COVERAGE_DEFER",
+      "rep": 4
+    }
+  ],
+  "old135_protocol_sha256": "73388cf9494d128d6991e7ae81ecb2176b3e2e95018e2e38cd7f2c41c0bf0cac",
+  "old135_freeze_sha256": "afdf66d9d5fa739827bd8b74ba474e005420d776b39dfdb76bf9f4a51e05e084"
+}

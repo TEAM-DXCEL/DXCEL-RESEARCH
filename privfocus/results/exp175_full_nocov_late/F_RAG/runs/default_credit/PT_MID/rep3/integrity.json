@@ -1,0 +1,103 @@
+{
+ "passed": true,
+ "rows": 24000,
+ "columns": 24,
+ "special_cells": {
+  "BILL_AMT1": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 1621,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "BILL_AMT2": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 2033,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "BILL_AMT3": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 2309,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "BILL_AMT4": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 2487,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "BILL_AMT5": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 2779,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "BILL_AMT6": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 3149,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "PAY_AMT1": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 4086,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "PAY_AMT2": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 4252,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "PAY_AMT3": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 4879,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "PAY_AMT4": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 5130,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "PAY_AMT5": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 5241,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "PAY_AMT6": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 5740,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  }
+ }
+}

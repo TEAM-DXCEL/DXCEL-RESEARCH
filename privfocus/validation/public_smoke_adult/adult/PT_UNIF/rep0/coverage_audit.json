@@ -1,0 +1,33 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "capital-gain",
+   "capital-loss"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [],
+  "strength": 0.0,
+  "candidates": 102,
+  "cliques": 91,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "capital-gain",
+   "hours-per-week"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "capital-gain",
+   "capital-loss"
+  ],
+  "strength": 0.0,
+  "candidates": 102,
+  "cliques": 91,
+  "exact_scores_saved": false
+ }
+]

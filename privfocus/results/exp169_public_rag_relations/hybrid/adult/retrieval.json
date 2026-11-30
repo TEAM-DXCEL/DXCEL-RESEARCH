@@ -1,0 +1,419 @@
+{
+  "method": "BM25 + official BGE-M3 ONNX dense CLS L2 + RRF(k=60)",
+  "queries": [
+    {
+      "column": "age",
+      "query": "age  definition unit derived temporal relationship",
+      "bm25": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:000",
+        "uci2_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci2_variables:001",
+          "cosine": 0.44925904273986816
+        },
+        {
+          "chunk_id": "uci2_variables:002",
+          "cosine": 0.37340599298477173
+        },
+        {
+          "chunk_id": "adult_names:000",
+          "cosine": 0.36591771245002747
+        },
+        {
+          "chunk_id": "uci2_variables:000",
+          "cosine": 0.35801011323928833
+        }
+      ],
+      "rrf": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:002",
+        "uci2_variables:000"
+      ]
+    },
+    {
+      "column": "workclass",
+      "query": "workclass  definition unit derived temporal relationship",
+      "bm25": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:000",
+        "uci2_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci2_variables:001",
+          "cosine": 0.493541955947876
+        },
+        {
+          "chunk_id": "adult_names:000",
+          "cosine": 0.4275757074356079
+        },
+        {
+          "chunk_id": "uci2_variables:002",
+          "cosine": 0.37635308504104614
+        },
+        {
+          "chunk_id": "uci2_variables:000",
+          "cosine": 0.27205920219421387
+        }
+      ],
+      "rrf": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:000",
+        "uci2_variables:002"
+      ]
+    },
+    {
+      "column": "education",
+      "query": "education  definition unit derived temporal relationship",
+      "bm25": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:000",
+        "uci2_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci2_variables:001",
+          "cosine": 0.4655994772911072
+        },
+        {
+          "chunk_id": "adult_names:000",
+          "cosine": 0.3723486065864563
+        },
+        {
+          "chunk_id": "uci2_variables:002",
+          "cosine": 0.36557355523109436
+        },
+        {
+          "chunk_id": "uci2_variables:000",
+          "cosine": 0.31099775433540344
+        }
+      ],
+      "rrf": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:000",
+        "uci2_variables:002"
+      ]
+    },
+    {
+      "column": "marital-status",
+      "query": "marital-status  definition unit derived temporal relationship",
+      "bm25": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:000",
+        "uci2_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci2_variables:001",
+          "cosine": 0.464751660823822
+        },
+        {
+          "chunk_id": "adult_names:000",
+          "cosine": 0.3863994777202606
+        },
+        {
+          "chunk_id": "uci2_variables:002",
+          "cosine": 0.3790181279182434
+        },
+        {
+          "chunk_id": "uci2_variables:000",
+          "cosine": 0.32122254371643066
+        }
+      ],
+      "rrf": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:000",
+        "uci2_variables:002"
+      ]
+    },
+    {
+      "column": "occupation",
+      "query": "occupation  definition unit derived temporal relationship",
+      "bm25": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:000",
+        "uci2_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci2_variables:001",
+          "cosine": 0.48208683729171753
+        },
+        {
+          "chunk_id": "uci2_variables:002",
+          "cosine": 0.4168505072593689
+        },
+        {
+          "chunk_id": "adult_names:000",
+          "cosine": 0.40881991386413574
+        },
+        {
+          "chunk_id": "uci2_variables:000",
+          "cosine": 0.2967413067817688
+        }
+      ],
+      "rrf": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:002",
+        "uci2_variables:000"
+      ]
+    },
+    {
+      "column": "relationship",
+      "query": "relationship  definition unit derived temporal relationship",
+      "bm25": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:000",
+        "uci2_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci2_variables:001",
+          "cosine": 0.39336639642715454
+        },
+        {
+          "chunk_id": "uci2_variables:002",
+          "cosine": 0.35212069749832153
+        },
+        {
+          "chunk_id": "adult_names:000",
+          "cosine": 0.2986038327217102
+        },
+        {
+          "chunk_id": "uci2_variables:000",
+          "cosine": 0.29825687408447266
+        }
+      ],
+      "rrf": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:002",
+        "uci2_variables:000"
+      ]
+    },
+    {
+      "column": "race",
+      "query": "race  definition unit derived temporal relationship",
+      "bm25": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:000",
+        "uci2_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci2_variables:001",
+          "cosine": 0.45389705896377563
+        },
+        {
+          "chunk_id": "uci2_variables:002",
+          "cosine": 0.39152199029922485
+        },
+        {
+          "chunk_id": "adult_names:000",
+          "cosine": 0.37353959679603577
+        },
+        {
+          "chunk_id": "uci2_variables:000",
+          "cosine": 0.3141672909259796
+        }
+      ],
+      "rrf": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:002",
+        "uci2_variables:000"
+      ]
+    },
+    {
+      "column": "sex",
+      "query": "sex  definition unit derived temporal relationship",
+      "bm25": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:000",
+        "uci2_variables:002"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci2_variables:001",
+          "cosine": 0.4740450978279114
+        },
+        {
+          "chunk_id": "uci2_variables:002",
+          "cosine": 0.3804183304309845
+        },
+        {
+          "chunk_id": "adult_names:000",
+          "cosine": 0.37422722578048706
+        },
+        {
+          "chunk_id": "uci2_variables:000",
+          "cosine": 0.3283850848674774
+        }
+      ],
+      "rrf": [
+        "uci2_variables:001",
+        "adult_names:000",
+        "uci2_variables:002",
+        "uci2_variables:000"
+      ]
+    },
+    {
+      "column": "capital-gain",
+      "query": "capital-gain  definition unit derived temporal relationship",
+      "bm25": [
+        "adult_names:000",
+        "uci2_variables:001",
+        "uci2_variables:002",
+        "uci2_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci2_variables:002",
+          "cosine": 0.5113037824630737
+        },
+        {
+          "chunk_id": "uci2_variables:001",
+          "cosine": 0.38416412472724915
+        },
+        {
+          "chunk_id": "adult_names:000",
+          "cosine": 0.3418892025947571
+        },
+        {
+          "chunk_id": "uci2_variables:000",
+          "cosine": 0.2994672656059265
+        }
+      ],
+      "rrf": [
+        "adult_names:000",
+        "uci2_variables:002",
+        "uci2_variables:001",
+        "uci2_variables:000"
+      ]
+    },
+    {
+      "column": "capital-loss",
+      "query": "capital-loss  definition unit derived temporal relationship",
+      "bm25": [
+        "adult_names:000",
+        "uci2_variables:001",
+        "uci2_variables:002",
+        "uci2_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci2_variables:002",
+          "cosine": 0.4764540195465088
+        },
+        {
+          "chunk_id": "uci2_variables:001",
+          "cosine": 0.4006425142288208
+        },
+        {
+          "chunk_id": "adult_names:000",
+          "cosine": 0.34361129999160767
+        },
+        {
+          "chunk_id": "uci2_variables:000",
+          "cosine": 0.3010442852973938
+        }
+      ],
+      "rrf": [
+        "adult_names:000",
+        "uci2_variables:002",
+        "uci2_variables:001",
+        "uci2_variables:000"
+      ]
+    },
+    {
+      "column": "hours-per-week",
+      "query": "hours-per-week  definition unit derived temporal relationship",
+      "bm25": [
+        "adult_names:000",
+        "uci2_variables:001",
+        "uci2_variables:002",
+        "uci2_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci2_variables:002",
+          "cosine": 0.4640958905220032
+        },
+        {
+          "chunk_id": "uci2_variables:001",
+          "cosine": 0.4345223903656006
+        },
+        {
+          "chunk_id": "adult_names:000",
+          "cosine": 0.3752768635749817
+        },
+        {
+          "chunk_id": "uci2_variables:000",
+          "cosine": 0.3300093412399292
+        }
+      ],
+      "rrf": [
+        "adult_names:000",
+        "uci2_variables:002",
+        "uci2_variables:001",
+        "uci2_variables:000"
+      ]
+    },
+    {
+      "column": "native-country",
+      "query": "native-country  definition unit derived temporal relationship",
+      "bm25": [
+        "adult_names:000",
+        "uci2_variables:001",
+        "uci2_variables:002",
+        "uci2_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci2_variables:002",
+          "cosine": 0.46882978081703186
+        },
+        {
+          "chunk_id": "uci2_variables:001",
+          "cosine": 0.42946910858154297
+        },
+        {
+          "chunk_id": "adult_names:000",
+          "cosine": 0.38504767417907715
+        },
+        {
+          "chunk_id": "uci2_variables:000",
+          "cosine": 0.2751564383506775
+        }
+      ],
+      "rrf": [
+        "adult_names:000",
+        "uci2_variables:002",
+        "uci2_variables:001",
+        "uci2_variables:000"
+      ]
+    }
+  ],
+  "selected_chunk_ids": [
+    "uci2_variables:001",
+    "adult_names:000",
+    "uci2_variables:002",
+    "uci2_variables:000"
+  ]
+}

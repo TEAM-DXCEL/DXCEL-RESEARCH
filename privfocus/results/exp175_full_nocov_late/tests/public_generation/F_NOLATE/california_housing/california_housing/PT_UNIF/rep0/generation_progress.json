@@ -1,0 +1,11 @@
+{
+ "round": 2,
+ "rho_used": 0.021920373323584534,
+ "rho_budget": 0.021920373323584534,
+ "clique": [
+  "AveBedrms",
+  "Population"
+ ],
+ "stage": "aim",
+ "updated_kst": "2026-11-21T21:26:07+09:00"
+}

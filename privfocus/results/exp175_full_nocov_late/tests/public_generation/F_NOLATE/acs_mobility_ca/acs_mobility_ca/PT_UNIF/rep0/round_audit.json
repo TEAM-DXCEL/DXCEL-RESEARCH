@@ -1,0 +1,70 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "WKHP",
+   "PINCP"
+  ],
+  "level": 8,
+  "cells": 56,
+  "sigma": 24.143692562377367,
+  "selection_rho": 9.530597097210668e-05,
+  "measurement_rho": 0.0008577537387489601,
+  "rho_used": 0.018965888223449228,
+  "dp_model_change": 1535.7161865234375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "WKHP",
+   "JWMNP"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 24.143692562377367,
+  "selection_rho": 9.530597097210668e-05,
+  "measurement_rho": 0.0008577537387489601,
+  "rho_used": 0.019918947933170294,
+  "dp_model_change": 1618.78759765625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "JWMNP",
+   "PINCP"
+  ],
+  "level": 8,
+  "cells": 56,
+  "sigma": 24.143692562377367,
+  "selection_rho": 9.530597097210668e-05,
+  "measurement_rho": 0.0008577537387489601,
+  "rho_used": 0.02087200764289136,
+  "dp_model_change": 1382.145263671875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "AGEP",
+   "PINCP"
+  ],
+  "level": null,
+  "cells": 112,
+  "sigma": 23.020107624473862,
+  "selection_rho": 0.00010483656806931745,
+  "measurement_rho": 0.000943529112623857,
+  "rho_used": 0.021920373323584534,
+  "dp_model_change": 1395.5078125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ }
+]

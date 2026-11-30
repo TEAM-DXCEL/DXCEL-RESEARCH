@@ -1,0 +1,77 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "adult",
+ "arm": "PT_UNIF",
+ "rep": 2,
+ "seed": 2,
+ "label": "EXP175 F_RAG: FULL, no Coverage/Defer, LATE = RAG47 (uniform decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-22T04:20:56+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "8cd68900f7e32cd7d452697c87a2d57651a5733164433d7321508c90ba776f45",
+ "release_sha256": "b2ccced1aa8bd1ca0dc4fce2c43a25020627c7127ffe789a4c466355fdf1fe5e",
+ "train_sha256": "2af45763d6fea7db763ff11f9bdd02148122fa0e85aafa14d4e1f361e7ef89e1",
+ "native_output_n": 40000,
+ "backend": "cpu",
+ "cores": [
+  48,
+  49,
+  50,
+  51
+ ],
+ "pid": 2568684,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700002,
+ "sampling_seed": 1700002,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [],
+ "reserve_fraction_of_rho": 0.05,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "capital-gain": [
+   0.0
+  ],
+  "capital-loss": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 40000,
+ "synthetic_sha256": "197964c683dbd3848cc74b149e13a370ee12fb02b6e3a3606c01af7fbf6b941d",
+ "bins": {
+  "age": 32,
+  "capital-gain": 21,
+  "capital-loss": 20,
+  "hours-per-week": 32
+ },
+ "states": {
+  "age": 32,
+  "capital-gain": 22,
+  "capital-loss": 21,
+  "hours-per-week": 32
+ },
+ "aim_rounds": 33,
+ "late_pairs": [],
+ "mixed_resolution_check_passed": true,
+ "finished_kst": "2026-11-22T04:37:23+09:00",
+ "elapsed_seconds": 987.1901182287838,
+ "peak_rss_mib": 1935.7265625,
+ "condition": "F_RAG",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/adult/rep2",
+ "late_enabled": true,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

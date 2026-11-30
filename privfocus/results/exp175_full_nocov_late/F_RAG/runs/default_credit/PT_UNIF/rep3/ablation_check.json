@@ -1,0 +1,20 @@
+{
+ "passed": true,
+ "condition": "F_RAG",
+ "rounds": 57,
+ "measurements": 81,
+ "gaussian_rho": 0.018865221291609956,
+ "selection_rho": 0.0019591333657953684,
+ "rho_tree": 0.002435597035953836,
+ "rho_used": 0.02325995169335916,
+ "rho_unspent": 0.0010960186661792268,
+ "epsilon_upper": 0.9756511741968378,
+ "candidates": 12,
+ "late_pairs": [],
+ "skipped_model_size": [
+  [
+   "PAY_AMT1",
+   "PAY_AMT2"
+  ]
+ ]
+}

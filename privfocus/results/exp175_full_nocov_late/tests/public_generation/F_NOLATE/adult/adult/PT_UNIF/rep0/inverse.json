@@ -1,0 +1,334 @@
+{
+ "age": {
+  "kind": "bin",
+  "edges": [
+   0.0,
+   1.890625,
+   2.8359375,
+   3.072265625,
+   3.30859375,
+   3.78125,
+   5.671875,
+   7.5625,
+   15.125,
+   30.25,
+   60.5,
+   121.0
+  ],
+  "centers": [
+   0.9453125,
+   2.36328125,
+   2.9541015625,
+   3.1904296875,
+   3.544921875,
+   4.7265625,
+   6.6171875,
+   11.34375,
+   22.6875,
+   45.375,
+   90.75
+  ],
+  "integer": true,
+  "source": "EXP-168 special-value cells + PrivTree release",
+  "atoms": [
+   0.0
+  ]
+ },
+ "workclass": {
+  "kind": "cat",
+  "values": [
+   "Private",
+   "Self-emp-not-inc",
+   "Self-emp-inc",
+   "Federal-gov",
+   "Local-gov",
+   "State-gov",
+   "Without-pay",
+   "Never-worked",
+   "__MISSING__",
+   "__UNKNOWN__"
+  ]
+ },
+ "education": {
+  "kind": "cat",
+  "values": [
+   "Bachelors",
+   "Some-college",
+   "11th",
+   "HS-grad",
+   "Prof-school",
+   "Assoc-acdm",
+   "Assoc-voc",
+   "9th",
+   "7th-8th",
+   "12th",
+   "Masters",
+   "1st-4th",
+   "10th",
+   "Doctorate",
+   "5th-6th",
+   "Preschool",
+   "__MISSING__",
+   "__UNKNOWN__"
+  ]
+ },
+ "marital-status": {
+  "kind": "cat",
+  "values": [
+   "Married-civ-spouse",
+   "Divorced",
+   "Never-married",
+   "Separated",
+   "Widowed",
+   "Married-spouse-absent",
+   "Married-AF-spouse",
+   "__MISSING__",
+   "__UNKNOWN__"
+  ]
+ },
+ "occupation": {
+  "kind": "cat",
+  "values": [
+   "Tech-support",
+   "Craft-repair",
+   "Other-service",
+   "Sales",
+   "Exec-managerial",
+   "Prof-specialty",
+   "Handlers-cleaners",
+   "Machine-op-inspct",
+   "Adm-clerical",
+   "Farming-fishing",
+   "Transport-moving",
+   "Priv-house-serv",
+   "Protective-serv",
+   "Armed-Forces",
+   "__MISSING__",
+   "__UNKNOWN__"
+  ]
+ },
+ "relationship": {
+  "kind": "cat",
+  "values": [
+   "Wife",
+   "Own-child",
+   "Husband",
+   "Not-in-family",
+   "Other-relative",
+   "Unmarried",
+   "__MISSING__",
+   "__UNKNOWN__"
+  ]
+ },
+ "race": {
+  "kind": "cat",
+  "values": [
+   "White",
+   "Asian-Pac-Islander",
+   "Amer-Indian-Eskimo",
+   "Other",
+   "Black",
+   "__MISSING__",
+   "__UNKNOWN__"
+  ]
+ },
+ "sex": {
+  "kind": "cat",
+  "values": [
+   "Female",
+   "Male",
+   "__MISSING__",
+   "__UNKNOWN__"
+  ]
+ },
+ "capital-gain": {
+  "kind": "bin",
+  "edges": [
+   0.0,
+   48.82861328125,
+   97.6572265625,
+   195.314453125,
+   390.62890625,
+   781.2578125,
+   1562.515625,
+   3125.03125,
+   6250.0625,
+   12500.125,
+   18750.1875,
+   25000.25,
+   31250.3125,
+   34375.34375,
+   37500.375,
+   39062.890625,
+   40625.40625,
+   43750.4375,
+   46875.46875,
+   50000.5,
+   100001.0
+  ],
+  "centers": [
+   24.414306640625,
+   73.242919921875,
+   146.48583984375,
+   292.9716796875,
+   585.943359375,
+   1171.88671875,
+   2343.7734375,
+   4687.546875,
+   9375.09375,
+   15625.15625,
+   21875.21875,
+   28125.28125,
+   32812.828125,
+   35937.859375,
+   38281.6328125,
+   39844.1484375,
+   42187.921875,
+   45312.953125,
+   48437.984375,
+   75000.75
+  ],
+  "integer": true,
+  "source": "EXP-168 special-value cells + PrivTree release",
+  "atoms": [
+   0.0
+  ]
+ },
+ "capital-loss": {
+  "kind": "bin",
+  "edges": [
+   0.0,
+   1.2208251953125,
+   2.441650390625,
+   4.88330078125,
+   9.7666015625,
+   19.533203125,
+   39.06640625,
+   78.1328125,
+   156.265625,
+   312.53125,
+   625.0625,
+   781.328125,
+   937.59375,
+   1250.125,
+   2500.25,
+   5000.5,
+   10001.0
+  ],
+  "centers": [
+   0.61041259765625,
+   1.83123779296875,
+   3.6624755859375,
+   7.324951171875,
+   14.64990234375,
+   29.2998046875,
+   58.599609375,
+   117.19921875,
+   234.3984375,
+   468.796875,
+   703.1953125,
+   859.4609375,
+   1093.859375,
+   1875.1875,
+   3750.375,
+   7500.75
+  ],
+  "integer": true,
+  "source": "EXP-168 special-value cells + PrivTree release",
+  "atoms": [
+   0.0
+  ]
+ },
+ "hours-per-week": {
+  "kind": "bin",
+  "edges": [
+   0.0,
+   1.3203125,
+   2.640625,
+   5.28125,
+   6.6015625,
+   7.921875,
+   10.5625,
+   21.125,
+   42.25,
+   84.5,
+   105.625,
+   126.75,
+   169.0
+  ],
+  "centers": [
+   0.66015625,
+   1.98046875,
+   3.9609375,
+   5.94140625,
+   7.26171875,
+   9.2421875,
+   15.84375,
+   31.6875,
+   63.375,
+   95.0625,
+   116.1875,
+   147.875
+  ],
+  "integer": true,
+  "source": "EXP-168 special-value cells + PrivTree release",
+  "atoms": [
+   0.0
+  ]
+ },
+ "native-country": {
+  "kind": "cat",
+  "values": [
+   "United-States",
+   "Cambodia",
+   "England",
+   "Puerto-Rico",
+   "Canada",
+   "Germany",
+   "Outlying-US(Guam-USVI-etc)",
+   "India",
+   "Japan",
+   "Greece",
+   "South",
+   "China",
+   "Cuba",
+   "Iran",
+   "Honduras",
+   "Philippines",
+   "Italy",
+   "Poland",
+   "Jamaica",
+   "Vietnam",
+   "Mexico",
+   "Portugal",
+   "Ireland",
+   "France",
+   "Dominican-Republic",
+   "Laos",
+   "Ecuador",
+   "Taiwan",
+   "Haiti",
+   "Columbia",
+   "Hungary",
+   "Guatemala",
+   "Nicaragua",
+   "Scotland",
+   "Thailand",
+   "Yugoslavia",
+   "El-Salvador",
+   "Trinadad&Tobago",
+   "Peru",
+   "Hong",
+   "Holand-Netherlands",
+   "__MISSING__",
+   "__UNKNOWN__"
+  ]
+ },
+ "income": {
+  "kind": "cat",
+  "values": [
+   "<=50K",
+   ">50K"
+  ]
+ }
+}

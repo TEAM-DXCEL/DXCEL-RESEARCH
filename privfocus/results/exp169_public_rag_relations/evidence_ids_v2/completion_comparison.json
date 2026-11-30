@@ -1,0 +1,281 @@
+{
+  "reviewed_kst": "2026-11-19T19:25:29+09:00",
+  "version": "evidence_ids_v2",
+  "started_kst": "2026-11-19T19:08:07+09:00",
+  "completed_kst": "2026-11-19T19:22:55+09:00",
+  "wall_seconds": 888.0,
+  "requests": 14,
+  "strict_passed": 14,
+  "strict_failed": 0,
+  "v1_strict_passed": 4,
+  "v1_strict_failed": 10,
+  "rows": [
+    {
+      "dataset": "adult",
+      "conditions": {
+        "RAG": {
+          "v1_raw_candidates": 0,
+          "v2_candidates": 0,
+          "v1_strict_passed": true,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 0,
+          "pair_union_v1_v2": 0,
+          "v1_output_tokens": 18,
+          "v2_output_tokens": 18,
+          "v1_elapsed_seconds": 2.5128925549797714,
+          "v2_elapsed_seconds": 2.615509747993201
+        },
+        "FULLDOC": {
+          "v1_raw_candidates": 0,
+          "v2_candidates": 0,
+          "v1_strict_passed": true,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 0,
+          "pair_union_v1_v2": 0,
+          "v1_output_tokens": 18,
+          "v2_output_tokens": 18,
+          "v1_elapsed_seconds": 2.0528953570174053,
+          "v2_elapsed_seconds": 1.9600305098574609
+        }
+      },
+      "rag_fulldoc_overlap": 0,
+      "rag_fulldoc_union": 0,
+      "same_source_set": true
+    },
+    {
+      "dataset": "default_credit",
+      "conditions": {
+        "RAG": {
+          "v1_raw_candidates": 12,
+          "v2_candidates": 12,
+          "v1_strict_passed": true,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 12,
+          "pair_union_v1_v2": 12,
+          "v1_output_tokens": 2317,
+          "v2_output_tokens": 1168,
+          "v1_elapsed_seconds": 162.1422067040112,
+          "v2_elapsed_seconds": 76.60496505815536
+        },
+        "FULLDOC": {
+          "v1_raw_candidates": 12,
+          "v2_candidates": 12,
+          "v1_strict_passed": true,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 12,
+          "pair_union_v1_v2": 12,
+          "v1_output_tokens": 2317,
+          "v2_output_tokens": 1168,
+          "v1_elapsed_seconds": 162.79944552492816,
+          "v2_elapsed_seconds": 78.79012508690357
+        }
+      },
+      "rag_fulldoc_overlap": 12,
+      "rag_fulldoc_union": 12,
+      "same_source_set": true
+    },
+    {
+      "dataset": "bank_marketing",
+      "conditions": {
+        "RAG": {
+          "v1_raw_candidates": 5,
+          "v2_candidates": 5,
+          "v1_strict_passed": false,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 5,
+          "pair_union_v1_v2": 5,
+          "v1_output_tokens": 815,
+          "v2_output_tokens": 470,
+          "v1_elapsed_seconds": 63.96497971378267,
+          "v2_elapsed_seconds": 31.623408606043085
+        },
+        "FULLDOC": {
+          "v1_raw_candidates": 5,
+          "v2_candidates": 5,
+          "v1_strict_passed": false,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 5,
+          "pair_union_v1_v2": 5,
+          "v1_output_tokens": 815,
+          "v2_output_tokens": 470,
+          "v1_elapsed_seconds": 63.59467807598412,
+          "v2_elapsed_seconds": 31.658030793070793
+        }
+      },
+      "rag_fulldoc_overlap": 5,
+      "rag_fulldoc_union": 5,
+      "same_source_set": true
+    },
+    {
+      "dataset": "shoppers",
+      "conditions": {
+        "RAG": {
+          "v1_raw_candidates": 5,
+          "v2_candidates": 5,
+          "v1_strict_passed": false,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 5,
+          "pair_union_v1_v2": 5,
+          "v1_output_tokens": 917,
+          "v2_output_tokens": 525,
+          "v1_elapsed_seconds": 67.49300351622514,
+          "v2_elapsed_seconds": 34.47435631696135
+        },
+        "FULLDOC": {
+          "v1_raw_candidates": 5,
+          "v2_candidates": 5,
+          "v1_strict_passed": false,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 5,
+          "pair_union_v1_v2": 5,
+          "v1_output_tokens": 917,
+          "v2_output_tokens": 512,
+          "v1_elapsed_seconds": 64.92144781397656,
+          "v2_elapsed_seconds": 33.323724866844714
+        }
+      },
+      "rag_fulldoc_overlap": 5,
+      "rag_fulldoc_union": 5,
+      "same_source_set": true
+    },
+    {
+      "dataset": "magic",
+      "conditions": {
+        "RAG": {
+          "v1_raw_candidates": 7,
+          "v2_candidates": 8,
+          "v1_strict_passed": false,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 7,
+          "pair_union_v1_v2": 8,
+          "v1_output_tokens": 1127,
+          "v2_output_tokens": 887,
+          "v1_elapsed_seconds": 94.27786608808674,
+          "v2_elapsed_seconds": 58.82575750700198
+        },
+        "FULLDOC": {
+          "v1_raw_candidates": 6,
+          "v2_candidates": 9,
+          "v1_strict_passed": false,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 5,
+          "pair_union_v1_v2": 10,
+          "v1_output_tokens": 847,
+          "v2_output_tokens": 1056,
+          "v1_elapsed_seconds": 77.01275048404932,
+          "v2_elapsed_seconds": 74.09246517089196
+        }
+      },
+      "rag_fulldoc_overlap": 6,
+      "rag_fulldoc_union": 11,
+      "same_source_set": true
+    },
+    {
+      "dataset": "acs_mobility_ca",
+      "conditions": {
+        "RAG": {
+          "v1_raw_candidates": 12,
+          "v2_candidates": 12,
+          "v1_strict_passed": false,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 10,
+          "pair_union_v1_v2": 14,
+          "v1_output_tokens": 3450,
+          "v2_output_tokens": 1408,
+          "v1_elapsed_seconds": 281.1353525398299,
+          "v2_elapsed_seconds": 90.61608637985773
+        },
+        "FULLDOC": {
+          "v1_raw_candidates": 12,
+          "v2_candidates": 12,
+          "v1_strict_passed": false,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 9,
+          "pair_union_v1_v2": 15,
+          "v1_output_tokens": 3007,
+          "v2_output_tokens": 1412,
+          "v1_elapsed_seconds": 211.61553657404147,
+          "v2_elapsed_seconds": 88.46813834109344
+        }
+      },
+      "rag_fulldoc_overlap": 10,
+      "rag_fulldoc_union": 14,
+      "same_source_set": true
+    },
+    {
+      "dataset": "california_housing",
+      "conditions": {
+        "RAG": {
+          "v1_raw_candidates": 4,
+          "v2_candidates": 5,
+          "v1_strict_passed": false,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 4,
+          "pair_union_v1_v2": 5,
+          "v1_output_tokens": 567,
+          "v2_output_tokens": 517,
+          "v1_elapsed_seconds": 40.77909226017073,
+          "v2_elapsed_seconds": 33.12249814486131
+        },
+        "FULLDOC": {
+          "v1_raw_candidates": 4,
+          "v2_candidates": 5,
+          "v1_strict_passed": false,
+          "v2_strict_passed": true,
+          "pair_overlap_v1_v2": 4,
+          "pair_union_v1_v2": 5,
+          "v1_output_tokens": 567,
+          "v2_output_tokens": 517,
+          "v1_elapsed_seconds": 39.49273871304467,
+          "v2_elapsed_seconds": 32.86410546209663
+        }
+      },
+      "rag_fulldoc_overlap": 5,
+      "rag_fulldoc_union": 5,
+      "same_source_set": true
+    }
+  ],
+  "v1_total_output_tokens": 17699,
+  "v2_total_output_tokens": 10146,
+  "v1_sum_request_seconds": 1333.7948859201279,
+  "v2_sum_request_seconds": 669.0392019916326,
+  "comparison_caveat": "Descriptive single run. Candidate sets differ for some datasets; model/cache warmup also differs. Not a controlled end-to-end speedup or utility comparison.",
+  "semantic_review_complete": false,
+  "semantic_review_notes": [
+    {
+      "dataset": "acs_mobility_ca",
+      "condition": "RAG",
+      "columns": [
+        "ESR",
+        "WKHP"
+      ],
+      "status": "semantic_review_required",
+      "issue": "Reason calls employment a prerequisite for non-N/A usual hours, but WKHP explicitly refers to past12months; an employment-status category does not establish that prerequisite. Inference must not become a deterministic constraint."
+    },
+    {
+      "dataset": "california_housing",
+      "condition": "RAG/FULLDOC",
+      "columns": [
+        "MedInc",
+        "HouseAge"
+      ],
+      "status": "weak_documentary_prior",
+      "issue": "Same block-group median aggregation does not establish an important relationship. Both definitions are cited exactly, but direct D relationship is overstated."
+    },
+    {
+      "dataset": "magic",
+      "condition": "RAG",
+      "columns": [
+        "fLength",
+        "fAlpha"
+      ],
+      "status": "semantic_review_required",
+      "issue": "Shared ellipse-axis definitions support a plausible geometric prior, but axis length alone does not determine axis angle. D/inference must not be read as a functional dependency."
+    }
+  ],
+  "candidates_approved_for_private": false,
+  "new_private_queries": 0,
+  "gpu_worker_running": false,
+  "private_generation_started": false,
+  "evaluation_started": false
+}

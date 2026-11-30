@@ -1,0 +1,25 @@
+{
+ "passed": true,
+ "condition": "F_RAG",
+ "rounds": 31,
+ "measurements": 50,
+ "gaussian_rho": 0.019961239957789173,
+ "selection_rho": 0.001959133365795368,
+ "rho_tree": 0.002435597035953837,
+ "rho_used": 0.024355970359538376,
+ "rho_unspent": 0.0,
+ "epsilon_upper": 1.0000000000000002,
+ "candidates": 5,
+ "late_pairs": [
+  [
+   "Month",
+   "SpecialDay"
+  ]
+ ],
+ "skipped_model_size": [
+  [
+   "Month",
+   "Weekend"
+  ]
+ ]
+}

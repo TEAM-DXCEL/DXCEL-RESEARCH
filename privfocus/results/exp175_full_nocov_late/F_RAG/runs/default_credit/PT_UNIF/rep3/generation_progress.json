@@ -1,0 +1,11 @@
+{
+ "round": 57,
+ "rho_used": 0.02082435465740531,
+ "rho_budget": 0.021920373323584538,
+ "clique": [
+  "LIMIT_BAL",
+  "BILL_AMT2"
+ ],
+ "stage": "aim",
+ "updated_kst": "2026-11-22T03:50:08+09:00"
+}

@@ -1,0 +1,229 @@
+{
+  "method": "BM25 + official BGE-M3 ONNX dense CLS L2 + RRF(k=60)",
+  "queries": [
+    {
+      "column": "fLength",
+      "query": "fLength  definition unit derived temporal relationship",
+      "bm25": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci159_variables:000",
+          "cosine": 0.4532141089439392
+        },
+        {
+          "chunk_id": "magic_names:000",
+          "cosine": 0.40588414669036865
+        }
+      ],
+      "rrf": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ]
+    },
+    {
+      "column": "fWidth",
+      "query": "fWidth  definition unit derived temporal relationship",
+      "bm25": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci159_variables:000",
+          "cosine": 0.4632732570171356
+        },
+        {
+          "chunk_id": "magic_names:000",
+          "cosine": 0.3896973133087158
+        }
+      ],
+      "rrf": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ]
+    },
+    {
+      "column": "fSize",
+      "query": "fSize  definition unit derived temporal relationship",
+      "bm25": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci159_variables:000",
+          "cosine": 0.44857943058013916
+        },
+        {
+          "chunk_id": "magic_names:000",
+          "cosine": 0.38597971200942993
+        }
+      ],
+      "rrf": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ]
+    },
+    {
+      "column": "fConc",
+      "query": "fConc  definition unit derived temporal relationship",
+      "bm25": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci159_variables:000",
+          "cosine": 0.41013002395629883
+        },
+        {
+          "chunk_id": "magic_names:000",
+          "cosine": 0.3553835153579712
+        }
+      ],
+      "rrf": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ]
+    },
+    {
+      "column": "fConc1",
+      "query": "fConc1  definition unit derived temporal relationship",
+      "bm25": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci159_variables:000",
+          "cosine": 0.40926846861839294
+        },
+        {
+          "chunk_id": "magic_names:000",
+          "cosine": 0.3586190938949585
+        }
+      ],
+      "rrf": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ]
+    },
+    {
+      "column": "fAsym",
+      "query": "fAsym  definition unit derived temporal relationship",
+      "bm25": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci159_variables:000",
+          "cosine": 0.42120373249053955
+        },
+        {
+          "chunk_id": "magic_names:000",
+          "cosine": 0.34333422780036926
+        }
+      ],
+      "rrf": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ]
+    },
+    {
+      "column": "fM3Long",
+      "query": "fM3Long  definition unit derived temporal relationship",
+      "bm25": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci159_variables:000",
+          "cosine": 0.44239652156829834
+        },
+        {
+          "chunk_id": "magic_names:000",
+          "cosine": 0.3957051634788513
+        }
+      ],
+      "rrf": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ]
+    },
+    {
+      "column": "fM3Trans",
+      "query": "fM3Trans  definition unit derived temporal relationship",
+      "bm25": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci159_variables:000",
+          "cosine": 0.40410900115966797
+        },
+        {
+          "chunk_id": "magic_names:000",
+          "cosine": 0.3476684093475342
+        }
+      ],
+      "rrf": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ]
+    },
+    {
+      "column": "fAlpha",
+      "query": "fAlpha  definition unit derived temporal relationship",
+      "bm25": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci159_variables:000",
+          "cosine": 0.41364556550979614
+        },
+        {
+          "chunk_id": "magic_names:000",
+          "cosine": 0.3558467626571655
+        }
+      ],
+      "rrf": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ]
+    },
+    {
+      "column": "fDist",
+      "query": "fDist  definition unit derived temporal relationship",
+      "bm25": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ],
+      "dense": [
+        {
+          "chunk_id": "uci159_variables:000",
+          "cosine": 0.371715784072876
+        },
+        {
+          "chunk_id": "magic_names:000",
+          "cosine": 0.3140643835067749
+        }
+      ],
+      "rrf": [
+        "magic_names:000",
+        "uci159_variables:000"
+      ]
+    }
+  ],
+  "selected_chunk_ids": [
+    "magic_names:000",
+    "uci159_variables:000"
+  ]
+}

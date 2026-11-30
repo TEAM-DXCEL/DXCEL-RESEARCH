@@ -1,0 +1,120 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "magic",
+ "arm": "PT_UNIF",
+ "rep": 2,
+ "seed": 2,
+ "label": "EXP175 F_RAG: FULL, no Coverage/Defer, LATE = RAG47 (uniform decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-22T06:25:09+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "8cd68900f7e32cd7d452697c87a2d57651a5733164433d7321508c90ba776f45",
+ "release_sha256": "f26b91d038080028987763d42abe5e5d25be6ea85db85920a121ca98e268d275",
+ "train_sha256": "bd7d709b5ef369855b671877ec62c0446b226a57848e2f0beebe48105c5f90e0",
+ "native_output_n": 15000,
+ "backend": "cpu",
+ "cores": [
+  36,
+  37,
+  38,
+  39
+ ],
+ "pid": 2585287,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700002,
+ "sampling_seed": 1700002,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [
+  [
+   "fLength",
+   "fWidth"
+  ],
+  [
+   "fConc",
+   "fConc1"
+  ],
+  [
+   "fM3Long",
+   "fM3Trans"
+  ],
+  [
+   "fLength",
+   "fAsym"
+  ],
+  [
+   "fLength",
+   "fM3Long"
+  ],
+  [
+   "fWidth",
+   "fM3Trans"
+  ],
+  [
+   "fLength",
+   "fAlpha"
+  ],
+  [
+   "fAsym",
+   "fDist"
+  ]
+ ],
+ "reserve_fraction_of_rho": 0.05,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {},
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 15000,
+ "synthetic_sha256": "f50b8d03b4da63af5e2bc15ea462dbdda42e594d8295356b815d508ad63b3b93",
+ "bins": {
+  "fLength": 28,
+  "fWidth": 31,
+  "fSize": 32,
+  "fConc": 29,
+  "fConc1": 23,
+  "fAsym": 32,
+  "fM3Long": 32,
+  "fM3Trans": 32,
+  "fAlpha": 25,
+  "fDist": 31
+ },
+ "states": {
+  "fLength": 28,
+  "fWidth": 31,
+  "fSize": 32,
+  "fConc": 29,
+  "fConc1": 23,
+  "fAsym": 32,
+  "fM3Long": 32,
+  "fM3Trans": 32,
+  "fAlpha": 25,
+  "fDist": 31
+ },
+ "aim_rounds": 32,
+ "late_pairs": [
+  [
+   "fM3Long",
+   "fM3Trans"
+  ]
+ ],
+ "mixed_resolution_check_passed": true,
+ "finished_kst": "2026-11-22T06:40:05+09:00",
+ "elapsed_seconds": 895.9601860570256,
+ "peak_rss_mib": 1829.9140625,
+ "condition": "F_RAG",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/magic/rep2",
+ "late_enabled": true,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

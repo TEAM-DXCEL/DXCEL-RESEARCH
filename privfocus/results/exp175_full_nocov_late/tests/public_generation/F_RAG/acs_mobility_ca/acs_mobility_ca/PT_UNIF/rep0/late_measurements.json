@@ -1,0 +1,122 @@
+[
+ {
+  "clique": [
+   "DIS",
+   "DEAR"
+  ],
+  "level": null,
+  "cells": 4,
+  "sigma": 73.98891349327857,
+  "rho": 9.133488884826889e-05
+ },
+ {
+  "clique": [
+   "DIS",
+   "DEYE"
+  ],
+  "level": null,
+  "cells": 4,
+  "sigma": 73.98891349327857,
+  "rho": 9.133488884826889e-05
+ },
+ {
+  "clique": [
+   "DIS",
+   "DREM"
+  ],
+  "level": null,
+  "cells": 4,
+  "sigma": 73.98891349327857,
+  "rho": 9.133488884826889e-05
+ },
+ {
+  "clique": [
+   "COW",
+   "ESR"
+  ],
+  "level": null,
+  "cells": 60,
+  "sigma": 73.98891349327857,
+  "rho": 9.133488884826889e-05
+ },
+ {
+  "clique": [
+   "ESR",
+   "WKHP"
+  ],
+  "level": null,
+  "cells": 54,
+  "sigma": 73.98891349327857,
+  "rho": 9.133488884826889e-05
+ },
+ {
+  "clique": [
+   "ESR",
+   "JWMNP"
+  ],
+  "level": null,
+  "cells": 54,
+  "sigma": 73.98891349327857,
+  "rho": 9.133488884826889e-05
+ },
+ {
+  "clique": [
+   "AGEP",
+   "SCHL"
+  ],
+  "level": null,
+  "cells": 384,
+  "sigma": 73.98891349327857,
+  "rho": 9.133488884826889e-05
+ },
+ {
+  "clique": [
+   "AGEP",
+   "ESR"
+  ],
+  "level": null,
+  "cells": 96,
+  "sigma": 73.98891349327857,
+  "rho": 9.133488884826889e-05
+ },
+ {
+  "clique": [
+   "AGEP",
+   "WKHP"
+  ],
+  "level": null,
+  "cells": 144,
+  "sigma": 73.98891349327857,
+  "rho": 9.133488884826889e-05
+ },
+ {
+  "clique": [
+   "AGEP",
+   "MIL"
+  ],
+  "level": null,
+  "cells": 64,
+  "sigma": 73.98891349327857,
+  "rho": 9.133488884826889e-05
+ },
+ {
+  "clique": [
+   "AGEP",
+   "DREM"
+  ],
+  "level": null,
+  "cells": 32,
+  "sigma": 73.98891349327857,
+  "rho": 9.133488884826889e-05
+ },
+ {
+  "clique": [
+   "AGEP",
+   "GCL"
+  ],
+  "level": null,
+  "cells": 48,
+  "sigma": 73.98891349327857,
+  "rho": 9.133488884826889e-05
+ }
+]

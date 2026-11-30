@@ -1,0 +1,184 @@
+[
+ {
+  "clique": [
+   "SpecialDay"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "VisitorType"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 3,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "Informational"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 17,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "Browser"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 13,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BounceRates"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 22,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "Weekend"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "ProductRelated_Duration"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 23,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "Informational_Duration"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "ExitRates"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 32,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "Administrative"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 18,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "OperatingSystems"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 8,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "Administrative_Duration"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 28,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "PageValues"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 20,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "Month"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 12,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "ProductRelated"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 29,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "Region"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 9,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "TrafficType"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 20,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "Revenue"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 2,
+  "level": null,
+  "aggregated": false
+ },
+ {
+  "clique": [
+   "BounceRates",
+   "ExitRates"
+  ],
+  "stddev": 22.514109403092796,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ },
+ {
+  "clique": [
+   "Administrative_Duration",
+   "Informational_Duration"
+  ],
+  "stddev": 13.454753836130504,
+  "cells": 64,
+  "level": 8,
+  "aggregated": true
+ }
+]

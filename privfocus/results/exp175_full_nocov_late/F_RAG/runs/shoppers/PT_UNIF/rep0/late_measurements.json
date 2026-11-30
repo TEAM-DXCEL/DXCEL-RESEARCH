@@ -1,0 +1,22 @@
+[
+ {
+  "clique": [
+   "Month",
+   "Weekend"
+  ],
+  "level": null,
+  "cells": 24,
+  "sigma": 30.205847446909623,
+  "rho": 0.0005480093330896135
+ },
+ {
+  "clique": [
+   "SpecialDay",
+   "Month"
+  ],
+  "level": null,
+  "cells": 384,
+  "sigma": 30.205847446909623,
+  "rho": 0.0005480093330896135
+ }
+]
