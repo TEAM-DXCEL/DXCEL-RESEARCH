@@ -1,0 +1,244 @@
+{
+  "dataset": "acs_mobility_ca",
+  "target": "same_address_1year",
+  "columns": [
+    {
+      "name": "AGEP",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        19,
+        34
+      ]
+    },
+    {
+      "name": "SCHL",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24"
+      ]
+    },
+    {
+      "name": "MAR",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "name": "SEX",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "name": "DIS",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "name": "CIT",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "name": "MIL",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "name": "ANC",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "name": "NATIVITY",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "name": "RELP",
+      "type": "cat",
+      "categories": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    },
+    {
+      "name": "DEAR",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "name": "DEYE",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "name": "DREM",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "name": "RAC1P",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "name": "GCL",
+      "type": "cat",
+      "categories": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "name": "COW",
+      "type": "cat",
+      "categories": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "name": "ESR",
+      "type": "cat",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name": "WKHP",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        99
+      ]
+    },
+    {
+      "name": "JWMNP",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        0,
+        200
+      ]
+    },
+    {
+      "name": "PINCP",
+      "type": "int",
+      "fixed_researcher_clipping_bounds": [
+        -100000,
+        1500000
+      ]
+    },
+    {
+      "name": "same_address_1year",
+      "type": "cat",
+      "categories": [
+        "0",
+        "1"
+      ],
+      "official_alias": "MIG == 1 (public task transformation)"
+    }
+  ],
+  "policy": "Fixed clipping bounds are researcher policy, not population extrema. No target pairs in added LATE."
+}

@@ -1,0 +1,191 @@
+{
+ "rho_recomputed": 0.021920373323584538,
+ "rho_budget": 0.021920373323584534,
+ "rho_unspent_reserve": 0.0,
+ "phase_rho": {
+  "initial_1way": 0.0012330209994516302,
+  "aim": 0.019591333657953684,
+  "late_pairs": 0.001096018666179227
+ },
+ "initial_queries": 18,
+ "selection_queries": 30,
+ "late_queries": 2,
+ "initial_rho": 0.0012330209994516302,
+ "passed": true,
+ "formal_dp": true,
+ "rho_total_target": 0.024355970359538372,
+ "rho_tree": 0.002435597035953837,
+ "rho_aim": 0.021920373323584538,
+ "rho_used": 0.024355970359538376,
+ "epsilon_upper_bound": 1.0000000000000002,
+ "delta": 1e-06,
+ "adjacency": "row add/remove",
+ "audit": {
+  "adjacency": "add/remove",
+  "bounded": false,
+  "rho_budget": 0.021920373323584534,
+  "rho_used": 0.021920373323584534,
+  "rho_used_aim": 0.020824354657405307,
+  "rho_late": 0.001096018666179227,
+  "rho_reserve": 0.0010960186661792268,
+  "rho_unspent_reserve": 0.0,
+  "reserve_fraction_of_rho": 0.05,
+  "aim_last_sigma": 17.295817934639253,
+  "initial_rho": 0.0012330209994516302,
+  "initial_cliques": [
+   [
+    "SpecialDay"
+   ],
+   [
+    "VisitorType"
+   ],
+   [
+    "Informational"
+   ],
+   [
+    "Browser"
+   ],
+   [
+    "BounceRates"
+   ],
+   [
+    "Weekend"
+   ],
+   [
+    "ProductRelated_Duration"
+   ],
+   [
+    "Informational_Duration"
+   ],
+   [
+    "ExitRates"
+   ],
+   [
+    "Administrative"
+   ],
+   [
+    "OperatingSystems"
+   ],
+   [
+    "Administrative_Duration"
+   ],
+   [
+    "PageValues"
+   ],
+   [
+    "Month"
+   ],
+   [
+    "ProductRelated"
+   ],
+   [
+    "Region"
+   ],
+   [
+    "TrafficType"
+   ],
+   [
+    "Revenue"
+   ]
+  ],
+  "rounds": 30,
+  "documentation_pairs": [
+   [
+    "Administrative",
+    "Administrative_Duration"
+   ],
+   [
+    "Informational",
+    "Informational_Duration"
+   ],
+   [
+    "ProductRelated",
+    "ProductRelated_Duration"
+   ],
+   [
+    "Month",
+    "Weekend"
+   ],
+   [
+    "SpecialDay",
+    "Month"
+   ]
+  ],
+  "aim_selected_documentation_pairs": [
+   [
+    "Administrative",
+    "Administrative_Duration"
+   ],
+   [
+    "Informational",
+    "Informational_Duration"
+   ],
+   [
+    "ProductRelated",
+    "ProductRelated_Duration"
+   ]
+  ],
+  "late_pairs": [
+   [
+    "Month",
+    "Weekend"
+   ],
+   [
+    "SpecialDay",
+    "Month"
+   ]
+  ],
+  "late_skipped_model_size": [],
+  "late_sigma": 30.205847446909623,
+  "late_decided_from": "DP selection transcript (round_audit) and public domain only",
+  "coverage_strength": 0.0,
+  "defer_coverage_annealing": false,
+  "coverage_rounds_positive": 0,
+  "deferred_rounds": 0,
+  "coverage_uses": "public weights, public domain sizes, DP transcript (measured cliques); no extra private query",
+  "resolution_levels": [
+   32,
+   16,
+   8
+  ],
+  "late_level": 16,
+  "resolution_uses": "public domain sizes and representation; the level is chosen by the same exponential mechanism as the clique",
+  "private_rng": "fresh OS-entropy Generator; seed/state not saved",
+  "histogram_l2_sensitivity": 1,
+  "max_model_size": 80,
+  "pair_weights_unchanged": true,
+  "all_measurements_jointly_fitted": true
+ },
+ "late_audit": [
+  {
+   "clique": [
+    "Month",
+    "Weekend"
+   ],
+   "level": null,
+   "cells": 24,
+   "sigma": 30.205847446909623,
+   "rho": 0.0005480093330896135
+  },
+  {
+   "clique": [
+    "SpecialDay",
+    "Month"
+   ],
+   "level": null,
+   "cells": 384,
+   "sigma": 30.205847446909623,
+   "rho": 0.0005480093330896135
+  }
+ ],
+ "dp_rng_calls": {
+  "normal": 50,
+  "choice": 30,
+  "laplace": 0
+ },
+ "tree_columns": 10,
+ "epsilon_per_tree_column": 0.02093818202403663,
+ "rho_atom_selection": 0.00024355970359538374,
+ "rho_privtree": 0.0021920373323584532,
+ "decodings": "PT_UNIF and PT_MID are post-processing of the same DP synthetic table (one DP release)"
+}

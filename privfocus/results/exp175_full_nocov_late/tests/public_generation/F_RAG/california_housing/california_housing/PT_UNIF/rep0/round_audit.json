@@ -1,0 +1,36 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "AveRooms",
+   "Population"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 16.696910409352306,
+  "selection_rho": 0.00019927612112349575,
+  "measurement_rho": 0.0017934850901114617,
+  "rho_used": 0.018134127022238114,
+  "dp_model_change": 663.9522705078125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "AveBedrms",
+   "Population"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 14.370412433008608,
+  "selection_rho": 0.00026902276351671936,
+  "measurement_rho": 0.0024212048716504737,
+  "rho_used": 0.020824354657405307,
+  "dp_model_change": 838.4102783203125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

@@ -1,0 +1,946 @@
+{
+  "degree": 2,
+  "max_cells": 10000,
+  "pairs": [
+    {
+      "columns": [
+        "age",
+        "workclass"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        10
+      ],
+      "cells": 320
+    },
+    {
+      "columns": [
+        "age",
+        "education"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        18
+      ],
+      "cells": 576
+    },
+    {
+      "columns": [
+        "age",
+        "marital-status"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        9
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "age",
+        "occupation"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        16
+      ],
+      "cells": 512
+    },
+    {
+      "columns": [
+        "age",
+        "relationship"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        8
+      ],
+      "cells": 256
+    },
+    {
+      "columns": [
+        "age",
+        "race"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        7
+      ],
+      "cells": 224
+    },
+    {
+      "columns": [
+        "age",
+        "sex"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        4
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "age",
+        "capital-gain"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "age",
+        "capital-loss"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "age",
+        "hours-per-week"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "age",
+        "native-country"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        43
+      ],
+      "cells": 1376
+    },
+    {
+      "columns": [
+        "age",
+        "income"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "workclass",
+        "education"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        10,
+        18
+      ],
+      "cells": 180
+    },
+    {
+      "columns": [
+        "workclass",
+        "marital-status"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        10,
+        9
+      ],
+      "cells": 90
+    },
+    {
+      "columns": [
+        "workclass",
+        "occupation"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        10,
+        16
+      ],
+      "cells": 160
+    },
+    {
+      "columns": [
+        "workclass",
+        "relationship"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        10,
+        8
+      ],
+      "cells": 80
+    },
+    {
+      "columns": [
+        "workclass",
+        "race"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        10,
+        7
+      ],
+      "cells": 70
+    },
+    {
+      "columns": [
+        "workclass",
+        "sex"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        10,
+        4
+      ],
+      "cells": 40
+    },
+    {
+      "columns": [
+        "workclass",
+        "capital-gain"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        10,
+        32
+      ],
+      "cells": 320
+    },
+    {
+      "columns": [
+        "workclass",
+        "capital-loss"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        10,
+        32
+      ],
+      "cells": 320
+    },
+    {
+      "columns": [
+        "workclass",
+        "hours-per-week"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        10,
+        32
+      ],
+      "cells": 320
+    },
+    {
+      "columns": [
+        "workclass",
+        "native-country"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        10,
+        43
+      ],
+      "cells": 430
+    },
+    {
+      "columns": [
+        "workclass",
+        "income"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        10,
+        2
+      ],
+      "cells": 20
+    },
+    {
+      "columns": [
+        "education",
+        "marital-status"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        18,
+        9
+      ],
+      "cells": 162
+    },
+    {
+      "columns": [
+        "education",
+        "occupation"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        18,
+        16
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "education",
+        "relationship"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        18,
+        8
+      ],
+      "cells": 144
+    },
+    {
+      "columns": [
+        "education",
+        "race"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        18,
+        7
+      ],
+      "cells": 126
+    },
+    {
+      "columns": [
+        "education",
+        "sex"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        18,
+        4
+      ],
+      "cells": 72
+    },
+    {
+      "columns": [
+        "education",
+        "capital-gain"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        18,
+        32
+      ],
+      "cells": 576
+    },
+    {
+      "columns": [
+        "education",
+        "capital-loss"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        18,
+        32
+      ],
+      "cells": 576
+    },
+    {
+      "columns": [
+        "education",
+        "hours-per-week"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        18,
+        32
+      ],
+      "cells": 576
+    },
+    {
+      "columns": [
+        "education",
+        "native-country"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        18,
+        43
+      ],
+      "cells": 774
+    },
+    {
+      "columns": [
+        "education",
+        "income"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        18,
+        2
+      ],
+      "cells": 36
+    },
+    {
+      "columns": [
+        "marital-status",
+        "occupation"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        16
+      ],
+      "cells": 144
+    },
+    {
+      "columns": [
+        "marital-status",
+        "relationship"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        8
+      ],
+      "cells": 72
+    },
+    {
+      "columns": [
+        "marital-status",
+        "race"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        7
+      ],
+      "cells": 63
+    },
+    {
+      "columns": [
+        "marital-status",
+        "sex"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        4
+      ],
+      "cells": 36
+    },
+    {
+      "columns": [
+        "marital-status",
+        "capital-gain"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "marital-status",
+        "capital-loss"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "marital-status",
+        "hours-per-week"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        32
+      ],
+      "cells": 288
+    },
+    {
+      "columns": [
+        "marital-status",
+        "native-country"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        43
+      ],
+      "cells": 387
+    },
+    {
+      "columns": [
+        "marital-status",
+        "income"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        9,
+        2
+      ],
+      "cells": 18
+    },
+    {
+      "columns": [
+        "occupation",
+        "relationship"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        16,
+        8
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "occupation",
+        "race"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        16,
+        7
+      ],
+      "cells": 112
+    },
+    {
+      "columns": [
+        "occupation",
+        "sex"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        16,
+        4
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "occupation",
+        "capital-gain"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        16,
+        32
+      ],
+      "cells": 512
+    },
+    {
+      "columns": [
+        "occupation",
+        "capital-loss"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        16,
+        32
+      ],
+      "cells": 512
+    },
+    {
+      "columns": [
+        "occupation",
+        "hours-per-week"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        16,
+        32
+      ],
+      "cells": 512
+    },
+    {
+      "columns": [
+        "occupation",
+        "native-country"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        16,
+        43
+      ],
+      "cells": 688
+    },
+    {
+      "columns": [
+        "occupation",
+        "income"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        16,
+        2
+      ],
+      "cells": 32
+    },
+    {
+      "columns": [
+        "relationship",
+        "race"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        8,
+        7
+      ],
+      "cells": 56
+    },
+    {
+      "columns": [
+        "relationship",
+        "sex"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        8,
+        4
+      ],
+      "cells": 32
+    },
+    {
+      "columns": [
+        "relationship",
+        "capital-gain"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        8,
+        32
+      ],
+      "cells": 256
+    },
+    {
+      "columns": [
+        "relationship",
+        "capital-loss"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        8,
+        32
+      ],
+      "cells": 256
+    },
+    {
+      "columns": [
+        "relationship",
+        "hours-per-week"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        8,
+        32
+      ],
+      "cells": 256
+    },
+    {
+      "columns": [
+        "relationship",
+        "native-country"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        8,
+        43
+      ],
+      "cells": 344
+    },
+    {
+      "columns": [
+        "relationship",
+        "income"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        8,
+        2
+      ],
+      "cells": 16
+    },
+    {
+      "columns": [
+        "race",
+        "sex"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        7,
+        4
+      ],
+      "cells": 28
+    },
+    {
+      "columns": [
+        "race",
+        "capital-gain"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        7,
+        32
+      ],
+      "cells": 224
+    },
+    {
+      "columns": [
+        "race",
+        "capital-loss"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        7,
+        32
+      ],
+      "cells": 224
+    },
+    {
+      "columns": [
+        "race",
+        "hours-per-week"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        7,
+        32
+      ],
+      "cells": 224
+    },
+    {
+      "columns": [
+        "race",
+        "native-country"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        7,
+        43
+      ],
+      "cells": 301
+    },
+    {
+      "columns": [
+        "race",
+        "income"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        7,
+        2
+      ],
+      "cells": 14
+    },
+    {
+      "columns": [
+        "sex",
+        "capital-gain"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "sex",
+        "capital-loss"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "sex",
+        "hours-per-week"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        32
+      ],
+      "cells": 128
+    },
+    {
+      "columns": [
+        "sex",
+        "native-country"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        43
+      ],
+      "cells": 172
+    },
+    {
+      "columns": [
+        "sex",
+        "income"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        4,
+        2
+      ],
+      "cells": 8
+    },
+    {
+      "columns": [
+        "capital-gain",
+        "capital-loss"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "capital-gain",
+        "hours-per-week"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "capital-gain",
+        "native-country"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        43
+      ],
+      "cells": 1376
+    },
+    {
+      "columns": [
+        "capital-gain",
+        "income"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "capital-loss",
+        "hours-per-week"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        32
+      ],
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "capital-loss",
+        "native-country"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        43
+      ],
+      "cells": 1376
+    },
+    {
+      "columns": [
+        "capital-loss",
+        "income"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "hours-per-week",
+        "native-country"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        43
+      ],
+      "cells": 1376
+    },
+    {
+      "columns": [
+        "hours-per-week",
+        "income"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        32,
+        2
+      ],
+      "cells": 64
+    },
+    {
+      "columns": [
+        "native-country",
+        "income"
+      ],
+      "weight": 1.0,
+      "domain_sizes": [
+        43,
+        2
+      ],
+      "cells": 86
+    }
+  ],
+  "excluded_pairs": [],
+  "candidate_column_pairs_identical_for_aim_and_privpgd": true,
+  "weights": "uniform 1",
+  "source": "public schema only"
+}

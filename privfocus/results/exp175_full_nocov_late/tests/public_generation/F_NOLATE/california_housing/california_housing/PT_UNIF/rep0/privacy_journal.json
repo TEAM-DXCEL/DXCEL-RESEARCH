@@ -1,0 +1,99 @@
+{
+ "events": [
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0017934850901114617,
+   "phase": "initial_1way",
+   "sigma": 16.696910409352306,
+   "cells": 24
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0017934850901114617,
+   "phase": "initial_1way",
+   "sigma": 16.696910409352306,
+   "cells": 26
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0017934850901114617,
+   "phase": "initial_1way",
+   "sigma": 16.696910409352306,
+   "cells": 32
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0017934850901114617,
+   "phase": "initial_1way",
+   "sigma": 16.696910409352306,
+   "cells": 26
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0017934850901114617,
+   "phase": "initial_1way",
+   "sigma": 16.696910409352306,
+   "cells": 15
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0017934850901114617,
+   "phase": "initial_1way",
+   "sigma": 16.696910409352306,
+   "cells": 24
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0017934850901114617,
+   "phase": "initial_1way",
+   "sigma": 16.696910409352306,
+   "cells": 32
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0017934850901114617,
+   "phase": "initial_1way",
+   "sigma": 16.696910409352306,
+   "cells": 21
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0017934850901114617,
+   "phase": "initial_1way",
+   "sigma": 16.696910409352306,
+   "cells": 16
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00019927612112349575,
+   "phase": "aim",
+   "epsilon": 0.03992754649346696,
+   "sensitivity": 16.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0017934850901114617,
+   "phase": "aim",
+   "sigma": 16.696910409352306,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.0003786246301346421,
+   "phase": "aim",
+   "epsilon": 0.05503632474172977,
+   "sensitivity": 16.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.003407621671211778,
+   "phase": "aim",
+   "sigma": 12.113211952199729,
+   "cells": 64
+  }
+ ],
+ "rho_debited_upper_bound": 0.021920373323584527,
+ "rho_budget": 0.021920373323584534,
+ "updated_kst": "2026-11-21T21:26:04.287766+09:00",
+ "private_seed_or_counts_saved": false
+}

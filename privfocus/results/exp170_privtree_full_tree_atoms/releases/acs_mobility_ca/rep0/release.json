@@ -1,0 +1,286 @@
+{
+ "columns": {
+  "WKHP": {
+   "edges": [
+    0.0,
+    1.5625,
+    3.125,
+    6.25,
+    12.5,
+    18.75,
+    19.53125,
+    20.3125,
+    21.875,
+    25.0,
+    28.125,
+    28.90625,
+    29.6875,
+    30.46875,
+    31.25,
+    34.375,
+    37.5,
+    39.0625,
+    39.84375,
+    40.625,
+    43.75,
+    45.3125,
+    46.875,
+    50.0,
+    50.78125,
+    51.5625,
+    53.125,
+    56.25,
+    62.5,
+    75.0,
+    100.0
+   ],
+   "n_bins": 30,
+   "tree_bins": 31,
+   "code_only_bins_merged": 1,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    13083.605100841916
+   ],
+   "states": 31,
+   "tree_public_n": 64263.200000000004,
+   "lower": 0.0,
+   "upper": 100.0,
+   "integer": true,
+   "epsilon": 0.038227715359046795,
+   "laplace_scale": 78.47709369558319,
+   "depth_bias": 54.39617623363215,
+   "theta": 2073.006451612903
+  },
+  "JWMNP": {
+   "edges": [
+    0.0,
+    1.5703125,
+    3.140625,
+    4.7109375,
+    6.28125,
+    7.8515625,
+    9.421875,
+    10.9921875,
+    12.5625,
+    14.1328125,
+    15.703125,
+    18.84375,
+    20.4140625,
+    21.984375,
+    23.5546875,
+    25.125,
+    28.265625,
+    29.8359375,
+    31.40625,
+    37.6875,
+    43.96875,
+    45.5390625,
+    47.109375,
+    50.25,
+    56.53125,
+    59.671875,
+    61.2421875,
+    62.8125,
+    75.375,
+    87.9375,
+    100.5,
+    201.0
+   ],
+   "n_bins": 31,
+   "tree_bins": 31,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    21577.74417471285
+   ],
+   "states": 32,
+   "tree_public_n": 64263.200000000004,
+   "lower": 0.0,
+   "upper": 201.0,
+   "integer": true,
+   "epsilon": 0.038227715359046795,
+   "laplace_scale": 78.47709369558319,
+   "depth_bias": 54.39617623363215,
+   "theta": 2073.006451612903
+  },
+  "PINCP": {
+   "edges": [
+    -100000.0,
+    -74999.984375,
+    -49999.96875,
+    -37499.9609375,
+    -24999.953125,
+    -18749.94921875,
+    -12499.9453125,
+    -9374.943359375,
+    -6249.94140625,
+    -3124.939453125,
+    0.0625,
+    6250.06640625,
+    12500.0703125,
+    18750.07421875,
+    25000.078125,
+    31250.08203125,
+    37500.0859375,
+    43750.08984375,
+    50000.09375,
+    56250.09765625,
+    62500.1015625,
+    68750.109375,
+    75000.109375,
+    87500.1171875,
+    93750.125,
+    100000.125,
+    150000.15625,
+    200000.1875,
+    300000.25,
+    500000.375,
+    700000.5,
+    1500001.0
+   ],
+   "n_bins": 31,
+   "tree_bins": 31,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    10115.67741382331
+   ],
+   "states": 32,
+   "tree_public_n": 64263.200000000004,
+   "lower": -100000.0,
+   "upper": 1500001.0,
+   "integer": true,
+   "epsilon": 0.038227715359046795,
+   "laplace_scale": 78.47709369558319,
+   "depth_bias": 54.39617623363215,
+   "theta": 2073.006451612903
+  }
+ },
+ "eligible": [
+  "WKHP",
+  "JWMNP",
+  "PINCP"
+ ],
+ "k": 3,
+ "rho_total": 0.024355970359538372,
+ "rho_atom_selection": 0.00024355970359538374,
+ "rho_privtree": 0.0021920373323584532,
+ "rho_privtree_target": 0.0021920373323584532,
+ "rho_tree_recomputed": 0.002435597035953837,
+ "epsilon_per_column": 0.038227715359046795,
+ "public_n": 64263.200000000004,
+ "max_states": 32,
+ "fanout": 2,
+ "atom_selection": {
+  "columns_with_candidates": 3,
+  "candidates": 4,
+  "sigma": 78.47709369558319,
+  "z": 3.4616367652045708,
+  "threshold": 271.65919276303464,
+  "l2_sensitivity_sq": 3,
+  "alpha": 0.01,
+  "rows": [
+   {
+    "column": "WKHP",
+    "code": 0.0,
+    "noisy_count": 13083.605100841916,
+    "kept": true
+   },
+   {
+    "column": "JWMNP",
+    "code": 0.0,
+    "noisy_count": 21577.74417471285,
+    "kept": true
+   },
+   {
+    "column": "PINCP",
+    "code": -1.0,
+    "noisy_count": 83.47056239791002,
+    "kept": false
+   },
+   {
+    "column": "PINCP",
+    "code": 0.0,
+    "noisy_count": 10115.67741382331,
+    "kept": true
+   }
+  ],
+  "rho": 0.00024355970359538374,
+  "exact_counts_saved": false,
+  "noise": "one Gaussian draw per candidate from the private RNG (secret, not stored)"
+ },
+ "atoms": {
+  "WKHP": [
+   0.0
+  ],
+  "JWMNP": [
+   0.0
+  ],
+  "PINCP": [
+   0.0
+  ]
+ },
+ "composition": "Gaussian special-value counts (rho_sel-zCDP) then per column pure eps_c-DP PrivTree on all rows (eps_c^2/2-zCDP); rho_tree_recomputed = rho_sel + sum over k columns (= 10% of rho)",
+ "theta_rule": "public_n / (32 - #kept) on all rows of the column; code-only integer bins merged afterwards (post-processing)",
+ "code": "exp170_atoms.release (via exp168_entry.release)",
+ "experiment": "EXP-170",
+ "dataset": "acs_mobility_ca",
+ "rep": 0,
+ "public_fixture": false,
+ "journal": [
+  {
+   "operation": "special_value_counts",
+   "candidates": 4,
+   "l2_sensitivity_sq": 3,
+   "sigma": 78.47709369558319,
+   "rho": 0.00024355970359538374,
+   "reserved_kst": "2026-11-19T20:42:51+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "WKHP",
+   "epsilon": 0.038227715359046795,
+   "rho": 0.0007306791107861511,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:42:51+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "JWMNP",
+   "epsilon": 0.038227715359046795,
+   "rho": 0.0007306791107861511,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:42:51+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "PINCP",
+   "epsilon": 0.038227715359046795,
+   "rho": 0.0007306791107861511,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:42:51+09:00"
+  }
+ ],
+ "train_sha256": "33054666c5847e7447e50226f1418cc0948b87e855aed67a91325d917ebf2d33",
+ "protocol_sha256": "609934b46c27530716091f929fecb1278bbd6ecfc9536e196a30c72daf7edfef",
+ "private_rng": "Gaussian counts: SecretRNG (OS entropy); PrivTree: OpenDP Laplace (OS entropy); not stored",
+ "finished_kst": "2026-11-19T20:42:52+09:00",
+ "seconds": 1.783840226009488,
+ "status": "passed",
+ "code_entry": "exp170_entry (exp168_entry unchanged + exp170_atoms.release)"
+}

@@ -1,0 +1,101 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "dataset",
+    "candidates"
+  ],
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "enum": [
+        "magic"
+      ]
+    },
+    "candidates": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "columns",
+          "relation_type",
+          "reason",
+          "support_kind",
+          "rank",
+          "evidence"
+        ],
+        "properties": {
+          "columns": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "fLength",
+                "fWidth",
+                "fSize",
+                "fConc",
+                "fConc1",
+                "fAsym",
+                "fM3Long",
+                "fM3Trans",
+                "fAlpha",
+                "fDist"
+              ]
+            }
+          },
+          "relation_type": {
+            "type": "string",
+            "enum": [
+              "D",
+              "M",
+              "T"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "support_kind": {
+            "type": "string",
+            "enum": [
+              "direct",
+              "inference"
+            ]
+          },
+          "rank": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 12
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "chunk_id",
+                "quote"
+              ],
+              "properties": {
+                "chunk_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

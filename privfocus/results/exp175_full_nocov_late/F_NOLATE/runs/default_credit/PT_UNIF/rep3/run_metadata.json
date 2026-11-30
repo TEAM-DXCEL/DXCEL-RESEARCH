@@ -1,0 +1,127 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "default_credit",
+ "arm": "PT_UNIF",
+ "rep": 3,
+ "seed": 3,
+ "label": "EXP175 F_NOLATE: FULL, no Coverage/Defer/LATE (uniform decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-22T02:22:06+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "45e0b37d2032844247bf7b3460c811ac4e0db1cd63ada21aae579405a37cc5ab",
+ "release_sha256": "709dbe6073aa36ed938c2348d31730742219e54f2d760f8e65dafbda1888289b",
+ "train_sha256": "390c1d6a7d0a2d45b9d0a172b487509cef2265e71d009cb52be369da386c30a6",
+ "native_output_n": 24000,
+ "backend": "cpu",
+ "cores": [
+  36,
+  37,
+  38,
+  39
+ ],
+ "pid": 2553039,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700003,
+ "sampling_seed": 1700003,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [],
+ "reserve_fraction_of_rho": 0.0,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "BILL_AMT1": [
+   0.0
+  ],
+  "BILL_AMT2": [
+   0.0
+  ],
+  "BILL_AMT3": [
+   0.0
+  ],
+  "BILL_AMT4": [
+   0.0
+  ],
+  "BILL_AMT5": [
+   0.0
+  ],
+  "BILL_AMT6": [
+   0.0
+  ],
+  "PAY_AMT1": [
+   0.0
+  ],
+  "PAY_AMT2": [
+   0.0
+  ],
+  "PAY_AMT3": [
+   0.0
+  ],
+  "PAY_AMT4": [
+   0.0
+  ],
+  "PAY_AMT5": [
+   0.0
+  ],
+  "PAY_AMT6": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 24000,
+ "synthetic_sha256": "8a5fe210071819a72d6328dfcdf2b39bf54083b18f14229daab02ed446f93ca8",
+ "bins": {
+  "LIMIT_BAL": 32,
+  "AGE": 32,
+  "BILL_AMT1": 31,
+  "BILL_AMT2": 31,
+  "BILL_AMT3": 31,
+  "BILL_AMT4": 31,
+  "BILL_AMT5": 31,
+  "BILL_AMT6": 31,
+  "PAY_AMT1": 31,
+  "PAY_AMT2": 31,
+  "PAY_AMT3": 31,
+  "PAY_AMT4": 31,
+  "PAY_AMT5": 31,
+  "PAY_AMT6": 31
+ },
+ "states": {
+  "LIMIT_BAL": 32,
+  "AGE": 32,
+  "BILL_AMT1": 32,
+  "BILL_AMT2": 32,
+  "BILL_AMT3": 32,
+  "BILL_AMT4": 32,
+  "BILL_AMT5": 32,
+  "BILL_AMT6": 32,
+  "PAY_AMT1": 32,
+  "PAY_AMT2": 32,
+  "PAY_AMT3": 32,
+  "PAY_AMT4": 32,
+  "PAY_AMT5": 32,
+  "PAY_AMT6": 32
+ },
+ "aim_rounds": 56,
+ "late_pairs": [],
+ "mixed_resolution_check_passed": true,
+ "finished_kst": "2026-11-22T03:39:39+09:00",
+ "elapsed_seconds": 4652.983262778027,
+ "peak_rss_mib": 2788.8125,
+ "condition": "F_NOLATE",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/default_credit/rep3",
+ "late_enabled": false,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

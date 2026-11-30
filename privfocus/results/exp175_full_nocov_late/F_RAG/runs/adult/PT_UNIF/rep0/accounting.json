@@ -1,0 +1,111 @@
+{
+ "rho_recomputed": 0.020824354657405293,
+ "rho_budget": 0.021920373323584534,
+ "rho_unspent_reserve": 0.0010960186661792268,
+ "phase_rho": {
+  "initial_1way": 0.0012330209994516293,
+  "aim": 0.019591333657953666
+ },
+ "initial_queries": 13,
+ "selection_queries": 36,
+ "late_queries": 0,
+ "initial_rho": 0.0012330209994516298,
+ "passed": true,
+ "formal_dp": true,
+ "rho_total_target": 0.024355970359538372,
+ "rho_tree": 0.0024355970359538374,
+ "rho_aim": 0.020824354657405293,
+ "rho_used": 0.02325995169335913,
+ "epsilon_upper_bound": 0.9756511741968372,
+ "delta": 1e-06,
+ "adjacency": "row add/remove",
+ "audit": {
+  "adjacency": "add/remove",
+  "bounded": false,
+  "rho_budget": 0.021920373323584534,
+  "rho_used": 0.020824354657405307,
+  "rho_used_aim": 0.020824354657405307,
+  "rho_late": 0.0,
+  "rho_reserve": 0.0010960186661792268,
+  "rho_unspent_reserve": 0.0010960186661792268,
+  "reserve_fraction_of_rho": 0.05,
+  "aim_last_sigma": 13.061474355181764,
+  "initial_rho": 0.0012330209994516298,
+  "initial_cliques": [
+   [
+    "native-country"
+   ],
+   [
+    "capital-loss"
+   ],
+   [
+    "relationship"
+   ],
+   [
+    "hours-per-week"
+   ],
+   [
+    "race"
+   ],
+   [
+    "workclass"
+   ],
+   [
+    "income"
+   ],
+   [
+    "occupation"
+   ],
+   [
+    "capital-gain"
+   ],
+   [
+    "sex"
+   ],
+   [
+    "marital-status"
+   ],
+   [
+    "age"
+   ],
+   [
+    "education"
+   ]
+  ],
+  "rounds": 36,
+  "documentation_pairs": [],
+  "aim_selected_documentation_pairs": [],
+  "late_pairs": [],
+  "late_skipped_model_size": [],
+  "late_sigma": null,
+  "late_decided_from": "DP selection transcript (round_audit) and public domain only",
+  "coverage_strength": 0.0,
+  "defer_coverage_annealing": false,
+  "coverage_rounds_positive": 0,
+  "deferred_rounds": 0,
+  "coverage_uses": "public weights, public domain sizes, DP transcript (measured cliques); no extra private query",
+  "resolution_levels": [
+   32,
+   16,
+   8
+  ],
+  "late_level": 16,
+  "resolution_uses": "public domain sizes and representation; the level is chosen by the same exponential mechanism as the clique",
+  "private_rng": "fresh OS-entropy Generator; seed/state not saved",
+  "histogram_l2_sensitivity": 1,
+  "max_model_size": 80,
+  "pair_weights_unchanged": true,
+  "all_measurements_jointly_fitted": true
+ },
+ "late_audit": [],
+ "dp_rng_calls": {
+  "normal": 49,
+  "choice": 36,
+  "laplace": 0
+ },
+ "tree_columns": 4,
+ "epsilon_per_tree_column": 0.03310617262957509,
+ "rho_atom_selection": 0.00024355970359538374,
+ "rho_privtree": 0.0021920373323584537,
+ "decodings": "PT_UNIF and PT_MID are post-processing of the same DP synthetic table (one DP release)"
+}

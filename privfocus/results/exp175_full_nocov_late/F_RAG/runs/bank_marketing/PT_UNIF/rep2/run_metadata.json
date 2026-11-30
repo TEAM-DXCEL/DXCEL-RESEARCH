@@ -1,0 +1,108 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "bank_marketing",
+ "arm": "PT_UNIF",
+ "rep": 2,
+ "seed": 2,
+ "label": "EXP175 F_RAG: FULL, no Coverage/Defer, LATE = RAG47 (uniform decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-22T03:31:44+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "8cd68900f7e32cd7d452697c87a2d57651a5733164433d7321508c90ba776f45",
+ "release_sha256": "8a8dc242eb5dbe0778406f898ac4e1a3ce36124767c06c07a5ecd96ace2ec355",
+ "train_sha256": "1970ed76c6e6fc2a73cdb57bfdb36c9468e7774209cf274a326ff10e02dbc8b0",
+ "native_output_n": 36000,
+ "backend": "cpu",
+ "cores": [
+  32,
+  33,
+  34,
+  35
+ ],
+ "pid": 2562258,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700002,
+ "sampling_seed": 1700002,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [
+  [
+   "day",
+   "month"
+  ],
+  [
+   "campaign",
+   "previous"
+  ],
+  [
+   "pdays",
+   "previous"
+  ],
+  [
+   "housing",
+   "loan"
+  ],
+  [
+   "previous",
+   "poutcome"
+  ]
+ ],
+ "reserve_fraction_of_rho": 0.05,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "balance": [
+   0.0
+  ],
+  "pdays": [
+   -1.0
+  ],
+  "previous": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 36000,
+ "synthetic_sha256": "c426dac36a4f59865f11570f0b76bc430eb6f6bd9379a91992b4cae82cb0a41c",
+ "bins": {
+  "age": 32,
+  "balance": 31,
+  "campaign": 32,
+  "pdays": 31,
+  "previous": 22
+ },
+ "states": {
+  "age": 32,
+  "balance": 32,
+  "campaign": 32,
+  "pdays": 32,
+  "previous": 23
+ },
+ "aim_rounds": 51,
+ "late_pairs": [
+  [
+   "campaign",
+   "previous"
+  ]
+ ],
+ "mixed_resolution_check_passed": true,
+ "finished_kst": "2026-11-22T04:06:01+09:00",
+ "elapsed_seconds": 2056.298260531854,
+ "peak_rss_mib": 2047.1796875,
+ "condition": "F_RAG",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/bank_marketing/rep2",
+ "late_enabled": true,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

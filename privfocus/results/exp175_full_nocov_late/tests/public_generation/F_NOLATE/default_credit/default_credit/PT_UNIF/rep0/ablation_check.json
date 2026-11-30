@@ -1,0 +1,15 @@
+{
+ "passed": true,
+ "condition": "F_NOLATE",
+ "rounds": 4,
+ "measurements": 28,
+ "gaussian_rho": 0.02154941315964694,
+ "selection_rho": 0.00037096016393758425,
+ "rho_tree": 0.002435597035953836,
+ "rho_used": 0.024355970359538365,
+ "rho_unspent": 0.0,
+ "epsilon_upper": 0.9999999999999999,
+ "candidates": 0,
+ "late_pairs": [],
+ "skipped_model_size": []
+}

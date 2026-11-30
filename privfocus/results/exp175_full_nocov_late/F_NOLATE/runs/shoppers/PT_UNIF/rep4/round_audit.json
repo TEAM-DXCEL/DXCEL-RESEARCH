@@ -1,0 +1,512 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "Administrative",
+   "Administrative_Duration"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 85.43503824478464,
+  "selection_rho": 7.611240737355741e-06,
+  "measurement_rho": 6.850116663620168e-05,
+  "rho_used": 0.0013091334068251876,
+  "dp_model_change": 10148.060546875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "ProductRelated",
+   "ProductRelated_Duration"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 85.43503824478464,
+  "selection_rho": 7.611240737355741e-06,
+  "measurement_rho": 6.850116663620168e-05,
+  "rho_used": 0.001385245814198745,
+  "dp_model_change": 9042.50390625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "Informational",
+   "Informational_Duration"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 85.43503824478464,
+  "selection_rho": 7.611240737355741e-06,
+  "measurement_rho": 6.850116663620168e-05,
+  "rho_used": 0.0014613582215723022,
+  "dp_model_change": 6582.4072265625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "BounceRates",
+   "ExitRates"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 85.43503824478464,
+  "selection_rho": 7.611240737355741e-06,
+  "measurement_rho": 6.850116663620168e-05,
+  "rho_used": 0.0015374706289458596,
+  "dp_model_change": 5608.6689453125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 5,
+  "clique": [
+   "ProductRelated",
+   "BounceRates"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 85.43503824478464,
+  "selection_rho": 7.611240737355741e-06,
+  "measurement_rho": 6.850116663620168e-05,
+  "rho_used": 0.001613583036319417,
+  "dp_model_change": 5170.0791015625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 6,
+  "clique": [
+   "OperatingSystems",
+   "Weekend"
+  ],
+  "level": null,
+  "cells": 16,
+  "sigma": 85.43503824478464,
+  "selection_rho": 7.611240737355741e-06,
+  "measurement_rho": 6.850116663620168e-05,
+  "rho_used": 0.0016896954436929742,
+  "dp_model_change": 970.3141479492188,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 7,
+  "clique": [
+   "OperatingSystems",
+   "Browser"
+  ],
+  "level": null,
+  "cells": 104,
+  "sigma": 42.71751912239232,
+  "selection_rho": 3.0444962949422964e-05,
+  "measurement_rho": 0.0002740046665448067,
+  "rho_used": 0.001994145073187204,
+  "dp_model_change": 6671.5595703125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 8,
+  "clique": [
+   "Administrative_Duration",
+   "ExitRates"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 42.71751912239232,
+  "selection_rho": 3.0444962949422964e-05,
+  "measurement_rho": 0.0002740046665448067,
+  "rho_used": 0.0022985947026814336,
+  "dp_model_change": 4703.5166015625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 9,
+  "clique": [
+   "PageValues",
+   "Revenue"
+  ],
+  "level": null,
+  "cells": 64,
+  "sigma": 42.71751912239232,
+  "selection_rho": 3.0444962949422964e-05,
+  "measurement_rho": 0.0002740046665448067,
+  "rho_used": 0.0026030443321756634,
+  "dp_model_change": 3535.92919921875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 10,
+  "clique": [
+   "ProductRelated_Duration",
+   "ExitRates"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 42.71751912239232,
+  "selection_rho": 3.0444962949422964e-05,
+  "measurement_rho": 0.0002740046665448067,
+  "rho_used": 0.002907493961669893,
+  "dp_model_change": 4369.8984375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 11,
+  "clique": [
+   "Informational_Duration",
+   "ProductRelated_Duration"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 42.71751912239232,
+  "selection_rho": 3.0444962949422964e-05,
+  "measurement_rho": 0.0002740046665448067,
+  "rho_used": 0.003211943591164123,
+  "dp_model_change": 2993.7880859375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 12,
+  "clique": [
+   "Administrative_Duration",
+   "PageValues"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 42.71751912239232,
+  "selection_rho": 3.0444962949422964e-05,
+  "measurement_rho": 0.0002740046665448067,
+  "rho_used": 0.0035163932206583527,
+  "dp_model_change": 2838.69091796875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 13,
+  "clique": [
+   "TrafficType",
+   "VisitorType"
+  ],
+  "level": null,
+  "cells": 60,
+  "sigma": 42.71751912239232,
+  "selection_rho": 3.0444962949422964e-05,
+  "measurement_rho": 0.0002740046665448067,
+  "rho_used": 0.0038208428501525825,
+  "dp_model_change": 2267.016357421875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 14,
+  "clique": [
+   "ProductRelated",
+   "PageValues"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 42.71751912239232,
+  "selection_rho": 3.0444962949422964e-05,
+  "measurement_rho": 0.0002740046665448067,
+  "rho_used": 0.004125292479646812,
+  "dp_model_change": 2678.683349609375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 15,
+  "clique": [
+   "OperatingSystems",
+   "Revenue"
+  ],
+  "level": null,
+  "cells": 16,
+  "sigma": 42.71751912239232,
+  "selection_rho": 3.0444962949422964e-05,
+  "measurement_rho": 0.0002740046665448067,
+  "rho_used": 0.004429742109141041,
+  "dp_model_change": 771.8502807617188,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 16,
+  "clique": [
+   "Administrative_Duration",
+   "Informational"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 42.71751912239232,
+  "selection_rho": 3.0444962949422964e-05,
+  "measurement_rho": 0.0002740046665448067,
+  "rho_used": 0.004734191738635271,
+  "dp_model_change": 1754.091552734375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": true,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 17,
+  "clique": [
+   "BounceRates",
+   "VisitorType"
+  ],
+  "level": null,
+  "cells": 96,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.005951990256612189,
+  "dp_model_change": 2715.7919921875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 18,
+  "clique": [
+   "TrafficType",
+   "Revenue"
+  ],
+  "level": null,
+  "cells": 40,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.007169788774589108,
+  "dp_model_change": 1663.273193359375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 19,
+  "clique": [
+   "BounceRates",
+   "ExitRates"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.008387587292566027,
+  "dp_model_change": 2247.584228515625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 20,
+  "clique": [
+   "ExitRates",
+   "Revenue"
+  ],
+  "level": null,
+  "cells": 48,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.009605385810542946,
+  "dp_model_change": 1953.6671142578125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 21,
+  "clique": [
+   "ProductRelated_Duration",
+   "BounceRates"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.010823184328519865,
+  "dp_model_change": 2027.8984375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 22,
+  "clique": [
+   "Month",
+   "Revenue"
+  ],
+  "level": null,
+  "cells": 24,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.012040982846496785,
+  "dp_model_change": 1192.78076171875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 23,
+  "clique": [
+   "Administrative",
+   "ProductRelated"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.013258781364473704,
+  "dp_model_change": 1731.253173828125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 24,
+  "clique": [
+   "ProductRelated_Duration",
+   "Weekend"
+  ],
+  "level": null,
+  "cells": 48,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.014476579882450623,
+  "dp_model_change": 1361.466064453125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 25,
+  "clique": [
+   "ProductRelated",
+   "BounceRates"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.01569437840042754,
+  "dp_model_change": 1373.003662109375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 26,
+  "clique": [
+   "VisitorType",
+   "Revenue"
+  ],
+  "level": null,
+  "cells": 6,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.016912176918404458,
+  "dp_model_change": 337.4278259277344,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 27,
+  "clique": [
+   "Month",
+   "VisitorType"
+  ],
+  "level": null,
+  "cells": 36,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.018129975436381375,
+  "dp_model_change": 829.3204345703125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 28,
+  "clique": [
+   "ProductRelated",
+   "Revenue"
+  ],
+  "level": null,
+  "cells": 44,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.019347773954358292,
+  "dp_model_change": 1211.722412109375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 29,
+  "clique": [
+   "TrafficType",
+   "Weekend"
+  ],
+  "level": null,
+  "cells": 40,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.02056557247233521,
+  "dp_model_change": 1033.65869140625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 30,
+  "clique": [
+   "Month",
+   "TrafficType"
+  ],
+  "level": null,
+  "cells": 240,
+  "sigma": 20.25004613656528,
+  "selection_rho": 0.00013548008512493244,
+  "measurement_rho": 0.001219320766124392,
+  "rho_used": 0.021920373323584534,
+  "dp_model_change": 4429.8447265625,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

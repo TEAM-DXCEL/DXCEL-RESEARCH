@@ -1,0 +1,185 @@
+{
+  "dataset": "bank_marketing",
+  "columns": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "balance",
+    "housing",
+    "loan",
+    "contact",
+    "day",
+    "month",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "y"
+  ],
+  "target": "y",
+  "dropped": [
+    "duration"
+  ],
+  "fields": {
+    "age": {
+      "type": "int",
+      "min": 0,
+      "max": 120,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max",
+      "c0_log": false,
+      "missing_value": 0
+    },
+    "job": {
+      "type": "cat",
+      "categories": [
+        "admin.",
+        "unknown",
+        "unemployed",
+        "management",
+        "housemaid",
+        "entrepreneur",
+        "student",
+        "blue-collar",
+        "self-employed",
+        "retired",
+        "technician",
+        "services"
+      ],
+      "source": "Public UCI dictionary; structural reservation tokens are not real values"
+    },
+    "marital": {
+      "type": "cat",
+      "categories": [
+        "married",
+        "divorced",
+        "single"
+      ],
+      "source": "Public UCI dictionary; structural reservation tokens are not real values"
+    },
+    "education": {
+      "type": "cat",
+      "categories": [
+        "unknown",
+        "secondary",
+        "primary",
+        "tertiary"
+      ],
+      "source": "Public UCI dictionary; structural reservation tokens are not real values"
+    },
+    "default": {
+      "type": "cat",
+      "categories": [
+        "yes",
+        "no"
+      ],
+      "source": "Public UCI dictionary; structural reservation tokens are not real values"
+    },
+    "balance": {
+      "type": "int",
+      "min": -1000000,
+      "max": 1000000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max",
+      "c0_log": true,
+      "missing_value": 0
+    },
+    "housing": {
+      "type": "cat",
+      "categories": [
+        "yes",
+        "no"
+      ],
+      "source": "Public UCI dictionary; structural reservation tokens are not real values"
+    },
+    "loan": {
+      "type": "cat",
+      "categories": [
+        "yes",
+        "no"
+      ],
+      "source": "Public UCI dictionary; structural reservation tokens are not real values"
+    },
+    "contact": {
+      "type": "cat",
+      "categories": [
+        "unknown",
+        "telephone",
+        "cellular"
+      ],
+      "source": "Public UCI dictionary; structural reservation tokens are not real values"
+    },
+    "day": {
+      "type": "int",
+      "min": 1,
+      "max": 31,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max",
+      "c0_log": false,
+      "missing_value": 0
+    },
+    "month": {
+      "type": "cat",
+      "categories": [
+        "jan",
+        "feb",
+        "mar",
+        "apr",
+        "may",
+        "jun",
+        "jul",
+        "aug",
+        "sep",
+        "oct",
+        "nov",
+        "dec"
+      ],
+      "source": "Public UCI dictionary; structural reservation tokens are not real values"
+    },
+    "campaign": {
+      "type": "int",
+      "min": 0,
+      "max": 1000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max",
+      "c0_log": true,
+      "missing_value": 0
+    },
+    "pdays": {
+      "type": "int",
+      "min": -1,
+      "max": 3650,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max",
+      "c0_log": true,
+      "missing_value": 0
+    },
+    "previous": {
+      "type": "int",
+      "min": 0,
+      "max": 1000,
+      "source": "pre-registered researcher clipping policy; not an official maximum; never fit on Train min/max",
+      "c0_log": true,
+      "missing_value": 0
+    },
+    "poutcome": {
+      "type": "cat",
+      "categories": [
+        "unknown",
+        "other",
+        "failure",
+        "success"
+      ],
+      "source": "Public UCI dictionary; structural reservation tokens are not real values"
+    },
+    "y": {
+      "type": "cat",
+      "categories": [
+        "no",
+        "yes"
+      ],
+      "source": "Public UCI dictionary; structural reservation tokens are not real values"
+    }
+  },
+  "missing_value": "__MISSING__",
+  "unknown_value": "__UNKNOWN__",
+  "domain_selection": "Codebooks and explicit fixed policy constants; no observed min/max/category fitting",
+  "task": "classification"
+}

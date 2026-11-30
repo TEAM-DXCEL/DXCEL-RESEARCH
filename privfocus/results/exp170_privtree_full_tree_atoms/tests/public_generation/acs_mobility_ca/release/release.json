@@ -1,0 +1,208 @@
+{
+ "columns": {
+  "WKHP": {
+   "edges": [
+    0.0,
+    6.25,
+    9.375,
+    12.5,
+    25.0,
+    37.5,
+    50.0,
+    75.0,
+    100.0
+   ],
+   "n_bins": 8,
+   "tree_bins": 8,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    2026.2033775821708
+   ],
+   "states": 9,
+   "tree_public_n": 64263.200000000004,
+   "lower": 0.0,
+   "upper": 100.0,
+   "integer": true,
+   "epsilon": 0.038227715359046795,
+   "laplace_scale": 78.47709369558319,
+   "depth_bias": 54.39617623363215,
+   "theta": 2073.006451612903
+  },
+  "JWMNP": {
+   "edges": [
+    0.0,
+    3.140625,
+    4.7109375,
+    6.28125,
+    12.5625,
+    25.125,
+    50.25,
+    100.5,
+    201.0
+   ],
+   "n_bins": 8,
+   "tree_bins": 8,
+   "code_only_bins_merged": 0,
+   "atoms": [
+    0.0
+   ],
+   "atom_noisy_counts": [
+    2096.3808360425674
+   ],
+   "states": 9,
+   "tree_public_n": 64263.200000000004,
+   "lower": 0.0,
+   "upper": 201.0,
+   "integer": true,
+   "epsilon": 0.038227715359046795,
+   "laplace_scale": 78.47709369558319,
+   "depth_bias": 54.39617623363215,
+   "theta": 2073.006451612903
+  },
+  "PINCP": {
+   "edges": [
+    -100000.0,
+    0.0625,
+    100000.125,
+    300000.25,
+    700000.5,
+    900000.625,
+    1100000.75,
+    1500001.0
+   ],
+   "n_bins": 7,
+   "tree_bins": 7,
+   "code_only_bins_merged": 0,
+   "atoms": [],
+   "atom_noisy_counts": [],
+   "states": 7,
+   "tree_public_n": 64263.200000000004,
+   "lower": -100000.0,
+   "upper": 1500001.0,
+   "integer": true,
+   "epsilon": 0.038227715359046795,
+   "laplace_scale": 78.47709369558319,
+   "depth_bias": 54.39617623363215,
+   "theta": 2008.2250000000001
+  }
+ },
+ "eligible": [
+  "WKHP",
+  "JWMNP",
+  "PINCP"
+ ],
+ "k": 3,
+ "rho_total": 0.024355970359538372,
+ "rho_atom_selection": 0.00024355970359538374,
+ "rho_privtree": 0.0021920373323584532,
+ "rho_privtree_target": 0.0021920373323584532,
+ "rho_tree_recomputed": 0.002435597035953837,
+ "epsilon_per_column": 0.038227715359046795,
+ "public_n": 64263.200000000004,
+ "max_states": 32,
+ "fanout": 2,
+ "atom_selection": {
+  "columns_with_candidates": 3,
+  "candidates": 4,
+  "sigma": 78.47709369558319,
+  "z": 3.4616367652045708,
+  "threshold": 271.65919276303464,
+  "l2_sensitivity_sq": 3,
+  "alpha": 0.01,
+  "rows": [
+   {
+    "column": "WKHP",
+    "code": 0.0,
+    "noisy_count": 2026.2033775821708,
+    "kept": true
+   },
+   {
+    "column": "JWMNP",
+    "code": 0.0,
+    "noisy_count": 2096.3808360425674,
+    "kept": true
+   },
+   {
+    "column": "PINCP",
+    "code": -1.0,
+    "noisy_count": -27.283349080514256,
+    "kept": false
+   },
+   {
+    "column": "PINCP",
+    "code": 0.0,
+    "noisy_count": -54.52877962732461,
+    "kept": false
+   }
+  ],
+  "rho": 0.00024355970359538374,
+  "exact_counts_saved": false,
+  "noise": "one Gaussian draw per candidate from the private RNG (secret, not stored)"
+ },
+ "atoms": {
+  "WKHP": [
+   0.0
+  ],
+  "JWMNP": [
+   0.0
+  ]
+ },
+ "composition": "Gaussian special-value counts (rho_sel-zCDP) then per column pure eps_c-DP PrivTree on all rows (eps_c^2/2-zCDP); rho_tree_recomputed = rho_sel + sum over k columns (= 10% of rho)",
+ "theta_rule": "public_n / (32 - #kept) on all rows of the column; code-only integer bins merged afterwards (post-processing)",
+ "code": "exp170_atoms.release (via exp168_entry.release)",
+ "experiment": "EXP-170",
+ "dataset": "acs_mobility_ca",
+ "rep": 0,
+ "public_fixture": true,
+ "journal": [
+  {
+   "operation": "special_value_counts",
+   "candidates": 4,
+   "l2_sensitivity_sq": 3,
+   "sigma": 78.47709369558319,
+   "rho": 0.00024355970359538374,
+   "reserved_kst": "2026-11-19T20:26:21+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "WKHP",
+   "epsilon": 0.038227715359046795,
+   "rho": 0.0007306791107861511,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:26:21+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "JWMNP",
+   "epsilon": 0.038227715359046795,
+   "rho": 0.0007306791107861511,
+   "atoms": [
+    0.0
+   ],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:26:21+09:00"
+  },
+  {
+   "operation": "privtree_column",
+   "column": "PINCP",
+   "epsilon": 0.038227715359046795,
+   "rho": 0.0007306791107861511,
+   "atoms": [],
+   "tree_input": "all rows",
+   "reserved_kst": "2026-11-19T20:26:21+09:00"
+  }
+ ],
+ "train_sha256": null,
+ "protocol_sha256": "87cc712f5fc52728a19a8df2b0e3a0c3774800eb9893c20031ea89c4b056ae90",
+ "private_rng": "Gaussian counts: SecretRNG (OS entropy); PrivTree: OpenDP Laplace (OS entropy); not stored",
+ "finished_kst": "2026-11-19T20:26:21+09:00",
+ "seconds": 1.287266134051606,
+ "status": "passed",
+ "code_entry": "exp170_entry (exp168_entry unchanged + exp170_atoms.release)"
+}

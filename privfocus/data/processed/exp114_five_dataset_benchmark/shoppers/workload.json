@@ -1,0 +1,1231 @@
+{
+  "degree": 2,
+  "pairs": [
+    {
+      "columns": [
+        "Administrative",
+        "Administrative_Duration"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative",
+        "Informational"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative",
+        "Informational_Duration"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative",
+        "ProductRelated"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative",
+        "ProductRelated_Duration"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative",
+        "BounceRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative",
+        "ExitRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative",
+        "PageValues"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative",
+        "SpecialDay"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative",
+        "Month"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "Administrative",
+        "OperatingSystems"
+      ],
+      "weight": 1.0,
+      "cells": 256
+    },
+    {
+      "columns": [
+        "Administrative",
+        "Browser"
+      ],
+      "weight": 1.0,
+      "cells": 416
+    },
+    {
+      "columns": [
+        "Administrative",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "Administrative",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 640
+    },
+    {
+      "columns": [
+        "Administrative",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "Administrative",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "Administrative",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "Informational"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "Informational_Duration"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "ProductRelated"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "ProductRelated_Duration"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "BounceRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "ExitRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "PageValues"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "SpecialDay"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "Month"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "OperatingSystems"
+      ],
+      "weight": 1.0,
+      "cells": 256
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "Browser"
+      ],
+      "weight": 1.0,
+      "cells": 416
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 640
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "Administrative_Duration",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "Informational",
+        "Informational_Duration"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational",
+        "ProductRelated_Duration"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational",
+        "BounceRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational",
+        "ExitRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational",
+        "PageValues"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational",
+        "SpecialDay"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational",
+        "Month"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "Informational",
+        "OperatingSystems"
+      ],
+      "weight": 1.0,
+      "cells": 256
+    },
+    {
+      "columns": [
+        "Informational",
+        "Browser"
+      ],
+      "weight": 1.0,
+      "cells": 416
+    },
+    {
+      "columns": [
+        "Informational",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "Informational",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 640
+    },
+    {
+      "columns": [
+        "Informational",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "Informational",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "Informational",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "ProductRelated"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "ProductRelated_Duration"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "BounceRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "ExitRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "PageValues"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "SpecialDay"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "Month"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "OperatingSystems"
+      ],
+      "weight": 1.0,
+      "cells": 256
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "Browser"
+      ],
+      "weight": 1.0,
+      "cells": 416
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 640
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "Informational_Duration",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "ProductRelated_Duration"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "BounceRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "ExitRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "PageValues"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "SpecialDay"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "Month"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "OperatingSystems"
+      ],
+      "weight": 1.0,
+      "cells": 256
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "Browser"
+      ],
+      "weight": 1.0,
+      "cells": 416
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 640
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "ProductRelated",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "ProductRelated_Duration",
+        "BounceRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "ProductRelated_Duration",
+        "ExitRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "ProductRelated_Duration",
+        "PageValues"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "ProductRelated_Duration",
+        "SpecialDay"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "ProductRelated_Duration",
+        "Month"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "ProductRelated_Duration",
+        "OperatingSystems"
+      ],
+      "weight": 1.0,
+      "cells": 256
+    },
+    {
+      "columns": [
+        "ProductRelated_Duration",
+        "Browser"
+      ],
+      "weight": 1.0,
+      "cells": 416
+    },
+    {
+      "columns": [
+        "ProductRelated_Duration",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "ProductRelated_Duration",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 640
+    },
+    {
+      "columns": [
+        "ProductRelated_Duration",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "ProductRelated_Duration",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "ProductRelated_Duration",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "BounceRates",
+        "ExitRates"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BounceRates",
+        "PageValues"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BounceRates",
+        "SpecialDay"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "BounceRates",
+        "Month"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "BounceRates",
+        "OperatingSystems"
+      ],
+      "weight": 1.0,
+      "cells": 256
+    },
+    {
+      "columns": [
+        "BounceRates",
+        "Browser"
+      ],
+      "weight": 1.0,
+      "cells": 416
+    },
+    {
+      "columns": [
+        "BounceRates",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "BounceRates",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 640
+    },
+    {
+      "columns": [
+        "BounceRates",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "BounceRates",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "BounceRates",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "ExitRates",
+        "PageValues"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "ExitRates",
+        "SpecialDay"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "ExitRates",
+        "Month"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "ExitRates",
+        "OperatingSystems"
+      ],
+      "weight": 1.0,
+      "cells": 256
+    },
+    {
+      "columns": [
+        "ExitRates",
+        "Browser"
+      ],
+      "weight": 1.0,
+      "cells": 416
+    },
+    {
+      "columns": [
+        "ExitRates",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "ExitRates",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 640
+    },
+    {
+      "columns": [
+        "ExitRates",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "ExitRates",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "ExitRates",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "PageValues",
+        "SpecialDay"
+      ],
+      "weight": 1.0,
+      "cells": 1024
+    },
+    {
+      "columns": [
+        "PageValues",
+        "Month"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "PageValues",
+        "OperatingSystems"
+      ],
+      "weight": 1.0,
+      "cells": 256
+    },
+    {
+      "columns": [
+        "PageValues",
+        "Browser"
+      ],
+      "weight": 1.0,
+      "cells": 416
+    },
+    {
+      "columns": [
+        "PageValues",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "PageValues",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 640
+    },
+    {
+      "columns": [
+        "PageValues",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "PageValues",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "PageValues",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "SpecialDay",
+        "Month"
+      ],
+      "weight": 1.0,
+      "cells": 384
+    },
+    {
+      "columns": [
+        "SpecialDay",
+        "OperatingSystems"
+      ],
+      "weight": 1.0,
+      "cells": 256
+    },
+    {
+      "columns": [
+        "SpecialDay",
+        "Browser"
+      ],
+      "weight": 1.0,
+      "cells": 416
+    },
+    {
+      "columns": [
+        "SpecialDay",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 288
+    },
+    {
+      "columns": [
+        "SpecialDay",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 640
+    },
+    {
+      "columns": [
+        "SpecialDay",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "SpecialDay",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "SpecialDay",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 64
+    },
+    {
+      "columns": [
+        "Month",
+        "OperatingSystems"
+      ],
+      "weight": 1.0,
+      "cells": 96
+    },
+    {
+      "columns": [
+        "Month",
+        "Browser"
+      ],
+      "weight": 1.0,
+      "cells": 156
+    },
+    {
+      "columns": [
+        "Month",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 108
+    },
+    {
+      "columns": [
+        "Month",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 240
+    },
+    {
+      "columns": [
+        "Month",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 36
+    },
+    {
+      "columns": [
+        "Month",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "Month",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "weight": 1.0,
+      "cells": 104
+    },
+    {
+      "columns": [
+        "OperatingSystems",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 72
+    },
+    {
+      "columns": [
+        "OperatingSystems",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 160
+    },
+    {
+      "columns": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 24
+    },
+    {
+      "columns": [
+        "OperatingSystems",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 16
+    },
+    {
+      "columns": [
+        "OperatingSystems",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 16
+    },
+    {
+      "columns": [
+        "Browser",
+        "Region"
+      ],
+      "weight": 1.0,
+      "cells": 117
+    },
+    {
+      "columns": [
+        "Browser",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 260
+    },
+    {
+      "columns": [
+        "Browser",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 39
+    },
+    {
+      "columns": [
+        "Browser",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 26
+    },
+    {
+      "columns": [
+        "Browser",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 26
+    },
+    {
+      "columns": [
+        "Region",
+        "TrafficType"
+      ],
+      "weight": 1.0,
+      "cells": 180
+    },
+    {
+      "columns": [
+        "Region",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 27
+    },
+    {
+      "columns": [
+        "Region",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 18
+    },
+    {
+      "columns": [
+        "Region",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 18
+    },
+    {
+      "columns": [
+        "TrafficType",
+        "VisitorType"
+      ],
+      "weight": 1.0,
+      "cells": 60
+    },
+    {
+      "columns": [
+        "TrafficType",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 40
+    },
+    {
+      "columns": [
+        "TrafficType",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 40
+    },
+    {
+      "columns": [
+        "VisitorType",
+        "Weekend"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "VisitorType",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 6
+    },
+    {
+      "columns": [
+        "Weekend",
+        "Revenue"
+      ],
+      "weight": 1.0,
+      "cells": 4
+    }
+  ],
+  "excluded_pairs": [],
+  "max_cells": 10000
+}

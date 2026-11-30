@@ -1,0 +1,22 @@
+[
+ {
+  "clique": [
+   "campaign",
+   "previous"
+  ],
+  "level": 16,
+  "cells": 256,
+  "sigma": 30.205847446909623,
+  "rho": 0.0005480093330896135
+ },
+ {
+  "clique": [
+   "previous",
+   "poutcome"
+  ],
+  "level": null,
+  "cells": 88,
+  "sigma": 30.205847446909623,
+  "rho": 0.0005480093330896135
+ }
+]

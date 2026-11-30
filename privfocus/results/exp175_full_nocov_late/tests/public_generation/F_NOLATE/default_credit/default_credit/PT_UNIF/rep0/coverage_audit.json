@@ -1,0 +1,71 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "PAY_AMT3",
+   "PAY_AMT5"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [],
+  "strength": 0.0,
+  "candidates": 437,
+  "cliques": 300,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "BILL_AMT3",
+   "PAY_AMT5"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "PAY_AMT3",
+   "PAY_AMT5"
+  ],
+  "strength": 0.0,
+  "candidates": 437,
+  "cliques": 300,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "BILL_AMT2",
+   "PAY_AMT6"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "BILL_AMT3",
+   "PAY_AMT3",
+   "PAY_AMT5"
+  ],
+  "strength": 0.0,
+  "candidates": 437,
+  "cliques": 300,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "PAY_AMT2",
+   "PAY_AMT5"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "BILL_AMT2",
+   "BILL_AMT3",
+   "PAY_AMT3",
+   "PAY_AMT5",
+   "PAY_AMT6"
+  ],
+  "strength": 0.0,
+  "candidates": 437,
+  "cliques": 300,
+  "exact_scores_saved": false
+ }
+]

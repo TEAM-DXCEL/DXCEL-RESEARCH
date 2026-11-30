@@ -1,0 +1,596 @@
+{
+ "events": [
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 32
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 3
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 12
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 13
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 32
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 2
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 28
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 32
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 21
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 20
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 8
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 32
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 32
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 12
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 18
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 9
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 20
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "initial_1way",
+   "sigma": 85.43503824478464,
+   "cells": 2
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 7.611240737355741e-06,
+   "phase": "aim",
+   "epsilon": 0.007803199721835007,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "aim",
+   "sigma": 85.43503824478464,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 7.611240737355741e-06,
+   "phase": "aim",
+   "epsilon": 0.007803199721835007,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "aim",
+   "sigma": 85.43503824478464,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 7.611240737355741e-06,
+   "phase": "aim",
+   "epsilon": 0.007803199721835007,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "aim",
+   "sigma": 85.43503824478464,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 7.611240737355741e-06,
+   "phase": "aim",
+   "epsilon": 0.007803199721835007,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "aim",
+   "sigma": 85.43503824478464,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 7.611240737355741e-06,
+   "phase": "aim",
+   "epsilon": 0.007803199721835007,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "aim",
+   "sigma": 85.43503824478464,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 7.611240737355741e-06,
+   "phase": "aim",
+   "epsilon": 0.007803199721835007,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "aim",
+   "sigma": 85.43503824478464,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 7.611240737355741e-06,
+   "phase": "aim",
+   "epsilon": 0.007803199721835007,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 6.850116663620168e-05,
+   "phase": "aim",
+   "sigma": 85.43503824478464,
+   "cells": 6
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 104
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 36
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 40
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 24
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 60
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 16
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 3.0444962949422964e-05,
+   "phase": "aim",
+   "epsilon": 0.015606399443670014,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0002740046665448067,
+   "phase": "aim",
+   "sigma": 42.71751912239232,
+   "cells": 32
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00012177985179769186,
+   "phase": "aim",
+   "epsilon": 0.031212798887340028,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0010960186661792268,
+   "phase": "aim",
+   "sigma": 21.35875956119616,
+   "cells": 96
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00012177985179769186,
+   "phase": "aim",
+   "epsilon": 0.031212798887340028,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0010960186661792268,
+   "phase": "aim",
+   "sigma": 21.35875956119616,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00012177985179769186,
+   "phase": "aim",
+   "epsilon": 0.031212798887340028,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0010960186661792268,
+   "phase": "aim",
+   "sigma": 21.35875956119616,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00012177985179769186,
+   "phase": "aim",
+   "epsilon": 0.031212798887340028,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0010960186661792268,
+   "phase": "aim",
+   "sigma": 21.35875956119616,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00012177985179769186,
+   "phase": "aim",
+   "epsilon": 0.031212798887340028,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0010960186661792268,
+   "phase": "aim",
+   "sigma": 21.35875956119616,
+   "cells": 42
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00012177985179769186,
+   "phase": "aim",
+   "epsilon": 0.031212798887340028,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0010960186661792268,
+   "phase": "aim",
+   "sigma": 21.35875956119616,
+   "cells": 36
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00012177985179769186,
+   "phase": "aim",
+   "epsilon": 0.031212798887340028,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0010960186661792268,
+   "phase": "aim",
+   "sigma": 21.35875956119616,
+   "cells": 56
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00012177985179769186,
+   "phase": "aim",
+   "epsilon": 0.031212798887340028,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0010960186661792268,
+   "phase": "aim",
+   "sigma": 21.35875956119616,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00012177985179769186,
+   "phase": "aim",
+   "epsilon": 0.031212798887340028,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0010960186661792268,
+   "phase": "aim",
+   "sigma": 21.35875956119616,
+   "cells": 64
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00012177985179769186,
+   "phase": "aim",
+   "epsilon": 0.031212798887340028,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0010960186661792268,
+   "phase": "aim",
+   "sigma": 21.35875956119616,
+   "cells": 18
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00012177985179769186,
+   "phase": "aim",
+   "epsilon": 0.031212798887340028,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0010960186661792268,
+   "phase": "aim",
+   "sigma": 21.35875956119616,
+   "cells": 6
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00012177985179769186,
+   "phase": "aim",
+   "epsilon": 0.031212798887340028,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0010960186661792268,
+   "phase": "aim",
+   "sigma": 21.35875956119616,
+   "cells": 36
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.00015831380733699954,
+   "phase": "aim",
+   "epsilon": 0.03558806623990683,
+   "sensitivity": 34.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0014248242660329956,
+   "phase": "aim",
+   "sigma": 18.73287135559777,
+   "cells": 240
+  }
+ ],
+ "rho_debited_upper_bound": 0.021920373323584534,
+ "rho_budget": 0.021920373323584534,
+ "updated_kst": "2026-11-22T05:46:18.455139+09:00",
+ "private_seed_or_counts_saved": false
+}

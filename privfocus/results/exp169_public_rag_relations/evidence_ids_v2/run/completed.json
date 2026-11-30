@@ -1,0 +1,111 @@
+{
+  "completed_kst": "2026-11-19T19:22:55+09:00",
+  "requests": 14,
+  "invalid_requests": 0,
+  "results": [
+    {
+      "dataset": "adult",
+      "condition": "RAG",
+      "structure_passed": true,
+      "candidates": 0,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "adult",
+      "condition": "FULLDOC",
+      "structure_passed": true,
+      "candidates": 0,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "default_credit",
+      "condition": "RAG",
+      "structure_passed": true,
+      "candidates": 12,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "default_credit",
+      "condition": "FULLDOC",
+      "structure_passed": true,
+      "candidates": 12,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "bank_marketing",
+      "condition": "RAG",
+      "structure_passed": true,
+      "candidates": 5,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "bank_marketing",
+      "condition": "FULLDOC",
+      "structure_passed": true,
+      "candidates": 5,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "shoppers",
+      "condition": "RAG",
+      "structure_passed": true,
+      "candidates": 5,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "shoppers",
+      "condition": "FULLDOC",
+      "structure_passed": true,
+      "candidates": 5,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "magic",
+      "condition": "RAG",
+      "structure_passed": true,
+      "candidates": 8,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "magic",
+      "condition": "FULLDOC",
+      "structure_passed": true,
+      "candidates": 9,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "acs_mobility_ca",
+      "condition": "RAG",
+      "structure_passed": true,
+      "candidates": 12,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "acs_mobility_ca",
+      "condition": "FULLDOC",
+      "structure_passed": true,
+      "candidates": 12,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "california_housing",
+      "condition": "RAG",
+      "structure_passed": true,
+      "candidates": 5,
+      "semantic_review_passed": false
+    },
+    {
+      "dataset": "california_housing",
+      "condition": "FULLDOC",
+      "structure_passed": true,
+      "candidates": 5,
+      "semantic_review_passed": false
+    }
+  ],
+  "model_load_seconds": 72.32181743578985,
+  "semantic_review_complete": false,
+  "candidate_list_frozen_for_private": false,
+  "private_generation_started": false,
+  "new_private_queries": 0,
+  "all_outputs_reported": true
+}

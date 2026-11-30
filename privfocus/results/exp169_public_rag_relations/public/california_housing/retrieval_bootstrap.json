@@ -1,0 +1,85 @@
+{
+  "method": "BM25 only; BGE-M3/RRF pending",
+  "queries": [
+    {
+      "column": "MedInc",
+      "query": "MedInc  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "sklearn_housing:000",
+          1.2329231676504893
+        ]
+      ]
+    },
+    {
+      "column": "HouseAge",
+      "query": "HouseAge  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "sklearn_housing:000",
+          1.2329231676504893
+        ]
+      ]
+    },
+    {
+      "column": "AveRooms",
+      "query": "AveRooms  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "sklearn_housing:000",
+          1.2329231676504893
+        ]
+      ]
+    },
+    {
+      "column": "AveBedrms",
+      "query": "AveBedrms  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "sklearn_housing:000",
+          1.2329231676504893
+        ]
+      ]
+    },
+    {
+      "column": "Population",
+      "query": "Population  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "sklearn_housing:000",
+          1.3973129233372212
+        ]
+      ]
+    },
+    {
+      "column": "AveOccup",
+      "query": "AveOccup  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "sklearn_housing:000",
+          1.2329231676504893
+        ]
+      ]
+    },
+    {
+      "column": "Latitude",
+      "query": "Latitude  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "sklearn_housing:000",
+          1.345007091982352
+        ]
+      ]
+    },
+    {
+      "column": "Longitude",
+      "query": "Longitude  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "sklearn_housing:000",
+          1.345007091982352
+        ]
+      ]
+    }
+  ]
+}

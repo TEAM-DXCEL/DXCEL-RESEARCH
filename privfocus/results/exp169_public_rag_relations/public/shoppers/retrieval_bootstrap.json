@@ -1,0 +1,191 @@
+{
+  "method": "BM25 only; BGE-M3/RRF pending",
+  "queries": [
+    {
+      "column": "Administrative",
+      "query": "Administrative  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          2.5631848024459876
+        ]
+      ]
+    },
+    {
+      "column": "Administrative_Duration",
+      "query": "Administrative_Duration  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          4.99717969533302
+        ]
+      ]
+    },
+    {
+      "column": "Informational",
+      "query": "Informational  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          2.5631848024459876
+        ]
+      ]
+    },
+    {
+      "column": "Informational_Duration",
+      "query": "Informational_Duration  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          4.99717969533302
+        ]
+      ]
+    },
+    {
+      "column": "ProductRelated",
+      "query": "ProductRelated  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          2.06245473110852
+        ]
+      ]
+    },
+    {
+      "column": "ProductRelated_Duration",
+      "query": "ProductRelated_Duration  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          4.496449623995553
+        ]
+      ]
+    },
+    {
+      "column": "BounceRates",
+      "query": "BounceRates  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          1.8210618212913965
+        ]
+      ]
+    },
+    {
+      "column": "ExitRates",
+      "query": "ExitRates  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          1.8210618212913965
+        ]
+      ]
+    },
+    {
+      "column": "PageValues",
+      "query": "PageValues  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          1.8210618212913965
+        ]
+      ]
+    },
+    {
+      "column": "SpecialDay",
+      "query": "SpecialDay  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          1.8210618212913965
+        ]
+      ]
+    },
+    {
+      "column": "Month",
+      "query": "Month  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          2.238482910741216
+        ]
+      ]
+    },
+    {
+      "column": "OperatingSystems",
+      "query": "OperatingSystems  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          1.8210618212913965
+        ]
+      ]
+    },
+    {
+      "column": "Browser",
+      "query": "Browser  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          2.238482910741216
+        ]
+      ]
+    },
+    {
+      "column": "Region",
+      "query": "Region  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          1.3468482729489066
+        ],
+        [
+          "uci468_variables:002",
+          0.9403529764975365
+        ]
+      ]
+    },
+    {
+      "column": "TrafficType",
+      "query": "TrafficType  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:002",
+          1.9623799692474408
+        ],
+        [
+          "uci468_variables:001",
+          0.9105309106456982
+        ]
+      ]
+    },
+    {
+      "column": "VisitorType",
+      "query": "VisitorType  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:002",
+          1.9623799692474408
+        ],
+        [
+          "uci468_variables:001",
+          0.9105309106456982
+        ]
+      ]
+    },
+    {
+      "column": "Weekend",
+      "query": "Weekend  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "uci468_variables:001",
+          1.3468482729489066
+        ],
+        [
+          "uci468_variables:002",
+          0.9403529764975365
+        ]
+      ]
+    }
+  ]
+}

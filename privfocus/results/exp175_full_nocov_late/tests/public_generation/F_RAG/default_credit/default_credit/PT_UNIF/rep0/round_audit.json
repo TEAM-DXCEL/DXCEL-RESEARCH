@@ -1,0 +1,53 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "PAY_AMT3",
+   "PAY_AMT5"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 25.670034259399827,
+  "selection_rho": 8.430912816763283e-05,
+  "measurement_rho": 0.0007587821535086956,
+  "rho_used": 0.019053862965885023,
+  "dp_model_change": 1429.197021484375,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "BILL_AMT3",
+   "PAY_AMT5"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 25.670034259399827,
+  "selection_rho": 8.430912816763283e-05,
+  "measurement_rho": 0.0007587821535086956,
+  "rho_used": 0.01989695424756135,
+  "dp_model_change": 1332.5206298828125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "BILL_AMT6",
+   "PAY_AMT3"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 24.475417330990446,
+  "selection_rho": 9.274004098439594e-05,
+  "measurement_rho": 0.0008346603688595633,
+  "rho_used": 0.02082435465740531,
+  "dp_model_change": 1647.100830078125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

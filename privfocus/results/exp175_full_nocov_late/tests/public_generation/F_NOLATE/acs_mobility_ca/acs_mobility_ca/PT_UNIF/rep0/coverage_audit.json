@@ -1,0 +1,69 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "WKHP",
+   "PINCP"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [],
+  "strength": 0.0,
+  "candidates": 234,
+  "cliques": 231,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "WKHP",
+   "JWMNP"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "PINCP",
+   "WKHP"
+  ],
+  "strength": 0.0,
+  "candidates": 234,
+  "cliques": 231,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 3,
+  "clique": [
+   "JWMNP",
+   "PINCP"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "JWMNP",
+   "PINCP",
+   "WKHP"
+  ],
+  "strength": 0.0,
+  "candidates": 234,
+  "cliques": 231,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 4,
+  "clique": [
+   "AGEP",
+   "PINCP"
+  ],
+  "level": null,
+  "bonus": 0.0,
+  "covered_before": [
+   "JWMNP",
+   "PINCP",
+   "WKHP"
+  ],
+  "strength": 0.0,
+  "candidates": 234,
+  "cliques": 231,
+  "exact_scores_saved": false
+ }
+]

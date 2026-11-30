@@ -1,0 +1,243 @@
+{
+  "created_kst": "2026-11-23T21:07:32.170158+09:00",
+  "source": "/home/youngseok3/Dxcel/결과표(new)/7개데이터셋_통합비교_최종.md",
+  "source_sha256": "cd4614f7dce4b2cb692d1ee68c23313acc8381190c703107bdd50d0c340fdbc0",
+  "source_modified": false,
+  "model_name": "PrivFocus",
+  "model_condition": "EXP175 F_RAG",
+  "models": [
+    "AIM",
+    "Tab-PE",
+    "PrivPGD",
+    "PrivFocus"
+  ],
+  "datasets": [
+    "Adult",
+    "Default Credit",
+    "Bank Marketing",
+    "Online Shoppers",
+    "MAGIC",
+    "ACS Mobility · California",
+    "California Housing"
+  ],
+  "pages": 4,
+  "plotted_points": 168,
+  "mean_and_sample_sd": true,
+  "uses_displayed_MD_precision": true,
+  "privacy_full_release_only": true,
+  "HG_included": false,
+  "red_border": "best displayed mean among these4; MIA max AUC distance to0.5; no significance claim",
+  "highlights": [
+    {
+      "dataset": "Adult",
+      "metric": "XGB PR-AUC · 공통 N ↑",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Adult",
+      "metric": "1-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Adult",
+      "metric": "3-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Adult",
+      "metric": "Spearman 오차 ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Adult",
+      "metric": "MIA 최대 AUC · 공개본 →0.5",
+      "PrivFocus_best_mean": false
+    },
+    {
+      "dataset": "Adult",
+      "metric": "MIA A2 TPR@FPR 1% · 공개본 ↓",
+      "PrivFocus_best_mean": false
+    },
+    {
+      "dataset": "Default Credit",
+      "metric": "XGB PR-AUC · 공통 N ↑",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Default Credit",
+      "metric": "1-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Default Credit",
+      "metric": "3-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Default Credit",
+      "metric": "Spearman 오차 ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Default Credit",
+      "metric": "MIA 최대 AUC · 공개본 →0.5",
+      "PrivFocus_best_mean": false
+    },
+    {
+      "dataset": "Default Credit",
+      "metric": "MIA A2 TPR@FPR 1% · 공개본 ↓",
+      "PrivFocus_best_mean": false
+    },
+    {
+      "dataset": "Bank Marketing",
+      "metric": "XGB PR-AUC · 공통 N ↑",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Bank Marketing",
+      "metric": "1-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Bank Marketing",
+      "metric": "3-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Bank Marketing",
+      "metric": "Spearman 오차 ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Bank Marketing",
+      "metric": "MIA 최대 AUC · 공개본 →0.5",
+      "PrivFocus_best_mean": false
+    },
+    {
+      "dataset": "Bank Marketing",
+      "metric": "MIA A2 TPR@FPR 1% · 공개본 ↓",
+      "PrivFocus_best_mean": false
+    },
+    {
+      "dataset": "Online Shoppers",
+      "metric": "XGB PR-AUC · 공통 N ↑",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Online Shoppers",
+      "metric": "1-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Online Shoppers",
+      "metric": "3-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Online Shoppers",
+      "metric": "Spearman 오차 ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "Online Shoppers",
+      "metric": "MIA 최대 AUC · 공개본 →0.5",
+      "PrivFocus_best_mean": false
+    },
+    {
+      "dataset": "Online Shoppers",
+      "metric": "MIA A2 TPR@FPR 1% · 공개본 ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "MAGIC",
+      "metric": "XGB PR-AUC · 공통 N ↑",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "MAGIC",
+      "metric": "1-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "MAGIC",
+      "metric": "3-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "MAGIC",
+      "metric": "Spearman 오차 ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "MAGIC",
+      "metric": "MIA 최대 AUC · 공개본 →0.5",
+      "PrivFocus_best_mean": false
+    },
+    {
+      "dataset": "MAGIC",
+      "metric": "MIA A2 TPR@FPR 1% · 공개본 ↓",
+      "PrivFocus_best_mean": false
+    },
+    {
+      "dataset": "ACS Mobility · California",
+      "metric": "XGB PR-AUC · 공통 N ↑",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "ACS Mobility · California",
+      "metric": "1-way WD ↓",
+      "PrivFocus_best_mean": false
+    },
+    {
+      "dataset": "ACS Mobility · California",
+      "metric": "3-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "ACS Mobility · California",
+      "metric": "Spearman 오차 ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "ACS Mobility · California",
+      "metric": "MIA 최대 AUC · 공개본 →0.5",
+      "PrivFocus_best_mean": false
+    },
+    {
+      "dataset": "ACS Mobility · California",
+      "metric": "MIA A2 TPR@FPR 1% · 공개본 ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "California Housing",
+      "metric": "XGB RMSE · 공통 N ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "California Housing",
+      "metric": "1-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "California Housing",
+      "metric": "3-way WD ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "California Housing",
+      "metric": "Spearman 오차 ↓",
+      "PrivFocus_best_mean": true
+    },
+    {
+      "dataset": "California Housing",
+      "metric": "MIA 최대 AUC · 공개본 →0.5",
+      "PrivFocus_best_mean": false
+    },
+    {
+      "dataset": "California Housing",
+      "metric": "MIA A2 TPR@FPR 1% · 공개본 ↓",
+      "PrivFocus_best_mean": false
+    }
+  ],
+  "pdf": "/home/youngseok3/Dxcel/results/exp175_full_nocov_late/visualization_privfocus_20261123/PrivFocus_EXP175_baseline_comparison.pdf"
+}

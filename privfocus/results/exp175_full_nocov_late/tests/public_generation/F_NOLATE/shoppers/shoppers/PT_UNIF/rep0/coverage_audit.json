@@ -1,0 +1,33 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "BounceRates",
+   "ExitRates"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [],
+  "strength": 0.0,
+  "candidates": 261,
+  "cliques": 171,
+  "exact_scores_saved": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "Administrative_Duration",
+   "Informational_Duration"
+  ],
+  "level": 8,
+  "bonus": 0.0,
+  "covered_before": [
+   "BounceRates",
+   "ExitRates"
+  ],
+  "strength": 0.0,
+  "candidates": 261,
+  "cliques": 171,
+  "exact_scores_saved": false
+ }
+]

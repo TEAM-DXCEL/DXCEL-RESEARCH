@@ -1,0 +1,267 @@
+{
+ "events": [
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 2
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 18
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 4
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 3
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 6
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 2
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 2
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 9
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 2
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 5
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 9
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 5
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 4
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 2
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 2
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 24
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 7
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 9
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 2
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 10
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "initial_1way",
+   "sigma": 24.143692562377367,
+   "cells": 16
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 9.530597097210668e-05,
+   "phase": "aim",
+   "epsilon": 0.027612456750112865,
+   "sensitivity": 40.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0008577537387489601,
+   "phase": "aim",
+   "sigma": 24.143692562377367,
+   "cells": 56
+  },
+  {
+   "operation": "exponential_selection",
+   "rho": 0.0001858466433956079,
+   "phase": "aim",
+   "epsilon": 0.03855869742567639,
+   "sensitivity": 40.0
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 0.0016726197905604714,
+   "phase": "aim",
+   "sigma": 17.289657358153665,
+   "cells": 64
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 9.133488884826889e-05,
+   "phase": "late_pairs",
+   "sigma": 73.98891349327857,
+   "cells": 4
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 9.133488884826889e-05,
+   "phase": "late_pairs",
+   "sigma": 73.98891349327857,
+   "cells": 4
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 9.133488884826889e-05,
+   "phase": "late_pairs",
+   "sigma": 73.98891349327857,
+   "cells": 4
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 9.133488884826889e-05,
+   "phase": "late_pairs",
+   "sigma": 73.98891349327857,
+   "cells": 60
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 9.133488884826889e-05,
+   "phase": "late_pairs",
+   "sigma": 73.98891349327857,
+   "cells": 54
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 9.133488884826889e-05,
+   "phase": "late_pairs",
+   "sigma": 73.98891349327857,
+   "cells": 54
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 9.133488884826889e-05,
+   "phase": "late_pairs",
+   "sigma": 73.98891349327857,
+   "cells": 384
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 9.133488884826889e-05,
+   "phase": "late_pairs",
+   "sigma": 73.98891349327857,
+   "cells": 96
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 9.133488884826889e-05,
+   "phase": "late_pairs",
+   "sigma": 73.98891349327857,
+   "cells": 144
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 9.133488884826889e-05,
+   "phase": "late_pairs",
+   "sigma": 73.98891349327857,
+   "cells": 64
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 9.133488884826889e-05,
+   "phase": "late_pairs",
+   "sigma": 73.98891349327857,
+   "cells": 32
+  },
+  {
+   "operation": "gaussian_histogram",
+   "rho": 9.133488884826889e-05,
+   "phase": "late_pairs",
+   "sigma": 73.98891349327857,
+   "cells": 48
+  }
+ ],
+ "rho_debited_upper_bound": 0.021920373323584524,
+ "rho_budget": 0.021920373323584534,
+ "updated_kst": "2026-11-21T20:54:13.593657+09:00",
+ "private_seed_or_counts_saved": false
+}

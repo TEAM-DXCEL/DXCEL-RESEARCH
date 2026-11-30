@@ -1,0 +1,20 @@
+{
+ "Administrative": 18,
+ "Administrative_Duration": 28,
+ "Informational": 17,
+ "Informational_Duration": 32,
+ "ProductRelated": 29,
+ "ProductRelated_Duration": 23,
+ "BounceRates": 22,
+ "ExitRates": 32,
+ "PageValues": 20,
+ "SpecialDay": 32,
+ "Month": 12,
+ "OperatingSystems": 8,
+ "Browser": 13,
+ "Region": 9,
+ "TrafficType": 20,
+ "VisitorType": 3,
+ "Weekend": 2,
+ "Revenue": 2
+}

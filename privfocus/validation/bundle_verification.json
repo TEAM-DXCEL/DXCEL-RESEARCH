@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "publication_files": 2544,
+  "frozen_source_files": 161,
+  "runs": {
+    "generation": 70,
+    "evaluation": 140
+  },
+  "scope": "hashes / source parsing / persisted accounting / completion only; no private reads or new training"
+}

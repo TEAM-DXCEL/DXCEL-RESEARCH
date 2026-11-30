@@ -1,0 +1,11 @@
+{
+ "round": 58,
+ "rho_used": 0.021920373323584534,
+ "rho_budget": 0.021920373323584534,
+ "clique": [
+  "month",
+  "campaign"
+ ],
+ "stage": "aim",
+ "updated_kst": "2026-11-22T04:54:18+09:00"
+}

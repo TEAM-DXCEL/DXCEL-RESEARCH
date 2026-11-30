@@ -1,0 +1,23 @@
+{
+ "passed": true,
+ "rows": 40000,
+ "columns": 13,
+ "special_cells": {
+  "capital-gain": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 36759,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  },
+  "capital-loss": {
+   "atoms": [
+    0.0
+   ],
+   "special_rows": 38170,
+   "collisions_moved": 0,
+   "collisions_left": 0
+  }
+ }
+}

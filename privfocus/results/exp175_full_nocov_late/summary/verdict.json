@@ -1,0 +1,1385 @@
+{
+ "labels": {
+  "Q1 F_RAG vs FULL (PT_UNIF)": "0/1/20 R2",
+  "Q2 F_NOLATE vs F_RAG (PT_UNIF)": "1/1/19 R2",
+  "Q3 F_NOLATE vs FULL (PT_UNIF)": "2/0/19 R1",
+  "Q4a F_RAG vs PT32 (PT_UNIF)": "11/3/7 R2",
+  "Q4b F_NOLATE vs PT32 (PT_UNIF)": "11/1/9 R1",
+  "Q1 F_RAG vs FULL (PT_MID)": "0/1/20 R2",
+  "Q2 F_NOLATE vs F_RAG (PT_MID)": "1/0/20 R1",
+  "Q3 F_NOLATE vs FULL (PT_MID)": "2/0/19 R1",
+  "Q4a F_RAG vs PT32 (PT_MID)": "11/4/6 R2",
+  "Q4b F_NOLATE vs PT32 (PT_MID)": "11/2/8 R1"
+ },
+ "decision": {
+  "Q1_adopt_F_RAG_over_FULL": true,
+  "Q3_adopt_F_NOLATE_over_FULL": true,
+  "Q2_LATE": "not decided (R2): user decision",
+  "final": "user decision (F_RAG or F_NOLATE)"
+ },
+ "comparisons": {
+  "Q1 F_RAG vs FULL (PT_UNIF)": {
+   "better": 0,
+   "worse": 1,
+   "indistinct": 20,
+   "label": "R2",
+   "cells": {
+    "acs_mobility_ca|xgb_cn": {
+     "diff": -0.0027704546946087927,
+     "lo": -0.0052146488802067344,
+     "hi": -0.000246210096028987,
+     "result": "worse"
+    },
+    "acs_mobility_ca|wsd3": {
+     "diff": -0.0011525951204524251,
+     "lo": -0.0028434439585651797,
+     "hi": 0.0006179250713148065,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|spear": {
+     "diff": 0.0012503582674907865,
+     "lo": -0.013726651653141833,
+     "hi": 0.016905834697763963,
+     "result": "indistinct"
+    },
+    "default_credit|xgb_cn": {
+     "diff": 0.006046760225162262,
+     "lo": -0.004942303666395367,
+     "hi": 0.015526193427026411,
+     "result": "indistinct"
+    },
+    "default_credit|wsd3": {
+     "diff": -0.0031232254595864872,
+     "lo": -0.01133614344581367,
+     "hi": 0.005345057863519083,
+     "result": "indistinct"
+    },
+    "default_credit|spear": {
+     "diff": 0.0028125215042509866,
+     "lo": -0.011438121694604718,
+     "hi": 0.01690637863678872,
+     "result": "indistinct"
+    },
+    "bank_marketing|xgb_cn": {
+     "diff": 0.0048337115451975166,
+     "lo": -0.004822201930800774,
+     "hi": 0.01459565904876367,
+     "result": "indistinct"
+    },
+    "bank_marketing|wsd3": {
+     "diff": 0.0005944846975701815,
+     "lo": -0.008473850130285124,
+     "hi": 0.009415526947864048,
+     "result": "indistinct"
+    },
+    "bank_marketing|spear": {
+     "diff": 0.000273639959205485,
+     "lo": -0.006866529493181736,
+     "hi": 0.006991020313330185,
+     "result": "indistinct"
+    },
+    "adult|xgb_cn": {
+     "diff": 0.0023802909094147173,
+     "lo": -0.00494449212264503,
+     "hi": 0.009793336064992483,
+     "result": "indistinct"
+    },
+    "adult|wsd3": {
+     "diff": -0.0008998654715021495,
+     "lo": -0.006184072895466901,
+     "hi": 0.004747933256170979,
+     "result": "indistinct"
+    },
+    "adult|spear": {
+     "diff": -0.0016409985334814164,
+     "lo": -0.004369696749091907,
+     "hi": 0.0007295849221427635,
+     "result": "indistinct"
+    },
+    "shoppers|xgb_cn": {
+     "diff": 0.028561894266875054,
+     "lo": -0.008987227041957058,
+     "hi": 0.059395625553603906,
+     "result": "indistinct"
+    },
+    "shoppers|wsd3": {
+     "diff": -0.026156523768878726,
+     "lo": -0.21658624325466264,
+     "hi": 0.16248969423498807,
+     "result": "indistinct"
+    },
+    "shoppers|spear": {
+     "diff": 0.0037416016305639316,
+     "lo": -0.005579780695668899,
+     "hi": 0.013552169715826302,
+     "result": "indistinct"
+    },
+    "magic|xgb_cn": {
+     "diff": -0.0027096151569159233,
+     "lo": -0.005786818212359343,
+     "hi": 0.00040623972620030673,
+     "result": "indistinct"
+    },
+    "magic|wsd3": {
+     "diff": 0.0027453523465440846,
+     "lo": -0.0029069038212123804,
+     "hi": 0.009088378386957006,
+     "result": "indistinct"
+    },
+    "magic|spear": {
+     "diff": -4.188105667258385e-05,
+     "lo": -0.004338174157543653,
+     "hi": 0.0037194042936543148,
+     "result": "indistinct"
+    },
+    "california_housing|xgb_rmse": {
+     "diff": -0.006359782615432241,
+     "lo": -0.024093751670645425,
+     "hi": 0.011911868781320863,
+     "result": "indistinct"
+    },
+    "california_housing|wsd3": {
+     "diff": -0.6384838583801185,
+     "lo": -1.883013341873169,
+     "hi": 0.5375166911716407,
+     "result": "indistinct"
+    },
+    "california_housing|spear": {
+     "diff": -0.006099416664622541,
+     "lo": -0.013041401358444263,
+     "hi": 0.0014193995680421795,
+     "result": "indistinct"
+    }
+   }
+  },
+  "Q2 F_NOLATE vs F_RAG (PT_UNIF)": {
+   "better": 1,
+   "worse": 1,
+   "indistinct": 19,
+   "label": "R2",
+   "cells": {
+    "acs_mobility_ca|xgb_cn": {
+     "diff": 0.002014634270713578,
+     "lo": -0.0005757621121370959,
+     "hi": 0.004489302894793407,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|wsd3": {
+     "diff": 0.0010354058755010428,
+     "lo": -0.0029040995687354895,
+     "hi": 0.0045693710265904955,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|spear": {
+     "diff": -0.001215410983528082,
+     "lo": -0.01755594053928145,
+     "hi": 0.014757876240075454,
+     "result": "indistinct"
+    },
+    "default_credit|xgb_cn": {
+     "diff": 0.004518088905431705,
+     "lo": -0.004047582164061758,
+     "hi": 0.015006276937199246,
+     "result": "indistinct"
+    },
+    "default_credit|wsd3": {
+     "diff": 0.0030312673827280062,
+     "lo": -0.00867790485214497,
+     "hi": 0.01673068451630823,
+     "result": "indistinct"
+    },
+    "default_credit|spear": {
+     "diff": -0.003596853497539007,
+     "lo": -0.014369861986111496,
+     "hi": 0.00881485880331219,
+     "result": "indistinct"
+    },
+    "bank_marketing|xgb_cn": {
+     "diff": -0.010463234013737388,
+     "lo": -0.021012321837103,
+     "hi": -0.0005831498919674239,
+     "result": "worse"
+    },
+    "bank_marketing|wsd3": {
+     "diff": 0.00034965644296207354,
+     "lo": -0.007149283904460972,
+     "hi": 0.00792953407114917,
+     "result": "indistinct"
+    },
+    "bank_marketing|spear": {
+     "diff": -0.0017281370734901838,
+     "lo": -0.008431463116615611,
+     "hi": 0.0048824826726129094,
+     "result": "indistinct"
+    },
+    "adult|xgb_cn": {
+     "diff": 0.0013172041781942534,
+     "lo": -0.005428375938994317,
+     "hi": 0.007880770898201276,
+     "result": "indistinct"
+    },
+    "adult|wsd3": {
+     "diff": 0.00023050241058588522,
+     "lo": -0.00602503081357815,
+     "hi": 0.00623381431668979,
+     "result": "indistinct"
+    },
+    "adult|spear": {
+     "diff": 0.0008259927808139875,
+     "lo": -0.0024263464519665365,
+     "hi": 0.0037908553868525596,
+     "result": "indistinct"
+    },
+    "shoppers|xgb_cn": {
+     "diff": -0.0012298882257087973,
+     "lo": -0.019306034352148508,
+     "hi": 0.01621918876730769,
+     "result": "indistinct"
+    },
+    "shoppers|wsd3": {
+     "diff": -0.03321160100034071,
+     "lo": -0.18543536094714608,
+     "hi": 0.1105423723321445,
+     "result": "indistinct"
+    },
+    "shoppers|spear": {
+     "diff": 0.0034302652359133323,
+     "lo": -0.001049137632092295,
+     "hi": 0.008080207680037976,
+     "result": "indistinct"
+    },
+    "magic|xgb_cn": {
+     "diff": 0.0014209316866442556,
+     "lo": -0.000615947820645002,
+     "hi": 0.00355153141404132,
+     "result": "indistinct"
+    },
+    "magic|wsd3": {
+     "diff": -0.0008169518762560016,
+     "lo": -0.006812205536594862,
+     "hi": 0.004369965278945059,
+     "result": "indistinct"
+    },
+    "magic|spear": {
+     "diff": -0.0008836892772416949,
+     "lo": -0.005381431870948479,
+     "hi": 0.004111037689406169,
+     "result": "indistinct"
+    },
+    "california_housing|xgb_rmse": {
+     "diff": 0.007424533535472011,
+     "lo": -0.013767938953490036,
+     "hi": 0.028823967579517582,
+     "result": "indistinct"
+    },
+    "california_housing|wsd3": {
+     "diff": -0.9575576904374342,
+     "lo": -1.6112674040449566,
+     "hi": -0.40239296504867195,
+     "result": "better"
+    },
+    "california_housing|spear": {
+     "diff": 0.0015546774173358507,
+     "lo": -0.008140053875683138,
+     "hi": 0.011568607951486157,
+     "result": "indistinct"
+    }
+   }
+  },
+  "Q3 F_NOLATE vs FULL (PT_UNIF)": {
+   "better": 2,
+   "worse": 0,
+   "indistinct": 19,
+   "label": "R1",
+   "cells": {
+    "acs_mobility_ca|xgb_cn": {
+     "diff": -0.0007558204238952149,
+     "lo": -0.003243511712805161,
+     "hi": 0.0016714948922943278,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|wsd3": {
+     "diff": -0.00011718924495138228,
+     "lo": -0.004228996213036122,
+     "hi": 0.0036957801997741456,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|spear": {
+     "diff": 3.4947283962704495e-05,
+     "lo": -0.01528899422918464,
+     "hi": 0.015429032049375006,
+     "result": "indistinct"
+    },
+    "default_credit|xgb_cn": {
+     "diff": 0.010564849130593967,
+     "lo": 0.002609594597492043,
+     "hi": 0.01916623787662569,
+     "result": "better"
+    },
+    "default_credit|wsd3": {
+     "diff": -9.195807685848101e-05,
+     "lo": -0.010868019946141484,
+     "hi": 0.01348428623466627,
+     "result": "indistinct"
+    },
+    "default_credit|spear": {
+     "diff": -0.0007843319932880205,
+     "lo": -0.016876160883336135,
+     "hi": 0.016269906457607203,
+     "result": "indistinct"
+    },
+    "bank_marketing|xgb_cn": {
+     "diff": -0.0056295224685398715,
+     "lo": -0.016376541035083014,
+     "hi": 0.0048028991340438405,
+     "result": "indistinct"
+    },
+    "bank_marketing|wsd3": {
+     "diff": 0.000944141140532255,
+     "lo": -0.006888410326439458,
+     "hi": 0.008449863897394792,
+     "result": "indistinct"
+    },
+    "bank_marketing|spear": {
+     "diff": -0.0014544971142846988,
+     "lo": -0.008839301482860136,
+     "hi": 0.005159381290486445,
+     "result": "indistinct"
+    },
+    "adult|xgb_cn": {
+     "diff": 0.0036974950876089707,
+     "lo": -0.0024588167077236323,
+     "hi": 0.009853828838285688,
+     "result": "indistinct"
+    },
+    "adult|wsd3": {
+     "diff": -0.0006693630609162643,
+     "lo": -0.006563010895871613,
+     "hi": 0.005358766504827646,
+     "result": "indistinct"
+    },
+    "adult|spear": {
+     "diff": -0.000815005752667429,
+     "lo": -0.004101602591720051,
+     "hi": 0.0020050434371101005,
+     "result": "indistinct"
+    },
+    "shoppers|xgb_cn": {
+     "diff": 0.027332006041166257,
+     "lo": -0.01283687731981147,
+     "hi": 0.06183977975737439,
+     "result": "indistinct"
+    },
+    "shoppers|wsd3": {
+     "diff": -0.05936812476921943,
+     "lo": -0.1932534264801315,
+     "hi": 0.07588433923363223,
+     "result": "indistinct"
+    },
+    "shoppers|spear": {
+     "diff": 0.007171866866477264,
+     "lo": -0.0018281643481109638,
+     "hi": 0.016869148701129082,
+     "result": "indistinct"
+    },
+    "magic|xgb_cn": {
+     "diff": -0.0012886834702716676,
+     "lo": -0.003983222704342482,
+     "hi": 0.0015624713858919735,
+     "result": "indistinct"
+    },
+    "magic|wsd3": {
+     "diff": 0.001928400470288083,
+     "lo": -0.002315646943776506,
+     "hi": 0.006877886492558459,
+     "result": "indistinct"
+    },
+    "magic|spear": {
+     "diff": -0.0009255703339142787,
+     "lo": -0.004195575526210062,
+     "hi": 0.002464542703309515,
+     "result": "indistinct"
+    },
+    "california_housing|xgb_rmse": {
+     "diff": 0.0010647509200397698,
+     "lo": -0.021666471738265747,
+     "hi": 0.024368326318495278,
+     "result": "indistinct"
+    },
+    "california_housing|wsd3": {
+     "diff": -1.5960415488175528,
+     "lo": -2.7216432696624104,
+     "hi": -0.5174315747047046,
+     "result": "better"
+    },
+    "california_housing|spear": {
+     "diff": -0.00454473924728669,
+     "lo": -0.013793040118607845,
+     "hi": 0.005317514721572231,
+     "result": "indistinct"
+    }
+   }
+  },
+  "Q4a F_RAG vs PT32 (PT_UNIF)": {
+   "better": 11,
+   "worse": 3,
+   "indistinct": 7,
+   "label": "R2",
+   "cells": {
+    "acs_mobility_ca|xgb_cn": {
+     "diff": -0.004095854642654273,
+     "lo": -0.006533685875238179,
+     "hi": -0.0018200495643288998,
+     "result": "worse"
+    },
+    "acs_mobility_ca|wsd3": {
+     "diff": 0.002298138199322626,
+     "lo": 0.0010300898078566822,
+     "hi": 0.00364511294541573,
+     "result": "worse"
+    },
+    "acs_mobility_ca|spear": {
+     "diff": -0.029627890885665177,
+     "lo": -0.04535810307228005,
+     "hi": -0.01032008351105538,
+     "result": "better"
+    },
+    "default_credit|xgb_cn": {
+     "diff": 0.028070729161092767,
+     "lo": 0.01783140067412193,
+     "hi": 0.036008549263088614,
+     "result": "better"
+    },
+    "default_credit|wsd3": {
+     "diff": -0.016944410586972616,
+     "lo": -0.025903193524880096,
+     "hi": -0.007273561559089224,
+     "result": "better"
+    },
+    "default_credit|spear": {
+     "diff": -0.1348969752464249,
+     "lo": -0.14633257858476809,
+     "hi": -0.1228348342268864,
+     "result": "better"
+    },
+    "bank_marketing|xgb_cn": {
+     "diff": -0.0037626685221813783,
+     "lo": -0.013358625939470462,
+     "hi": 0.007246290426752211,
+     "result": "indistinct"
+    },
+    "bank_marketing|wsd3": {
+     "diff": -0.0058165321917183835,
+     "lo": -0.013989547514548745,
+     "hi": 0.002582021020439089,
+     "result": "indistinct"
+    },
+    "bank_marketing|spear": {
+     "diff": -0.01136935044648852,
+     "lo": -0.01690634250840571,
+     "hi": -0.005376910843417745,
+     "result": "better"
+    },
+    "adult|xgb_cn": {
+     "diff": 0.006523736085631948,
+     "lo": -2.034129806020021e-05,
+     "hi": 0.012971226156705495,
+     "result": "indistinct"
+    },
+    "adult|wsd3": {
+     "diff": -0.0005192459354034576,
+     "lo": -0.0059026850483779566,
+     "hi": 0.005096313915713557,
+     "result": "indistinct"
+    },
+    "adult|spear": {
+     "diff": -0.0032636077440501912,
+     "lo": -0.006618172859358597,
+     "hi": 0.00012261911683758057,
+     "result": "indistinct"
+    },
+    "shoppers|xgb_cn": {
+     "diff": 0.10324278546331789,
+     "lo": 0.08185481583540521,
+     "hi": 0.12562294096579762,
+     "result": "better"
+    },
+    "shoppers|wsd3": {
+     "diff": 0.0032579465373450134,
+     "lo": -0.19398699456613575,
+     "hi": 0.1937731209864387,
+     "result": "indistinct"
+    },
+    "shoppers|spear": {
+     "diff": -0.2134720545937924,
+     "lo": -0.2199692382132017,
+     "hi": -0.20783153514419003,
+     "result": "better"
+    },
+    "magic|xgb_cn": {
+     "diff": -0.0010409826924787646,
+     "lo": -0.005110030876863581,
+     "hi": 0.0026580096390634855,
+     "result": "indistinct"
+    },
+    "magic|wsd3": {
+     "diff": -0.021212067882778345,
+     "lo": -0.029019760983529205,
+     "hi": -0.013486198531248628,
+     "result": "better"
+    },
+    "magic|spear": {
+     "diff": -0.13999530279448702,
+     "lo": -0.14667103435464596,
+     "hi": -0.13372336431983656,
+     "result": "better"
+    },
+    "california_housing|xgb_rmse": {
+     "diff": -0.3148041887958518,
+     "lo": -0.4441210460338637,
+     "hi": -0.18751069129016296,
+     "result": "better"
+    },
+    "california_housing|wsd3": {
+     "diff": 1.0634511144906402,
+     "lo": 0.4301568139772499,
+     "hi": 1.7128325645148321,
+     "result": "worse"
+    },
+    "california_housing|spear": {
+     "diff": -0.08564752943246443,
+     "lo": -0.0934186138091665,
+     "hi": -0.07818189540635342,
+     "result": "better"
+    }
+   }
+  },
+  "Q4b F_NOLATE vs PT32 (PT_UNIF)": {
+   "better": 11,
+   "worse": 1,
+   "indistinct": 9,
+   "label": "R1",
+   "cells": {
+    "acs_mobility_ca|xgb_cn": {
+     "diff": -0.002081220371940695,
+     "lo": -0.004471331310136462,
+     "hi": 4.1014963186203346e-05,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|wsd3": {
+     "diff": 0.003333544074823669,
+     "lo": -0.0006572106263983345,
+     "hi": 0.006924650312186163,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|spear": {
+     "diff": -0.03084330186919326,
+     "lo": -0.04646237572280171,
+     "hi": -0.012445582164736173,
+     "result": "better"
+    },
+    "default_credit|xgb_cn": {
+     "diff": 0.03258881806652447,
+     "lo": 0.02607607345452123,
+     "hi": 0.039230102832122964,
+     "result": "better"
+    },
+    "default_credit|wsd3": {
+     "diff": -0.01391314320424461,
+     "lo": -0.025521680365624657,
+     "hi": 0.00023918666530765888,
+     "result": "indistinct"
+    },
+    "default_credit|spear": {
+     "diff": -0.13849382874396393,
+     "lo": -0.15171438973161416,
+     "hi": -0.12331168913104186,
+     "result": "better"
+    },
+    "bank_marketing|xgb_cn": {
+     "diff": -0.014225902535918766,
+     "lo": -0.024963056027070787,
+     "hi": -0.0025480606951112637,
+     "result": "worse"
+    },
+    "bank_marketing|wsd3": {
+     "diff": -0.00546687574875631,
+     "lo": -0.012087491632543322,
+     "hi": 0.0009907067541519642,
+     "result": "indistinct"
+    },
+    "bank_marketing|spear": {
+     "diff": -0.013097487519978704,
+     "lo": -0.018732988108077196,
+     "hi": -0.007402758368958871,
+     "result": "better"
+    },
+    "adult|xgb_cn": {
+     "diff": 0.007840940263826202,
+     "lo": 0.0028624961126306634,
+     "hi": 0.012599065517791844,
+     "result": "better"
+    },
+    "adult|wsd3": {
+     "diff": -0.00028874352481757237,
+     "lo": -0.006430180774377181,
+     "hi": 0.005913692209932656,
+     "result": "indistinct"
+    },
+    "adult|spear": {
+     "diff": -0.0024376149632362037,
+     "lo": -0.006325902581457099,
+     "hi": 0.001193181356184625,
+     "result": "indistinct"
+    },
+    "shoppers|xgb_cn": {
+     "diff": 0.10201289723760909,
+     "lo": 0.0759279114630814,
+     "hi": 0.12829967150675115,
+     "result": "better"
+    },
+    "shoppers|wsd3": {
+     "diff": -0.029953654462995694,
+     "lo": -0.18049977280598603,
+     "hi": 0.08746094558549312,
+     "result": "indistinct"
+    },
+    "shoppers|spear": {
+     "diff": -0.21004178935787907,
+     "lo": -0.21651954002384124,
+     "hi": -0.2046499870189818,
+     "result": "better"
+    },
+    "magic|xgb_cn": {
+     "diff": 0.000379948994165491,
+     "lo": -0.0031961422972401924,
+     "hi": 0.0037214482163450296,
+     "result": "indistinct"
+    },
+    "magic|wsd3": {
+     "diff": -0.022029019759034346,
+     "lo": -0.028899716661652537,
+     "hi": -0.015617478644979206,
+     "result": "better"
+    },
+    "magic|spear": {
+     "diff": -0.14087899207172871,
+     "lo": -0.1469850084846665,
+     "hi": -0.13496377074314142,
+     "result": "better"
+    },
+    "california_housing|xgb_rmse": {
+     "diff": -0.3073796552603798,
+     "lo": -0.43962736135957337,
+     "hi": -0.1795958477976849,
+     "result": "better"
+    },
+    "california_housing|wsd3": {
+     "diff": 0.1058934240532059,
+     "lo": -0.4611256227716898,
+     "hi": 0.5870299822121667,
+     "result": "indistinct"
+    },
+    "california_housing|spear": {
+     "diff": -0.08409285201512859,
+     "lo": -0.0944414689395882,
+     "hi": -0.0741490265317628,
+     "result": "better"
+    }
+   }
+  },
+  "Q1 F_RAG vs FULL (PT_MID)": {
+   "better": 0,
+   "worse": 1,
+   "indistinct": 20,
+   "label": "R2",
+   "cells": {
+    "acs_mobility_ca|xgb_cn": {
+     "diff": -0.003003226779870638,
+     "lo": -0.005674786010753446,
+     "hi": -0.0004439565361922165,
+     "result": "worse"
+    },
+    "acs_mobility_ca|wsd3": {
+     "diff": -0.0011351066307839497,
+     "lo": -0.002830485564102843,
+     "hi": 0.0006580856632414991,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|spear": {
+     "diff": 0.0013700953268427525,
+     "lo": -0.014155892839280888,
+     "hi": 0.016950558582262094,
+     "result": "indistinct"
+    },
+    "default_credit|xgb_cn": {
+     "diff": 0.0009268645890819216,
+     "lo": -0.01071904898441364,
+     "hi": 0.011486150349278695,
+     "result": "indistinct"
+    },
+    "default_credit|wsd3": {
+     "diff": -0.0029030143664317692,
+     "lo": -0.011289375050395895,
+     "hi": 0.0061580609398223796,
+     "result": "indistinct"
+    },
+    "default_credit|spear": {
+     "diff": 0.0026593546987928873,
+     "lo": -0.010037653579108406,
+     "hi": 0.01505036636522377,
+     "result": "indistinct"
+    },
+    "bank_marketing|xgb_cn": {
+     "diff": -0.002590901638815868,
+     "lo": -0.01210125000778456,
+     "hi": 0.006762974661516367,
+     "result": "indistinct"
+    },
+    "bank_marketing|wsd3": {
+     "diff": 0.0003235619838071191,
+     "lo": -0.008635890975419188,
+     "hi": 0.008884596825080984,
+     "result": "indistinct"
+    },
+    "bank_marketing|spear": {
+     "diff": 0.00025592264240272694,
+     "lo": -0.007350429810842738,
+     "hi": 0.007435409696623393,
+     "result": "indistinct"
+    },
+    "adult|xgb_cn": {
+     "diff": 0.0038667704241078793,
+     "lo": -0.009218670627281544,
+     "hi": 0.01607002229181616,
+     "result": "indistinct"
+    },
+    "adult|wsd3": {
+     "diff": -0.0009644213470715035,
+     "lo": -0.006175953400910213,
+     "hi": 0.0046501439995055485,
+     "result": "indistinct"
+    },
+    "adult|spear": {
+     "diff": -0.0017199582907676467,
+     "lo": -0.004333172495695196,
+     "hi": 0.000683621081816641,
+     "result": "indistinct"
+    },
+    "shoppers|xgb_cn": {
+     "diff": 0.03805839516690701,
+     "lo": -0.0018297294979543598,
+     "hi": 0.08725988051337508,
+     "result": "indistinct"
+    },
+    "shoppers|wsd3": {
+     "diff": -0.026601743292632707,
+     "lo": -0.21079976405706471,
+     "hi": 0.16249387465396656,
+     "result": "indistinct"
+    },
+    "shoppers|spear": {
+     "diff": 0.0036850676431455023,
+     "lo": -0.005433013363313567,
+     "hi": 0.013478472732078757,
+     "result": "indistinct"
+    },
+    "magic|xgb_cn": {
+     "diff": -0.0029444149635287076,
+     "lo": -0.007132971749557296,
+     "hi": 0.001427473204221763,
+     "result": "indistinct"
+    },
+    "magic|wsd3": {
+     "diff": 0.002781910109089812,
+     "lo": -0.002138095394918111,
+     "hi": 0.00847607083135835,
+     "result": "indistinct"
+    },
+    "magic|spear": {
+     "diff": -4.29933585316955e-05,
+     "lo": -0.00434312546692002,
+     "hi": 0.003786515243370245,
+     "result": "indistinct"
+    },
+    "california_housing|xgb_rmse": {
+     "diff": -0.000627546206332652,
+     "lo": -0.01708016800638024,
+     "hi": 0.016052558612713996,
+     "result": "indistinct"
+    },
+    "california_housing|wsd3": {
+     "diff": -0.6304594542995687,
+     "lo": -1.9695955389925324,
+     "hi": 0.603246277036183,
+     "result": "indistinct"
+    },
+    "california_housing|spear": {
+     "diff": -0.006103794101097543,
+     "lo": -0.013198945671257348,
+     "hi": 0.0014077991920514684,
+     "result": "indistinct"
+    }
+   }
+  },
+  "Q2 F_NOLATE vs F_RAG (PT_MID)": {
+   "better": 1,
+   "worse": 0,
+   "indistinct": 20,
+   "label": "R1",
+   "cells": {
+    "acs_mobility_ca|xgb_cn": {
+     "diff": 0.002172298328703026,
+     "lo": -0.0004418363502209754,
+     "hi": 0.004970958536019185,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|wsd3": {
+     "diff": 0.0010409678243969711,
+     "lo": -0.0028365882510269502,
+     "hi": 0.004536414540378361,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|spear": {
+     "diff": -0.0014097185290852035,
+     "lo": -0.019086843687912726,
+     "hi": 0.014283620386140778,
+     "result": "indistinct"
+    },
+    "default_credit|xgb_cn": {
+     "diff": 0.008114002779783358,
+     "lo": -0.002042584123467303,
+     "hi": 0.01905567237821867,
+     "result": "indistinct"
+    },
+    "default_credit|wsd3": {
+     "diff": 0.0028447866226838717,
+     "lo": -0.009017949775704418,
+     "hi": 0.01595289056491945,
+     "result": "indistinct"
+    },
+    "default_credit|spear": {
+     "diff": -0.0035901116649436557,
+     "lo": -0.012403222328251999,
+     "hi": 0.006833209876703485,
+     "result": "indistinct"
+    },
+    "bank_marketing|xgb_cn": {
+     "diff": -0.008703073235830527,
+     "lo": -0.020682000363273008,
+     "hi": 0.0033333111629859392,
+     "result": "indistinct"
+    },
+    "bank_marketing|wsd3": {
+     "diff": 0.0007967115228100161,
+     "lo": -0.00685883391840478,
+     "hi": 0.008477019400505673,
+     "result": "indistinct"
+    },
+    "bank_marketing|spear": {
+     "diff": -0.001637357546027729,
+     "lo": -0.008752836697787602,
+     "hi": 0.00542830749502822,
+     "result": "indistinct"
+    },
+    "adult|xgb_cn": {
+     "diff": 0.001406499146814788,
+     "lo": -0.012550582698435559,
+     "hi": 0.015997810398197698,
+     "result": "indistinct"
+    },
+    "adult|wsd3": {
+     "diff": 0.0003631231698624157,
+     "lo": -0.005756782385060319,
+     "hi": 0.006353630250479475,
+     "result": "indistinct"
+    },
+    "adult|spear": {
+     "diff": 0.0008736531150726756,
+     "lo": -0.0023506177389952185,
+     "hi": 0.003843634877283941,
+     "result": "indistinct"
+    },
+    "shoppers|xgb_cn": {
+     "diff": -0.00940628022988188,
+     "lo": -0.04150891347985894,
+     "hi": 0.018939463578891615,
+     "result": "indistinct"
+    },
+    "shoppers|wsd3": {
+     "diff": -0.022405911240069853,
+     "lo": -0.17964075421394618,
+     "hi": 0.12446778246736223,
+     "result": "indistinct"
+    },
+    "shoppers|spear": {
+     "diff": 0.0035199656787400363,
+     "lo": -0.0008433346062811448,
+     "hi": 0.008075407421478751,
+     "result": "indistinct"
+    },
+    "magic|xgb_cn": {
+     "diff": 0.00034606242270185383,
+     "lo": -0.0028279638088676284,
+     "hi": 0.003309062509644578,
+     "result": "indistinct"
+    },
+    "magic|wsd3": {
+     "diff": -0.0006313356502182926,
+     "lo": -0.006072363338053298,
+     "hi": 0.00441520066232802,
+     "result": "indistinct"
+    },
+    "magic|spear": {
+     "diff": -0.0008073682386791764,
+     "lo": -0.005357487268309744,
+     "hi": 0.004327514648649042,
+     "result": "indistinct"
+    },
+    "california_housing|xgb_rmse": {
+     "diff": 0.004153774474815353,
+     "lo": -0.01662920331895135,
+     "hi": 0.02521269340975028,
+     "result": "indistinct"
+    },
+    "california_housing|wsd3": {
+     "diff": -1.0108242429643521,
+     "lo": -1.619413029747958,
+     "hi": -0.5155268378502108,
+     "result": "better"
+    },
+    "california_housing|spear": {
+     "diff": 0.0014649735218199705,
+     "lo": -0.008305916062405796,
+     "hi": 0.011492899697927272,
+     "result": "indistinct"
+    }
+   }
+  },
+  "Q3 F_NOLATE vs FULL (PT_MID)": {
+   "better": 2,
+   "worse": 0,
+   "indistinct": 19,
+   "label": "R1",
+   "cells": {
+    "acs_mobility_ca|xgb_cn": {
+     "diff": -0.0008309284511676118,
+     "lo": -0.003183577816326105,
+     "hi": 0.0017147480278567634,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|wsd3": {
+     "diff": -9.413880638697858e-05,
+     "lo": -0.004189974636644675,
+     "hi": 0.003681740779226259,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|spear": {
+     "diff": -3.9623202242451e-05,
+     "lo": -0.015272899111955318,
+     "hi": 0.014947947642540572,
+     "result": "indistinct"
+    },
+    "default_credit|xgb_cn": {
+     "diff": 0.00904086736886528,
+     "lo": 0.0014660196025153532,
+     "hi": 0.016459978456047856,
+     "result": "better"
+    },
+    "default_credit|wsd3": {
+     "diff": -5.8227743747897576e-05,
+     "lo": -0.010224458200431224,
+     "hi": 0.012564792542940193,
+     "result": "indistinct"
+    },
+    "default_credit|spear": {
+     "diff": -0.0009307569661507684,
+     "lo": -0.014916341386244451,
+     "hi": 0.01374264600050734,
+     "result": "indistinct"
+    },
+    "bank_marketing|xgb_cn": {
+     "diff": -0.011293974874646395,
+     "lo": -0.022345406386395764,
+     "hi": 5.800572056086223e-05,
+     "result": "indistinct"
+    },
+    "bank_marketing|wsd3": {
+     "diff": 0.0011202735066171352,
+     "lo": -0.006870766917194441,
+     "hi": 0.008926201915693177,
+     "result": "indistinct"
+    },
+    "bank_marketing|spear": {
+     "diff": -0.001381434903625002,
+     "lo": -0.009028553355900432,
+     "hi": 0.005708635822186118,
+     "result": "indistinct"
+    },
+    "adult|xgb_cn": {
+     "diff": 0.005273269570922667,
+     "lo": -0.007424627923725113,
+     "hi": 0.01768808633309272,
+     "result": "indistinct"
+    },
+    "adult|wsd3": {
+     "diff": -0.0006012981772090878,
+     "lo": -0.0062602505035207435,
+     "hi": 0.005377381916511023,
+     "result": "indistinct"
+    },
+    "adult|spear": {
+     "diff": -0.000846305175694971,
+     "lo": -0.0041071109841418,
+     "hi": 0.0019152869482238794,
+     "result": "indistinct"
+    },
+    "shoppers|xgb_cn": {
+     "diff": 0.02865211493702513,
+     "lo": -0.021257861808379536,
+     "hi": 0.08207696881511423,
+     "result": "indistinct"
+    },
+    "shoppers|wsd3": {
+     "diff": -0.04900765453270256,
+     "lo": -0.17543749256912275,
+     "hi": 0.08079502609968073,
+     "result": "indistinct"
+    },
+    "shoppers|spear": {
+     "diff": 0.007205033321885539,
+     "lo": -0.0017650621531791753,
+     "hi": 0.01696549725998501,
+     "result": "indistinct"
+    },
+    "magic|xgb_cn": {
+     "diff": -0.0025983525408268537,
+     "lo": -0.006774985925673138,
+     "hi": 0.0015240390139884014,
+     "result": "indistinct"
+    },
+    "magic|wsd3": {
+     "diff": 0.0021505744588715195,
+     "lo": -0.0018188238165065648,
+     "hi": 0.0065368037639491755,
+     "result": "indistinct"
+    },
+    "magic|spear": {
+     "diff": -0.0008503615972108719,
+     "lo": -0.0041952973914058155,
+     "hi": 0.0026543534033213675,
+     "result": "indistinct"
+    },
+    "california_housing|xgb_rmse": {
+     "diff": 0.0035262282684827007,
+     "lo": -0.016189002741473738,
+     "hi": 0.023978093788251234,
+     "result": "indistinct"
+    },
+    "california_housing|wsd3": {
+     "diff": -1.6412836972639209,
+     "lo": -2.893280794149436,
+     "hi": -0.45992939039910674,
+     "result": "better"
+    },
+    "california_housing|spear": {
+     "diff": -0.004638820579277572,
+     "lo": -0.013847437934920055,
+     "hi": 0.00505645174063913,
+     "result": "indistinct"
+    }
+   }
+  },
+  "Q4a F_RAG vs PT32 (PT_MID)": {
+   "better": 11,
+   "worse": 4,
+   "indistinct": 6,
+   "label": "R2",
+   "cells": {
+    "acs_mobility_ca|xgb_cn": {
+     "diff": -0.004836358818220532,
+     "lo": -0.007151717212735673,
+     "hi": -0.002642935127411311,
+     "result": "worse"
+    },
+    "acs_mobility_ca|wsd3": {
+     "diff": 0.002152041056510949,
+     "lo": 0.0008624275180307107,
+     "hi": 0.0036190567648640187,
+     "result": "worse"
+    },
+    "acs_mobility_ca|spear": {
+     "diff": -0.026800886141844043,
+     "lo": -0.042243712684616186,
+     "hi": -0.00815939838304251,
+     "result": "better"
+    },
+    "default_credit|xgb_cn": {
+     "diff": 0.021936234876839267,
+     "lo": 0.010885370881413003,
+     "hi": 0.03221764905029279,
+     "result": "better"
+    },
+    "default_credit|wsd3": {
+     "diff": -0.01626226225147806,
+     "lo": -0.025502014260580047,
+     "hi": -0.005907893074830415,
+     "result": "better"
+    },
+    "default_credit|spear": {
+     "diff": -0.1358828409600884,
+     "lo": -0.14659115818287163,
+     "hi": -0.12401915305459951,
+     "result": "better"
+    },
+    "bank_marketing|xgb_cn": {
+     "diff": -0.0037769463477104748,
+     "lo": -0.014151581037348428,
+     "hi": 0.007534994388362026,
+     "result": "indistinct"
+    },
+    "bank_marketing|wsd3": {
+     "diff": -0.0061095117426147455,
+     "lo": -0.013843097574462856,
+     "hi": 0.0020238780724765176,
+     "result": "indistinct"
+    },
+    "bank_marketing|spear": {
+     "diff": -0.011514216818631184,
+     "lo": -0.01718024825541266,
+     "hi": -0.005381632474805966,
+     "result": "better"
+    },
+    "adult|xgb_cn": {
+     "diff": 0.006841017223668033,
+     "lo": -0.005071411213292576,
+     "hi": 0.017728625416822578,
+     "result": "indistinct"
+    },
+    "adult|wsd3": {
+     "diff": -0.0006647380771732658,
+     "lo": -0.006143129894849052,
+     "hi": 0.0049591634439123,
+     "result": "indistinct"
+    },
+    "adult|spear": {
+     "diff": -0.003298242028890598,
+     "lo": -0.006568855324448395,
+     "hi": 4.927836715579406e-05,
+     "result": "indistinct"
+    },
+    "shoppers|xgb_cn": {
+     "diff": 0.09334749217295835,
+     "lo": 0.07400321872092863,
+     "hi": 0.11402137940339951,
+     "result": "better"
+    },
+    "shoppers|wsd3": {
+     "diff": -0.007206169260431272,
+     "lo": -0.20874458811296878,
+     "hi": 0.18315239156926288,
+     "result": "indistinct"
+    },
+    "shoppers|spear": {
+     "diff": -0.20908346815770368,
+     "lo": -0.21431463369025835,
+     "hi": -0.20447396132228152,
+     "result": "better"
+    },
+    "magic|xgb_cn": {
+     "diff": -0.004006806081315095,
+     "lo": -0.008549412992392305,
+     "hi": -0.0002910453161985148,
+     "result": "worse"
+    },
+    "magic|wsd3": {
+     "diff": -0.02049352513064734,
+     "lo": -0.027815089081557325,
+     "hi": -0.013332617053894777,
+     "result": "better"
+    },
+    "magic|spear": {
+     "diff": -0.14042368644308711,
+     "lo": -0.14713072363643123,
+     "hi": -0.1341253093949234,
+     "result": "better"
+    },
+    "california_housing|xgb_rmse": {
+     "diff": -0.30996676782972943,
+     "lo": -0.4374164996670389,
+     "hi": -0.1852575546223566,
+     "result": "better"
+    },
+    "california_housing|wsd3": {
+     "diff": 1.0783793862434867,
+     "lo": 0.4391586792225086,
+     "hi": 1.7019906266985965,
+     "result": "worse"
+    },
+    "california_housing|spear": {
+     "diff": -0.08593826746847157,
+     "lo": -0.09411844203191432,
+     "hi": -0.0783146822952832,
+     "result": "better"
+    }
+   }
+  },
+  "Q4b F_NOLATE vs PT32 (PT_MID)": {
+   "better": 11,
+   "worse": 2,
+   "indistinct": 8,
+   "label": "R1",
+   "cells": {
+    "acs_mobility_ca|xgb_cn": {
+     "diff": -0.0026640604895175057,
+     "lo": -0.004737779627245087,
+     "hi": -0.0006742586143330065,
+     "result": "worse"
+    },
+    "acs_mobility_ca|wsd3": {
+     "diff": 0.00319300888090792,
+     "lo": -0.0007887567204068746,
+     "hi": 0.006731924143882883,
+     "result": "indistinct"
+    },
+    "acs_mobility_ca|spear": {
+     "diff": -0.028210604670929246,
+     "lo": -0.04341292163619586,
+     "hi": -0.010172329736815033,
+     "result": "better"
+    },
+    "default_credit|xgb_cn": {
+     "diff": 0.030050237656622625,
+     "lo": 0.02344615575288781,
+     "hi": 0.0369651729609689,
+     "result": "better"
+    },
+    "default_credit|wsd3": {
+     "diff": -0.013417475628794188,
+     "lo": -0.024701324034383937,
+     "hi": -6.402914550405804e-05,
+     "result": "better"
+    },
+    "default_credit|spear": {
+     "diff": -0.13947295262503207,
+     "lo": -0.15212889457761686,
+     "hi": -0.12552001849847214,
+     "result": "better"
+    },
+    "bank_marketing|xgb_cn": {
+     "diff": -0.012480019583541002,
+     "lo": -0.024276728992791947,
+     "hi": 0.0002953813407974293,
+     "result": "indistinct"
+    },
+    "bank_marketing|wsd3": {
+     "diff": -0.0053128002198047294,
+     "lo": -0.012181308824454395,
+     "hi": 0.001798152580261142,
+     "result": "indistinct"
+    },
+    "bank_marketing|spear": {
+     "diff": -0.013151574364658913,
+     "lo": -0.01899807984749025,
+     "hi": -0.007168402802514497,
+     "result": "better"
+    },
+    "adult|xgb_cn": {
+     "diff": 0.008247516370482821,
+     "lo": -0.0031458222386672174,
+     "hi": 0.019411896118296638,
+     "result": "indistinct"
+    },
+    "adult|wsd3": {
+     "diff": -0.0003016149073108501,
+     "lo": -0.006311294587678882,
+     "hi": 0.005752076081085841,
+     "result": "indistinct"
+    },
+    "adult|spear": {
+     "diff": -0.0024245889138179225,
+     "lo": -0.006318706663422234,
+     "hi": 0.0012867791863541492,
+     "result": "indistinct"
+    },
+    "shoppers|xgb_cn": {
+     "diff": 0.08394121194307647,
+     "lo": 0.04875522127948784,
+     "hi": 0.1158829485376911,
+     "result": "better"
+    },
+    "shoppers|wsd3": {
+     "diff": -0.029612080500501126,
+     "lo": -0.18596434859299832,
+     "hi": 0.0883602790598179,
+     "result": "indistinct"
+    },
+    "shoppers|spear": {
+     "diff": -0.20556350247896366,
+     "lo": -0.2107646795685003,
+     "hi": -0.2008720110319906,
+     "result": "better"
+    },
+    "magic|xgb_cn": {
+     "diff": -0.0036607436586132414,
+     "lo": -0.008228655375892967,
+     "hi": -0.00015149542751783943,
+     "result": "worse"
+    },
+    "magic|wsd3": {
+     "diff": -0.02112486078086563,
+     "lo": -0.027625230764674213,
+     "hi": -0.01483400697610856,
+     "result": "better"
+    },
+    "magic|spear": {
+     "diff": -0.1412310546817663,
+     "lo": -0.1474498617243602,
+     "hi": -0.13529496975851169,
+     "result": "better"
+    },
+    "california_housing|xgb_rmse": {
+     "diff": -0.3058129933549141,
+     "lo": -0.4361242232408077,
+     "hi": -0.17999470573030452,
+     "result": "better"
+    },
+    "california_housing|wsd3": {
+     "diff": 0.06755514327913464,
+     "lo": -0.5097617536420672,
+     "hi": 0.5257161947676746,
+     "result": "indistinct"
+    },
+    "california_housing|spear": {
+     "diff": -0.0844732939466516,
+     "lo": -0.09464604477507656,
+     "hi": -0.07432265806103967,
+     "result": "better"
+    }
+   }
+  }
+ },
+ "rules": {
+  "bootstrap": {
+   "draws": 10000,
+   "seed": 175000,
+   "kind": "independent (different AIM runs; releases shared with FULL, so intervals are conservative)"
+  },
+  "cells21": "7 datasets x {xgb_cn (Housing xgb_rmse), wsd3, spear}, PT_UNIF; EXP-149 labels: R1 better>worse and worse<=2; R3 worse>better+2; else R2; no combined score",
+  "Q1": "main: F_RAG vs FULL. adopt F_RAG iff label R1, or label R2 with worse <= 2 (equal quality with the simpler, automated relation list); otherwise keep FULL",
+  "Q2": "LATE: F_NOLATE vs F_RAG. R1 -> drop LATE (final F_NOLATE, if Q3 is not R3); R3 -> keep LATE; R2 -> not decided by this experiment (report per-dataset cells; user decision)",
+  "Q3": "F_NOLATE vs FULL (same adopt rule as Q1)",
+  "Q4": "reference: F_RAG vs PT32, F_NOLATE vs PT32; MID decoding Q1-Q3 as reference only",
+  "monitoring": [
+   "special-value share error (F_* vs FULL)",
+   "Shoppers wsd1 / wsd3",
+   "LATE pairs measured / skipped per run",
+   "AIM rounds, rho per component"
+  ],
+  "all_reps": true,
+  "rules_fixed_before_private_runs": true
+ },
+ "self_test": false,
+ "created_kst": "2026-11-22T07:49:20+09:00",
+ "wording": "rules fixed before the private runs; labels are not significance claims; joint release of outputs is not a single epsilon 1"
+}

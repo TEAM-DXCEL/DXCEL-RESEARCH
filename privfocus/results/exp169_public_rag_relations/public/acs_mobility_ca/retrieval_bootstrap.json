@@ -1,0 +1,273 @@
+{
+  "method": "BM25 only; BGE-M3/RRF pending",
+  "queries": [
+    {
+      "column": "AGEP",
+      "query": "AGEP  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ],
+        [
+          "acs2018_dictionary:000",
+          1.3732278593496374
+        ]
+      ]
+    },
+    {
+      "column": "SCHL",
+      "query": "SCHL  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:001",
+          2.8144901628647028
+        ]
+      ]
+    },
+    {
+      "column": "MAR",
+      "query": "MAR  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ],
+        [
+          "acs2018_dictionary:000",
+          1.3732278593496374
+        ]
+      ]
+    },
+    {
+      "column": "SEX",
+      "query": "SEX  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:002",
+          1.8017302569657443
+        ],
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ]
+      ]
+    },
+    {
+      "column": "DIS",
+      "query": "DIS  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:002",
+          1.4240431791372339
+        ],
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ]
+      ]
+    },
+    {
+      "column": "CIT",
+      "query": "CIT  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ],
+        [
+          "acs2018_dictionary:000",
+          1.3732278593496374
+        ]
+      ]
+    },
+    {
+      "column": "MIL",
+      "query": "MIL  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:001",
+          2.8144901628647028
+        ]
+      ]
+    },
+    {
+      "column": "ANC",
+      "query": "ANC  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:002",
+          1.4240431791372339
+        ],
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ]
+      ]
+    },
+    {
+      "column": "NATIVITY",
+      "query": "NATIVITY  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:002",
+          1.8017302569657443
+        ],
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ]
+      ]
+    },
+    {
+      "column": "RELP",
+      "query": "RELP  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:001",
+          2.8144901628647028
+        ]
+      ]
+    },
+    {
+      "column": "DEAR",
+      "query": "DEAR  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ],
+        [
+          "acs2018_dictionary:000",
+          1.3732278593496374
+        ]
+      ]
+    },
+    {
+      "column": "DEYE",
+      "query": "DEYE  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ],
+        [
+          "acs2018_dictionary:000",
+          1.3732278593496374
+        ]
+      ]
+    },
+    {
+      "column": "DREM",
+      "query": "DREM  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ],
+        [
+          "acs2018_dictionary:000",
+          1.3732278593496374
+        ]
+      ]
+    },
+    {
+      "column": "RAC1P",
+      "query": "RAC1P  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:002",
+          1.4240431791372339
+        ],
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ]
+      ]
+    },
+    {
+      "column": "GCL",
+      "query": "GCL  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ],
+        [
+          "acs2018_dictionary:000",
+          1.3732278593496374
+        ]
+      ]
+    },
+    {
+      "column": "COW",
+      "query": "COW  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ],
+        [
+          "acs2018_dictionary:000",
+          1.3732278593496374
+        ]
+      ]
+    },
+    {
+      "column": "ESR",
+      "query": "ESR  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:002",
+          1.4240431791372339
+        ],
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ]
+      ]
+    },
+    {
+      "column": "WKHP",
+      "query": "WKHP  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:002",
+          1.4240431791372339
+        ],
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ]
+      ]
+    },
+    {
+      "column": "JWMNP",
+      "query": "JWMNP  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ],
+        [
+          "acs2018_dictionary:000",
+          1.3732278593496374
+        ]
+      ]
+    },
+    {
+      "column": "PINCP",
+      "query": "PINCP  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "acs2018_dictionary:002",
+          1.4240431791372339
+        ],
+        [
+          "acs2018_dictionary:001",
+          1.4072450814323514
+        ]
+      ]
+    }
+  ]
+}

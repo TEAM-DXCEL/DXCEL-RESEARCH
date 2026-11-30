@@ -1,0 +1,138 @@
+[
+  {
+    "rank": 1,
+    "selected_units": [
+      {
+        "id": "e19c801f2f8",
+        "chunk_id": "magic_names:000",
+        "start": 31,
+        "end": 879
+      },
+      {
+        "id": "e973d5e7976",
+        "chunk_id": "uci159_variables:000",
+        "start": 0,
+        "end": 912
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "selected_units": [
+      {
+        "id": "e19c801f2f8",
+        "chunk_id": "magic_names:000",
+        "start": 31,
+        "end": 879
+      },
+      {
+        "id": "e973d5e7976",
+        "chunk_id": "uci159_variables:000",
+        "start": 0,
+        "end": 912
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "selected_units": [
+      {
+        "id": "e19c801f2f8",
+        "chunk_id": "magic_names:000",
+        "start": 31,
+        "end": 879
+      },
+      {
+        "id": "e973d5e7976",
+        "chunk_id": "uci159_variables:000",
+        "start": 0,
+        "end": 912
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "selected_units": [
+      {
+        "id": "e19c801f2f8",
+        "chunk_id": "magic_names:000",
+        "start": 31,
+        "end": 879
+      },
+      {
+        "id": "e973d5e7976",
+        "chunk_id": "uci159_variables:000",
+        "start": 0,
+        "end": 912
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "selected_units": [
+      {
+        "id": "e19c801f2f8",
+        "chunk_id": "magic_names:000",
+        "start": 31,
+        "end": 879
+      },
+      {
+        "id": "e973d5e7976",
+        "chunk_id": "uci159_variables:000",
+        "start": 0,
+        "end": 912
+      }
+    ]
+  },
+  {
+    "rank": 6,
+    "selected_units": [
+      {
+        "id": "e19c801f2f8",
+        "chunk_id": "magic_names:000",
+        "start": 31,
+        "end": 879
+      },
+      {
+        "id": "e973d5e7976",
+        "chunk_id": "uci159_variables:000",
+        "start": 0,
+        "end": 912
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "selected_units": [
+      {
+        "id": "e19c801f2f8",
+        "chunk_id": "magic_names:000",
+        "start": 31,
+        "end": 879
+      },
+      {
+        "id": "e973d5e7976",
+        "chunk_id": "uci159_variables:000",
+        "start": 0,
+        "end": 912
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "selected_units": [
+      {
+        "id": "e19c801f2f8",
+        "chunk_id": "magic_names:000",
+        "start": 31,
+        "end": 879
+      },
+      {
+        "id": "e973d5e7976",
+        "chunk_id": "uci159_variables:000",
+        "start": 0,
+        "end": 912
+      }
+    ]
+  }
+]

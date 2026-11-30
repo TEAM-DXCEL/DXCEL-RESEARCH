@@ -1,0 +1,82 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "bank_marketing",
+ "arm": "PT_UNIF",
+ "rep": 4,
+ "seed": 4,
+ "label": "EXP175 F_NOLATE: FULL, no Coverage/Defer/LATE (uniform decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-22T04:15:27+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "45e0b37d2032844247bf7b3460c811ac4e0db1cd63ada21aae579405a37cc5ab",
+ "release_sha256": "2d697a370b4b162c96dd8a03db7684427246d6ce6e8f392a0c737c6f2c9ad428",
+ "train_sha256": "1970ed76c6e6fc2a73cdb57bfdb36c9468e7774209cf274a326ff10e02dbc8b0",
+ "native_output_n": 36000,
+ "backend": "cpu",
+ "cores": [
+  40,
+  41,
+  42,
+  43
+ ],
+ "pid": 2567819,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700004,
+ "sampling_seed": 1700004,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [],
+ "reserve_fraction_of_rho": 0.0,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "balance": [
+   0.0
+  ],
+  "pdays": [
+   -1.0
+  ],
+  "previous": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 36000,
+ "synthetic_sha256": "a09d63b34564b4475018272a0402107166b43b7ebeb3da892991349665a577e9",
+ "bins": {
+  "age": 32,
+  "balance": 31,
+  "campaign": 32,
+  "pdays": 17,
+  "previous": 21
+ },
+ "states": {
+  "age": 32,
+  "balance": 32,
+  "campaign": 32,
+  "pdays": 18,
+  "previous": 22
+ },
+ "aim_rounds": 58,
+ "late_pairs": [],
+ "mixed_resolution_check_passed": true,
+ "finished_kst": "2026-11-22T04:54:51+09:00",
+ "elapsed_seconds": 2364.6321265359875,
+ "peak_rss_mib": 2110.99609375,
+ "condition": "F_NOLATE",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/bank_marketing/rep4",
+ "late_enabled": false,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

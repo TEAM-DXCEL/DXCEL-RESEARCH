@@ -1,0 +1,36 @@
+[
+ {
+  "round": 1,
+  "clique": [
+   "campaign",
+   "pdays"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 21.35875956119616,
+  "selection_rho": 0.00012177985179769186,
+  "measurement_rho": 0.0010960186661792268,
+  "rho_used": 0.018754097176844547,
+  "dp_model_change": 1269.9296875,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ },
+ {
+  "round": 2,
+  "clique": [
+   "pdays",
+   "previous"
+  ],
+  "level": 8,
+  "cells": 64,
+  "sigma": 16.381420788646484,
+  "selection_rho": 0.00020702574805607602,
+  "measurement_rho": 0.0018632317325046844,
+  "rho_used": 0.020824354657405307,
+  "dp_model_change": 1750.6397705078125,
+  "coverage_bonus_positive": false,
+  "raw_anneal_trigger": false,
+  "deferred_for_coverage": false
+ }
+]

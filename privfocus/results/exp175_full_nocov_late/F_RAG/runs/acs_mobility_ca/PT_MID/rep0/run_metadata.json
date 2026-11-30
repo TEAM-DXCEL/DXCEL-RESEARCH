@@ -1,0 +1,141 @@
+{
+ "experiment": "EXP-175",
+ "dataset": "acs_mobility_ca",
+ "arm": "PT_MID",
+ "rep": 0,
+ "seed": 0,
+ "label": "EXP175 F_RAG: FULL, no Coverage/Defer, LATE = RAG47 (bin-midpoint decoding)",
+ "status": "passed",
+ "started_kst": "2026-11-21T21:47:45+09:00",
+ "public_fixture": false,
+ "protocol_sha256": "8cd68900f7e32cd7d452697c87a2d57651a5733164433d7321508c90ba776f45",
+ "release_sha256": "949a2d5bb72562038a3ae23cecb30e1240492794a7a15b0938bcdc2699d94e62",
+ "train_sha256": "33054666c5847e7447e50226f1418cc0948b87e855aed67a91325d917ebf2d33",
+ "native_output_n": 64000,
+ "backend": "cpu",
+ "cores": [
+  56,
+  57,
+  58,
+  59
+ ],
+ "pid": 2513427,
+ "automatic_retry": false,
+ "private_rng_seed_or_state_saved": false,
+ "decoding_seed": 1700000,
+ "sampling_seed": 1700000,
+ "actual_hyperparameters": {
+  "max_model_size": 80,
+  "max_iters": 1000,
+  "rounds": null
+ },
+ "documentation_pairs": [
+  [
+   "DIS",
+   "DEAR"
+  ],
+  [
+   "DIS",
+   "DEYE"
+  ],
+  [
+   "DIS",
+   "DREM"
+  ],
+  [
+   "COW",
+   "ESR"
+  ],
+  [
+   "ESR",
+   "WKHP"
+  ],
+  [
+   "ESR",
+   "JWMNP"
+  ],
+  [
+   "AGEP",
+   "SCHL"
+  ],
+  [
+   "AGEP",
+   "ESR"
+  ],
+  [
+   "AGEP",
+   "WKHP"
+  ],
+  [
+   "AGEP",
+   "MIL"
+  ],
+  [
+   "AGEP",
+   "DREM"
+  ],
+  [
+   "AGEP",
+   "GCL"
+  ]
+ ],
+ "reserve_fraction_of_rho": 0.05,
+ "coverage_strength": 0.0,
+ "defer_coverage_annealing": false,
+ "resolution_levels": [
+  32,
+  16,
+  8
+ ],
+ "late_level": 16,
+ "max_states": 32,
+ "special_cells": {
+  "WKHP": [
+   0.0
+  ],
+  "JWMNP": [
+   0.0
+  ],
+  "PINCP": [
+   0.0
+  ]
+ },
+ "code": "exp168_entry.generate (exp164_entry.generate copied, # ATOM lines) + exp165_mechanism.ResolutionAIM",
+ "output_n": 64000,
+ "synthetic_sha256": "637702f54fa6f6dbf40370fc1324e545b28e813f53ac1bc46f3ba85c6cfad02b",
+ "bins": {
+  "WKHP": 30,
+  "JWMNP": 31,
+  "PINCP": 31
+ },
+ "states": {
+  "WKHP": 31,
+  "JWMNP": 32,
+  "PINCP": 32
+ },
+ "aim_rounds": 67,
+ "late_pairs": [
+  [
+   "ESR",
+   "WKHP"
+  ],
+  [
+   "AGEP",
+   "MIL"
+  ],
+  [
+   "AGEP",
+   "DREM"
+  ]
+ ],
+ "mixed_resolution_check_passed": true,
+ "same_dp_run_as": "/home/youngseok3/Dxcel/results/exp175_full_nocov_late/F_RAG/runs/acs_mobility_ca/PT_UNIF/rep0",
+ "post_processing_only": true,
+ "finished_kst": "2026-11-21T23:52:09+09:00",
+ "elapsed_seconds": 7463.481000082102,
+ "condition": "F_RAG",
+ "parent_experiment": "EXP-170",
+ "reused_release": "results/exp170_privtree_full_tree_atoms/releases/acs_mobility_ca/rep0",
+ "late_enabled": true,
+ "code_entry": "exp175_entry (exp168_entry.generate unchanged via exp175_common.patch)"
+}

@@ -1,0 +1,155 @@
+{
+  "method": "BM25 only; BGE-M3/RRF pending",
+  "queries": [
+    {
+      "column": "age",
+      "query": "age  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.41097438921682977
+        ]
+      ]
+    },
+    {
+      "column": "job",
+      "query": "job  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.5230583135486925
+        ]
+      ]
+    },
+    {
+      "column": "marital",
+      "query": "marital  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.5230583135486925
+        ]
+      ]
+    },
+    {
+      "column": "education",
+      "query": "education  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.41097438921682977
+        ]
+      ]
+    },
+    {
+      "column": "default",
+      "query": "default  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.5230583135486925
+        ]
+      ]
+    },
+    {
+      "column": "balance",
+      "query": "balance  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.5230583135486925
+        ]
+      ]
+    },
+    {
+      "column": "housing",
+      "query": "housing  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.5230583135486925
+        ]
+      ]
+    },
+    {
+      "column": "loan",
+      "query": "loan  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.5753641449035617
+        ]
+      ]
+    },
+    {
+      "column": "contact",
+      "query": "contact  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.6496046797298277
+        ]
+      ]
+    },
+    {
+      "column": "day",
+      "query": "day  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.5230583135486925
+        ]
+      ]
+    },
+    {
+      "column": "month",
+      "query": "month  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.5753641449035617
+        ]
+      ]
+    },
+    {
+      "column": "campaign",
+      "query": "campaign  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.6392934943372908
+        ]
+      ]
+    },
+    {
+      "column": "pdays",
+      "query": "pdays  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.41097438921682977
+        ]
+      ]
+    },
+    {
+      "column": "previous",
+      "query": "previous  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.5753641449035617
+        ]
+      ]
+    },
+    {
+      "column": "poutcome",
+      "query": "poutcome  definition unit derived temporal relationship",
+      "bm25_hits": [
+        [
+          "bank_names:000",
+          0.41097438921682977
+        ]
+      ]
+    }
+  ]
+}
