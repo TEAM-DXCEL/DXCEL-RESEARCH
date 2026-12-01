@@ -1,8 +1,8 @@
 # PrivFocus — 개인정보 보호 합성 표 데이터 생성
 
-**최종 발표 모델: EXP175 `F_RAG` / 주 복원 방식: `PT_UNIF`.**
+**최종 발표 모델: PrivFocus (EXP175) / 주 결과: 구간 안 균등 복원.**
 
-실험 번호를 몰라도 읽을 수 있는 최종 모델 코드·설정·결과 묶음입니다. 기존 동결 코드는 수정하지 않고 원래 경로 구조로 보존했습니다. `F_NOLATE`는 LATE의 효과를 확인하기 위한 비교 조건이며 최종 모델과 구분합니다.
+실험 번호를 몰라도 읽을 수 있는 최종 모델 코드·설정·결과 묶음입니다. 기존 동결 코드는 수정하지 않고 원래 경로 구조로 보존했습니다. LATE를 뺀 비교 조건은 LATE의 효과를 확인하기 위한 것이며 최종 모델과 구분합니다.
 
 ## 무엇을 하는 모델인가?
 
@@ -22,7 +22,7 @@ LLM은 실제 행이나 비공개 통계를 읽지 않습니다. 관계를 통�
 | 실험 번호와 실제 역할 | [코드·실험 안내](CODE_GUIDE.md) |
 | 실행·재현 범위 | [재현 안내](REPRODUCIBILITY.md) |
 | 원래 최종 실험 기록 | [EXP175 상세 기록](experiments/EXP-175_full_nocov_late.md) |
-| 주·비교 조건 설정 | [F_RAG](results/exp175_full_nocov_late/F_RAG/protocol.json) · [F_NOLATE](results/exp175_full_nocov_late/F_NOLATE/protocol.json) |
+| 주·비교 조건 설정 | [최종 모델](results/exp175_full_nocov_late/F_RAG/protocol.json) · [LATE 제거 비교](results/exp175_full_nocov_late/F_NOLATE/protocol.json) |
 | 7개 데이터셋 결과·판정 | [집계 보고서](results/exp175_full_nocov_late/summary/report.md) · [반복별 CSV](results/exp175_full_nocov_late/summary/per_run.csv) |
 | baseline 비교 그림 | [4페이지 PDF](results/exp175_full_nocov_late/visualization_privfocus_20261123/PrivFocus_EXP175_baseline_comparison.pdf) |
 | 공개 문서 관계 후보 | [수동 후보와 LLM 후보 비교](results/exp169_public_rag_relations/evidence_ids_v2/manual_vs_llm_rag_pairs.md) |
@@ -33,9 +33,9 @@ LLM은 실제 행이나 비공개 통계를 읽지 않습니다. 관계를 통�
 - 출력별 ε≤1, δ=10⁻⁶, 행 단위 add/remove 인접성.
 - 총 **ρ** 배분: 특수값 선택 1%, PrivTree 9%, AIM 본선택·측정 85.5%, LATE 예약 4.5%. ε의 단순 분할이 아닙니다.
 - COVERAGE=0, DEFER=off, `max_model_size=80`, `max_iters=1000`, 해상도 32/16/8, 수치쌍 LATE 해상도 16.
-- 두 조건 × 7개 데이터셋 × 5회 = 생성 70회, 복원본 평가 140건. 최종 F_RAG 주 복원 결과는 35건입니다.
+- 두 조건 × 7개 데이터셋 × 5회 = 생성 70회, 복원본 평가 140건. 최종 모델의 주 복원 결과는 35건입니다.
 - RAG 후보 47쌍: Adult 0, Default Credit 12, Bank 5, Shoppers 5, MAGIC 8, ACS Mobility CA 12, Housing 5.
-- 주 결과는 PT_UNIF, PT_MID는 같은 이산 합성 표본의 참고 복원입니다.
+- 주 결과는 구간 안 균등 복원이고, 구간 대표값 복원은 같은 이산 합성 표본의 참고 복원입니다.
 
 여러 반복·조건의 출력을 함께 사용하면 DP 비용이 합성됩니다. 이 저장소 전체가 공동 ε=1이라는 뜻은 아닙니다. 평가 수치는 원본 평가 데이터를 사용하는 **비DP 연구 진단**이며 생성기의 DP 보장 범위와 구분합니다.
 

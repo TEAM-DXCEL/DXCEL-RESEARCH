@@ -8,4 +8,4 @@
 - [실행·재현 안내](privfocus/REPRODUCIBILITY.md)
 - [반복별 결과·통제 비교](privfocus/results/exp175_full_nocov_late/summary/report.md)
 
-`experiments/`, `scripts/`, `results/`, `결과표/`의 기존 내용은 과거 연구 기록입니다. 최종 방법의 활성 설정은 `privfocus/`의 F_RAG 프로토콜을 기준으로 읽어 주세요.
+`experiments/`, `scripts/`, `results/`, `결과표/`의 기존 내용은 과거 연구 기록입니다. 최종 방법의 활성 설정은 `privfocus/`의 최종 모델(PrivFocus) 프로토콜을 기준으로 읽어 주세요.
