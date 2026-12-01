@@ -12707,41 +12707,6 @@
       "bytes": 2670,
       "frozen_match": null
     },
-    "results/exp175_full_nocov_late/design_document_20261124/PrivFocus_EXP175_상세설계서.docx": {
-      "sha256": "c4bdf5fd6ff4f10269ea9d1a54a51f0400453676f938ce699c4d75253eabc9b1",
-      "bytes": 27884,
-      "frozen_match": null
-    },
-    "results/exp175_full_nocov_late/design_document_20261124/manifest.json": {
-      "sha256": "311b6155adfee23724bb4b6b6f174e166a22f3049f144b79127e0d7595c89e6d",
-      "bytes": 1116,
-      "frozen_match": null
-    },
-    "results/exp175_full_nocov_late/design_document_20261124/확인필요사항.txt": {
-      "sha256": "38bbcd8445eb763c9e3b3cadbe5562b1694f1c147fb41d712fae25de8fa68958",
-      "bytes": 416,
-      "frozen_match": null
-    },
-    "results/exp175_full_nocov_late/design_document_20261124/PrivFocus_EXP175_상세설계서.doc": {
-      "sha256": "3303bda48665c6878fce65da232c6ca3c7018ab6ce49637e5b5b1d78fcc72386",
-      "bytes": 104448,
-      "frozen_match": null
-    },
-    "results/exp175_full_nocov_late/design_document_20261124/verification.json": {
-      "sha256": "37d0eca435fbf5eabff96117009900635a6b9fb77d854a340d12f8f773acc6d8",
-      "bytes": 4995,
-      "frozen_match": null
-    },
-    "results/exp175_full_nocov_late/toc_fix_20261130/PrivFocus_상세설계서_v0.3_목차수정.docx": {
-      "sha256": "e4f5858db936f69bdb7e1609dbd320bee594de2be900cc2f65019c6304e1f02f",
-      "bytes": 51051,
-      "frozen_match": null
-    },
-    "results/exp175_full_nocov_late/toc_fix_20261130/verification.json": {
-      "sha256": "03839ef2f041af99d0932c9f5c2fa21f83401ec23397a9c663d44a496a77a268",
-      "bytes": 4706,
-      "frozen_match": null
-    },
     "results/exp175_full_nocov_late/visualization_privfocus_20261123/plotted_values.csv": {
       "sha256": "70e9dd3833c85a2b0e2fc7375bddac9ccc1655b7376db68bdcf087698f67c8d9",
       "bytes": 26164,
@@ -12980,9 +12945,5 @@
       "reason": "raw input rows"
     }
   ],
-  "note": "Original absolute paths / historical execution configuration retained. Raw data, credentials, weights and environment binaries excluded. Large synthetic outputs are separately archived.",
-  "excluded_by_user_request": [
-    "results/exp175_full_nocov_late/design_document_20261124/PrivFocus_EXP175_상세설계서.pdf",
-    "results/exp175_full_nocov_late/toc_fix_20261130/PrivFocus_상세설계서_v0.3_목차수정.pdf"
-  ]
+  "note": "Original absolute paths / historical execution configuration retained. Raw data, credentials, weights and environment binaries excluded. Large synthetic outputs are separately archived."
 }
