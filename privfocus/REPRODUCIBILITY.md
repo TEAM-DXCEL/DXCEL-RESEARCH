@@ -23,7 +23,7 @@ CUDA_VISIBLE_DEVICES='' JAX_PLATFORMS=cpu \
 
 - `results/exp175_full_nocov_late/freeze_record.json`: 원 실험의 입력·소스·release 해시.
 - `publication_manifest.json`: 포함 파일의 원본 해시와 제외 이유.
-- `results/exp175_full_nocov_late/{F_RAG,F_NOLATE}/runs/...`: 회계·측정 메타데이터·출력 무결성.
+- `results/exp175_full_nocov_late/<조건>/runs/...`: 최종 모델과 LATE 제거 비교 조건의 회계·측정 메타데이터·출력 무결성.
 - GitHub 릴리스 아카이브: 합성 CSV·이산 합성 표본·잡음 있는 측정 배열. 아카이브 경로 기준은 `privfocus/`입니다.
 
 원본 Train/Holdout/Test, 모델 가중치, 가상환경 바이너리는 제공하지 않습니다. 비밀 DP 난수는 원래도 저장하지 않았으므로 재학습 결과를 바이트 단위로 동일하게 만들 수 없습니다.
